@@ -17,8 +17,8 @@ public class BloodEyeModFuels {
 	public static void furnaceFuelBurnTimeEvent(FurnaceFuelBurnTimeEvent event) {
 		ItemStack itemstack = event.getItemStack();
 		if (itemstack.getItem() == Blocks.SOUL_TORCH.asItem())
-			event.setBurnTime(150);
+			event.setBurnTime(425);
 		else if (itemstack.getItem() == Blocks.TORCH.asItem())
-			event.setBurnTime(150);
+			event.setBurnTime(425);
 	}
 }

@@ -1,5 +1,5 @@
 {
-  "parent": "blood_eye:block/redstonenot",
+  "parent": "blood_eye:block/not",
   "display": {
     "thirdperson": {
       "rotation": [

@@ -4,5 +4,5 @@
     "all": "blood_eye:blocks/debug",
     "particle": "blood_eye:blocks/debug"
   },
-  "render_type": "solid"
+  "render_type": "cutout"
 }

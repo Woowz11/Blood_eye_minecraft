@@ -15,5 +15,5 @@ import net.minecraft.world.level.block.Block;
 
 public class BloodEyeModBlocks {
 	public static final DeferredRegister<Block> REGISTRY = DeferredRegister.create(ForgeRegistries.BLOCKS, BloodEyeMod.MODID);
-	public static final RegistryObject<Block> REDSTONENOT = REGISTRY.register("redstonenot", () -> new RedstonenotBlock());
+	public static final RegistryObject<Block> NOT = REGISTRY.register("not", () -> new RedstonenotBlock());
 }

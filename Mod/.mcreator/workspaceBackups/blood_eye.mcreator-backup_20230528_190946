@@ -36,11 +36,48 @@
           "src/main/java/woowz/bloodeye/block/RedstonenotBlock.java"
         ]
       }
+    },
+    {
+      "name": "RedstonenotNeighbourBlockChanges",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "redstonenot_neighbour_block_changes",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/procedures/RedstonenotNeighbourBlockChangesProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "blockstate",
+            "type": "blockstate"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
     }
   ],
   "variable_elements": [],
   "sound_elements": [],
   "language_map": {
+    "ru_ru": {
+      "block.blood_eye.redstonenot": "Redstone NOT"
+    },
     "en_us": {
       "block.blood_eye.redstonenot": "Redstone NOT"
     }

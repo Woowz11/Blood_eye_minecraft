@@ -18,9 +18,9 @@
     "particleTexture": "",
     "tintType": "No tint",
     "isItemTinted": false,
-    "hasTransparency": false,
+    "hasTransparency": true,
     "connectedSides": false,
-    "transparencyType": "SOLID",
+    "transparencyType": "CUTOUT",
     "disableOffset": false,
     "boundingBoxes": [
       {
@@ -33,8 +33,19 @@
         "subtract": false
       }
     ],
-    "name": "Redstone NOT",
-    "specialInfo": [],
+    "name": "NOT",
+    "specialInfo": [
+      "Inverts the detected signal!",
+      "0 -> 16      9 -> 7",
+      "1 -> 15    10 -> 6",
+      "2 -> 14    11 -> 5",
+      "3 -> 13    12 -> 4",
+      "4 -> 12    13 -> 3",
+      "5 -> 11    14 -> 2",
+      "6 -> 10    15 -> 1",
+      "7 -> 9      16 -> 0",
+      "8 -> 8"
+    ],
     "hardness": 1.0,
     "resistance": 10.0,
     "hasGravity": false,
@@ -99,6 +110,9 @@
     "luminance": 0,
     "unbreakable": false,
     "breakHarvestLevel": 1,
+    "placingCondition": {
+      "name": "BottomBlockIsFull"
+    },
     "isBonemealable": false,
     "hasInventory": false,
     "guiBoundTo": "<NONE>",

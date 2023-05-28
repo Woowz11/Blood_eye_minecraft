@@ -1,18 +1,30 @@
 package woowz.bloodeye.procedures;
 
+import net.minecraftforge.server.ServerLifecycleHooks;
+
 import net.minecraft.world.level.block.state.properties.Property;
 import net.minecraft.world.level.block.state.properties.EnumProperty;
 import net.minecraft.world.level.block.state.properties.DirectionProperty;
 import net.minecraft.world.level.block.state.BlockState;
-import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.LevelAccessor;
+import net.minecraft.world.level.Level;
+import net.minecraft.server.MinecraftServer;
+import net.minecraft.network.chat.Component;
 import net.minecraft.core.Direction;
 import net.minecraft.core.BlockPos;
 
 public class RedstonenotNeighbourBlockChangesProcedure {
 	public static void execute(LevelAccessor world, double x, double y, double z, BlockState blockstate) {
-		BlockState front_block = Blocks.AIR.defaultBlockState();
-		BlockState back_block = Blocks.AIR.defaultBlockState();
+		Direction anti_direction = Direction.NORTH;
+		double input_signal = 0;
+		double x_ = 0;
+		double x_b = 0;
+		double z_ = 0;
+		double z_b = 0;
+		x_ = x;
+		x_b = x;
+		z_ = z;
+		z_b = z;
 		if ((new Object() {
 			public Direction getDirection(BlockState _bs) {
 				Property<?> _prop = _bs.getBlock().getStateDefinition().getProperty("facing");
@@ -22,8 +34,9 @@ public class RedstonenotNeighbourBlockChangesProcedure {
 				return _prop instanceof EnumProperty _ep && _ep.getPossibleValues().toArray()[0] instanceof Direction.Axis ? Direction.fromAxisAndDirection((Direction.Axis) _bs.getValue(_ep), Direction.AxisDirection.POSITIVE) : Direction.NORTH;
 			}
 		}.getDirection(blockstate)) == Direction.WEST) {
-			front_block = (world.getBlockState(new BlockPos(x + 1, y, z)));
-			back_block = (world.getBlockState(new BlockPos(x - 1, y, z)));
+			x_ = x + 1;
+			x_b = x - 1;
+			anti_direction = Direction.EAST;
 		}
 		if ((new Object() {
 			public Direction getDirection(BlockState _bs) {
@@ -34,8 +47,9 @@ public class RedstonenotNeighbourBlockChangesProcedure {
 				return _prop instanceof EnumProperty _ep && _ep.getPossibleValues().toArray()[0] instanceof Direction.Axis ? Direction.fromAxisAndDirection((Direction.Axis) _bs.getValue(_ep), Direction.AxisDirection.POSITIVE) : Direction.NORTH;
 			}
 		}.getDirection(blockstate)) == Direction.EAST) {
-			front_block = (world.getBlockState(new BlockPos(x - 1, y, z)));
-			back_block = (world.getBlockState(new BlockPos(x + 1, y, z)));
+			x_ = x - 1;
+			x_b = x + 1;
+			anti_direction = Direction.WEST;
 		}
 		if ((new Object() {
 			public Direction getDirection(BlockState _bs) {
@@ -46,8 +60,9 @@ public class RedstonenotNeighbourBlockChangesProcedure {
 				return _prop instanceof EnumProperty _ep && _ep.getPossibleValues().toArray()[0] instanceof Direction.Axis ? Direction.fromAxisAndDirection((Direction.Axis) _bs.getValue(_ep), Direction.AxisDirection.POSITIVE) : Direction.NORTH;
 			}
 		}.getDirection(blockstate)) == Direction.SOUTH) {
-			front_block = (world.getBlockState(new BlockPos(x, y, z + 1)));
-			back_block = (world.getBlockState(new BlockPos(x, y, z - 1)));
+			z_ = z + 1;
+			z_b = z - 1;
+			anti_direction = Direction.NORTH;
 		}
 		if ((new Object() {
 			public Direction getDirection(BlockState _bs) {
@@ -58,8 +73,15 @@ public class RedstonenotNeighbourBlockChangesProcedure {
 				return _prop instanceof EnumProperty _ep && _ep.getPossibleValues().toArray()[0] instanceof Direction.Axis ? Direction.fromAxisAndDirection((Direction.Axis) _bs.getValue(_ep), Direction.AxisDirection.POSITIVE) : Direction.NORTH;
 			}
 		}.getDirection(blockstate)) == Direction.NORTH) {
-			front_block = (world.getBlockState(new BlockPos(x, y, z - 1)));
-			back_block = (world.getBlockState(new BlockPos(x, y, z + 1)));
+			z_ = z - 1;
+			z_b = z + 1;
+			anti_direction = Direction.SOUTH;
+		}
+		input_signal = world instanceof Level _lvl_getRedPow ? _lvl_getRedPow.getSignal(new BlockPos(x, y, z), anti_direction) : 0;
+		if (!world.isClientSide()) {
+			MinecraftServer _mcserv = ServerLifecycleHooks.getCurrentServer();
+			if (_mcserv != null)
+				_mcserv.getPlayerList().broadcastSystemMessage(Component.literal(("" + GetRedstoneSignalxProcedure.execute(world, x, y, z))), false);
 		}
 	}
 }
