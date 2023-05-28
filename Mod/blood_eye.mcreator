@@ -1,5 +1,28 @@
 {
-  "mod_elements": [],
+  "mod_elements": [
+    {
+      "name": "Torchfuel",
+      "type": "itemextension",
+      "sortid": 2,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "torchfuel",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "Torchsoulfuel",
+      "type": "itemextension",
+      "sortid": 1,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "torchsoulfuel",
+      "metadata": {
+        "files": []
+      }
+    }
+  ],
   "variable_elements": [],
   "sound_elements": [],
   "language_map": {
@@ -12,9 +35,9 @@
   "workspaceSettings": {
     "modid": "blood_eye",
     "modName": "Blood Eye",
-    "version": "1.0.0",
-    "author": "woowz11, MCreator",
-    "websiteURL": "https://mcreator.net",
+    "version": "0.0.0",
+    "description": "TEST",
+    "author": "Woowz11",
     "license": "Academic Free License v3.0",
     "disableForgeVersionCheck": true,
     "serverSideOnly": false,
