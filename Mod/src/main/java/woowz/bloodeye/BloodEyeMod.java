@@ -13,6 +13,9 @@
  */
 package woowz.bloodeye;
 
+import woowz.bloodeye.init.BloodEyeModItems;
+import woowz.bloodeye.init.BloodEyeModBlocks;
+
 import org.apache.logging.log4j.Logger;
 import org.apache.logging.log4j.LogManager;
 
@@ -47,6 +50,9 @@ public class BloodEyeMod {
 		MinecraftForge.EVENT_BUS.register(this);
 
 		IEventBus bus = FMLJavaModLoadingContext.get().getModEventBus();
+
+		BloodEyeModBlocks.REGISTRY.register(bus);
+		BloodEyeModItems.REGISTRY.register(bus);
 
 	}
 

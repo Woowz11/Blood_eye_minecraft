@@ -1,0 +1,19 @@
+
+/*
+ *    MCreator note: This file will be REGENERATED on each build.
+ */
+package woowz.bloodeye.init;
+
+import woowz.bloodeye.block.RedstonenotBlock;
+import woowz.bloodeye.BloodEyeMod;
+
+import net.minecraftforge.registries.RegistryObject;
+import net.minecraftforge.registries.ForgeRegistries;
+import net.minecraftforge.registries.DeferredRegister;
+
+import net.minecraft.world.level.block.Block;
+
+public class BloodEyeModBlocks {
+	public static final DeferredRegister<Block> REGISTRY = DeferredRegister.create(ForgeRegistries.BLOCKS, BloodEyeMod.MODID);
+	public static final RegistryObject<Block> REDSTONENOT = REGISTRY.register("redstonenot", () -> new RedstonenotBlock());
+}
