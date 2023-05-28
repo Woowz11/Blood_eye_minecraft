@@ -6,6 +6,7 @@ import net.minecraft.world.level.block.state.properties.Property;
 import net.minecraft.world.level.block.state.properties.EnumProperty;
 import net.minecraft.world.level.block.state.properties.DirectionProperty;
 import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.level.Level;
 import net.minecraft.server.MinecraftServer;
@@ -37,6 +38,7 @@ public class RedstonenotNeighbourBlockChangesProcedure {
 			x_ = x + 1;
 			x_b = x - 1;
 			anti_direction = Direction.EAST;
+			input_signal = GetRedstoneSignalxMinusProcedure.execute(world, x, y, z);
 		}
 		if ((new Object() {
 			public Direction getDirection(BlockState _bs) {
@@ -50,6 +52,7 @@ public class RedstonenotNeighbourBlockChangesProcedure {
 			x_ = x - 1;
 			x_b = x + 1;
 			anti_direction = Direction.WEST;
+			input_signal = GetRedstoneSignalxProcedure.execute(world, x, y, z);
 		}
 		if ((new Object() {
 			public Direction getDirection(BlockState _bs) {
@@ -63,6 +66,7 @@ public class RedstonenotNeighbourBlockChangesProcedure {
 			z_ = z + 1;
 			z_b = z - 1;
 			anti_direction = Direction.NORTH;
+			input_signal = GetRedstoneSignalzProcedure.execute(world, x, y, z);
 		}
 		if ((new Object() {
 			public Direction getDirection(BlockState _bs) {
@@ -76,12 +80,30 @@ public class RedstonenotNeighbourBlockChangesProcedure {
 			z_ = z - 1;
 			z_b = z + 1;
 			anti_direction = Direction.SOUTH;
+			input_signal = GetRedstoneSignalzMinusProcedure.execute(world, x, y, z);
 		}
-		input_signal = world instanceof Level _lvl_getRedPow ? _lvl_getRedPow.getSignal(new BlockPos(x, y, z), anti_direction) : 0;
 		if (!world.isClientSide()) {
 			MinecraftServer _mcserv = ServerLifecycleHooks.getCurrentServer();
 			if (_mcserv != null)
-				_mcserv.getPlayerList().broadcastSystemMessage(Component.literal(("" + GetRedstoneSignalxProcedure.execute(world, x, y, z))), false);
+				_mcserv.getPlayerList().broadcastSystemMessage(Component.literal((("" + input_signal) + "" + (" inv=" + (15 - input_signal)))), false);
+		}
+		if (!world.isClientSide()) {
+			BlockPos _bp = new BlockPos(x, y, z);
+			BlockEntity _blockEntity = world.getBlockEntity(_bp);
+			BlockState _bs = world.getBlockState(_bp);
+			if (_blockEntity != null)
+				_blockEntity.getPersistentData().putDouble("powered", (15 - input_signal));
+			if (world instanceof Level _level)
+				_level.sendBlockUpdated(_bp, _bs, _bs, 3);
+		}
+		if (!world.isClientSide()) {
+			BlockPos _bp = new BlockPos(x, y, z);
+			BlockEntity _blockEntity = world.getBlockEntity(_bp);
+			BlockState _bs = world.getBlockState(_bp);
+			if (_blockEntity != null)
+				_blockEntity.getPersistentData().putDouble("getted", input_signal);
+			if (world instanceof Level _level)
+				_level.sendBlockUpdated(_bp, _bs, _bs, 3);
 		}
 	}
 }

@@ -27,13 +27,14 @@
       "type": "block",
       "compiles": true,
       "locked_code": false,
-      "registry_name": "not",
+      "registry_name": "inverting_device",
       "metadata": {
         "files": [
-          "src/main/resources/assets/blood_eye/models/block/not.json",
-          "src/main/resources/assets/blood_eye/models/item/not.json",
-          "src/main/java/woowz/bloodeye/block/RedstonenotBlock.java",
-          "src/main/resources/assets/blood_eye/blockstates/not.json"
+          "src/main/java/woowz/bloodeye/block/entity/RedstonenotBlockEntity.java",
+          "src/main/resources/assets/blood_eye/models/block/inverting_device.json",
+          "src/main/resources/assets/blood_eye/blockstates/inverting_device.json",
+          "src/main/resources/assets/blood_eye/models/item/inverting_device.json",
+          "src/main/java/woowz/bloodeye/block/RedstonenotBlock.java"
         ]
       }
     },
@@ -135,16 +136,124 @@
           }
         ]
       }
+    },
+    {
+      "name": "AlwaysOutputRedstone",
+      "type": "tag",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "always_output_redstone",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/tags/blocks/always_emit_redstone_15.json"
+        ]
+      }
+    },
+    {
+      "name": "GetRedstoneSignalxMinus",
+      "type": "procedure",
+      "sortid": 6,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "get_redstone_signalx_minus",
+      "metadata": {
+        "return_type": "number",
+        "files": [
+          "src/main/java/woowz/bloodeye/procedures/GetRedstoneSignalxMinusProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "GetRedstoneSignalz",
+      "type": "procedure",
+      "sortid": 7,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "get_redstone_signalz",
+      "metadata": {
+        "return_type": "number",
+        "files": [
+          "src/main/java/woowz/bloodeye/procedures/GetRedstoneSignalzProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "GetRedstoneSignalzMinus",
+      "type": "procedure",
+      "sortid": 8,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "get_redstone_signalz_minus",
+      "metadata": {
+        "return_type": "number",
+        "files": [
+          "src/main/java/woowz/bloodeye/procedures/GetRedstoneSignalzMinusProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
     }
   ],
   "variable_elements": [],
   "sound_elements": [],
   "language_map": {
     "ru_ru": {
-      "block.blood_eye.not": "NOT"
+      "block.blood_eye.inverting_device": "Инвертирующие Устройство"
     },
     "en_us": {
-      "block.blood_eye.not": "NOT"
+      "block.blood_eye.inverting_device": "Inverting Device"
     }
   },
   "foldersRoot": {

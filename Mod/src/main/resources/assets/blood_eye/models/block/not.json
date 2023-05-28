@@ -1,8 +1,0 @@
-{
-  "parent": "block/cube_all",
-  "textures": {
-    "all": "blood_eye:blocks/debug",
-    "particle": "blood_eye:blocks/debug"
-  },
-  "render_type": "cutout"
-}

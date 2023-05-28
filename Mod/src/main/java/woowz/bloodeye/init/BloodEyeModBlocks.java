@@ -15,5 +15,5 @@ import net.minecraft.world.level.block.Block;
 
 public class BloodEyeModBlocks {
 	public static final DeferredRegister<Block> REGISTRY = DeferredRegister.create(ForgeRegistries.BLOCKS, BloodEyeMod.MODID);
-	public static final RegistryObject<Block> NOT = REGISTRY.register("not", () -> new RedstonenotBlock());
+	public static final RegistryObject<Block> INVERTING_DEVICE = REGISTRY.register("inverting_device", () -> new RedstonenotBlock());
 }

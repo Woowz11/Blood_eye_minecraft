@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "blood_eye:blocks/debug",
+    "up": "blood_eye:blocks/debug_arrow",
+    "north": "blood_eye:blocks/debug",
+    "east": "blood_eye:blocks/debug",
+    "south": "blood_eye:blocks/debug",
+    "west": "blood_eye:blocks/debug",
+    "particle": "blood_eye:blocks/debug"
+  },
+  "render_type": "cutout"
+}
