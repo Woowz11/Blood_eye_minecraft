@@ -17,7 +17,7 @@ import net.minecraft.world.item.BlockItem;
 
 public class BloodEyeModItems {
 	public static final DeferredRegister<Item> REGISTRY = DeferredRegister.create(ForgeRegistries.ITEMS, BloodEyeMod.MODID);
-	public static final RegistryObject<Item> INVERTING_DEVICE = block(BloodEyeModBlocks.INVERTING_DEVICE, CreativeModeTab.TAB_REDSTONE);
+	public static final RegistryObject<Item> SANDSTONE_BRICKS = block(BloodEyeModBlocks.SANDSTONE_BRICKS, CreativeModeTab.TAB_BUILDING_BLOCKS);
 
 	private static RegistryObject<Item> block(RegistryObject<Block> block, CreativeModeTab tab) {
 		return REGISTRY.register(block.getId().getPath(), () -> new BlockItem(block.get(), new Item.Properties().tab(tab)));

@@ -4,7 +4,7 @@
  */
 package woowz.bloodeye.init;
 
-import woowz.bloodeye.block.RedstonenotBlock;
+import woowz.bloodeye.block.SandstoneBricksBlock;
 import woowz.bloodeye.BloodEyeMod;
 
 import net.minecraftforge.registries.RegistryObject;
@@ -15,5 +15,5 @@ import net.minecraft.world.level.block.Block;
 
 public class BloodEyeModBlocks {
 	public static final DeferredRegister<Block> REGISTRY = DeferredRegister.create(ForgeRegistries.BLOCKS, BloodEyeMod.MODID);
-	public static final RegistryObject<Block> INVERTING_DEVICE = REGISTRY.register("inverting_device", () -> new RedstonenotBlock());
+	public static final RegistryObject<Block> SANDSTONE_BRICKS = REGISTRY.register("sandstone_bricks", () -> new SandstoneBricksBlock());
 }

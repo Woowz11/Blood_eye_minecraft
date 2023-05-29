@@ -23,57 +23,6 @@
       }
     },
     {
-      "name": "Redstonenot",
-      "type": "block",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "inverting_device",
-      "metadata": {
-        "files": [
-          "src/main/java/woowz/bloodeye/block/entity/RedstonenotBlockEntity.java",
-          "src/main/resources/assets/blood_eye/models/block/inverting_device.json",
-          "src/main/resources/assets/blood_eye/blockstates/inverting_device.json",
-          "src/main/resources/assets/blood_eye/models/item/inverting_device.json",
-          "src/main/java/woowz/bloodeye/block/RedstonenotBlock.java"
-        ]
-      }
-    },
-    {
-      "name": "RedstonenotNeighbourBlockChanges",
-      "type": "procedure",
-      "sortid": 4,
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "redstonenot_neighbour_block_changes",
-      "metadata": {
-        "files": [
-          "src/main/java/woowz/bloodeye/procedures/RedstonenotNeighbourBlockChangesProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "blockstate",
-            "type": "blockstate"
-          },
-          {
-            "name": "x",
-            "type": "number"
-          },
-          {
-            "name": "y",
-            "type": "number"
-          },
-          {
-            "name": "z",
-            "type": "number"
-          },
-          {
-            "name": "world",
-            "type": "world"
-          }
-        ]
-      }
-    },
-    {
       "name": "GetRedstoneSignalx",
       "type": "procedure",
       "sortid": 3,
@@ -102,50 +51,6 @@
             "name": "world",
             "type": "world"
           }
-        ]
-      }
-    },
-    {
-      "name": "BottomBlockIsFull",
-      "type": "procedure",
-      "sortid": 5,
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "bottom_block_is_full",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/woowz/bloodeye/procedures/BottomBlockIsFullProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "x",
-            "type": "number"
-          },
-          {
-            "name": "y",
-            "type": "number"
-          },
-          {
-            "name": "z",
-            "type": "number"
-          },
-          {
-            "name": "world",
-            "type": "world"
-          }
-        ]
-      }
-    },
-    {
-      "name": "AlwaysOutputRedstone",
-      "type": "tag",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "always_output_redstone",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/blood_eye/tags/blocks/always_emit_redstone_15.json"
         ]
       }
     },
@@ -244,16 +149,31 @@
           }
         ]
       }
+    },
+    {
+      "name": "SandstoneBricks",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sandstone_bricks",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/blood_eye/models/block/sandstone_bricks.json",
+          "src/main/java/woowz/bloodeye/block/SandstoneBricksBlock.java",
+          "src/main/resources/assets/blood_eye/models/item/sandstone_bricks.json",
+          "src/main/resources/assets/blood_eye/blockstates/sandstone_bricks.json"
+        ]
+      }
     }
   ],
   "variable_elements": [],
   "sound_elements": [],
   "language_map": {
     "ru_ru": {
-      "block.blood_eye.inverting_device": "Инвертирующие Устройство"
+      "block.blood_eye.sandstone_bricks": "Песчанные Кирпичи"
     },
     "en_us": {
-      "block.blood_eye.inverting_device": "Inverting Device"
+      "block.blood_eye.sandstone_bricks": "Sandstone Bricks"
     }
   },
   "foldersRoot": {
