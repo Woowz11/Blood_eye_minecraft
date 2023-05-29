@@ -1,0 +1,9 @@
+{
+  "parent": "block/cube_bottom_top",
+  "textures": {
+    "bottom": "blood_eye:blocks/sandstone_bricks",
+    "top": "blood_eye:blocks/sandstone_bricks",
+    "side": "blood_eye:blocks/sandstone_bricks"
+  },
+  "render_type": "solid"
+}

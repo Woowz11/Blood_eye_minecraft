@@ -1,6 +1,9 @@
 {
   "replace": false,
   "values": [
-    "blood_eye:sandstone_bricks"
+    "blood_eye:sandstone_bricks_slab",
+    "blood_eye:sandstone_bricks",
+    "blood_eye:sandstone_bricks_stairs",
+    "blood_eye:sandstone_bricks_wall"
   ]
 }

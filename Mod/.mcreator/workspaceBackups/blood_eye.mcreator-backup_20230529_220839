@@ -23,57 +23,6 @@
       }
     },
     {
-      "name": "Redstonenot",
-      "type": "block",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "inverting_device",
-      "metadata": {
-        "files": [
-          "src/main/java/woowz/bloodeye/block/entity/RedstonenotBlockEntity.java",
-          "src/main/resources/assets/blood_eye/models/block/inverting_device.json",
-          "src/main/resources/assets/blood_eye/blockstates/inverting_device.json",
-          "src/main/resources/assets/blood_eye/models/item/inverting_device.json",
-          "src/main/java/woowz/bloodeye/block/RedstonenotBlock.java"
-        ]
-      }
-    },
-    {
-      "name": "RedstonenotNeighbourBlockChanges",
-      "type": "procedure",
-      "sortid": 4,
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "redstonenot_neighbour_block_changes",
-      "metadata": {
-        "files": [
-          "src/main/java/woowz/bloodeye/procedures/RedstonenotNeighbourBlockChangesProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "blockstate",
-            "type": "blockstate"
-          },
-          {
-            "name": "x",
-            "type": "number"
-          },
-          {
-            "name": "y",
-            "type": "number"
-          },
-          {
-            "name": "z",
-            "type": "number"
-          },
-          {
-            "name": "world",
-            "type": "world"
-          }
-        ]
-      }
-    },
-    {
       "name": "GetRedstoneSignalx",
       "type": "procedure",
       "sortid": 3,
@@ -102,50 +51,6 @@
             "name": "world",
             "type": "world"
           }
-        ]
-      }
-    },
-    {
-      "name": "BottomBlockIsFull",
-      "type": "procedure",
-      "sortid": 5,
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "bottom_block_is_full",
-      "metadata": {
-        "return_type": "logic",
-        "files": [
-          "src/main/java/woowz/bloodeye/procedures/BottomBlockIsFullProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "x",
-            "type": "number"
-          },
-          {
-            "name": "y",
-            "type": "number"
-          },
-          {
-            "name": "z",
-            "type": "number"
-          },
-          {
-            "name": "world",
-            "type": "world"
-          }
-        ]
-      }
-    },
-    {
-      "name": "AlwaysOutputRedstone",
-      "type": "tag",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "always_output_redstone",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/blood_eye/tags/blocks/always_emit_redstone_15.json"
         ]
       }
     },
@@ -246,33 +151,99 @@
       }
     },
     {
-      "name": "SetRedstone15",
-      "type": "procedure",
+      "name": "SandstoneBricks",
+      "type": "block",
+      "sortid": 10,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sandstone_bricks",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/blood_eye/models/block/sandstone_bricks.json",
+          "src/main/java/woowz/bloodeye/block/SandstoneBricksBlock.java",
+          "src/main/resources/assets/blood_eye/models/item/sandstone_bricks.json",
+          "src/main/resources/assets/blood_eye/blockstates/sandstone_bricks.json"
+        ]
+      }
+    },
+    {
+      "name": "SandstoneBricksslab",
+      "type": "block",
       "sortid": 9,
       "compiles": true,
       "locked_code": false,
-      "registry_name": "set_redstone_15",
+      "registry_name": "sandstone_bricks_slab",
       "metadata": {
         "files": [
-          "src/main/java/woowz/bloodeye/procedures/SetRedstone15Procedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "x",
-            "type": "number"
-          },
-          {
-            "name": "y",
-            "type": "number"
-          },
-          {
-            "name": "z",
-            "type": "number"
-          },
-          {
-            "name": "world",
-            "type": "world"
-          }
+          "src/main/java/woowz/bloodeye/block/SandstoneBricksslabBlock.java",
+          "src/main/resources/assets/blood_eye/models/block/sandstone_bricks_slab_full.json",
+          "src/main/resources/assets/blood_eye/models/block/sandstone_bricks_slab.json",
+          "src/main/resources/assets/blood_eye/models/item/sandstone_bricks_slab.json",
+          "src/main/resources/assets/blood_eye/models/block/sandstone_bricks_slab_top.json",
+          "src/main/resources/assets/blood_eye/blockstates/sandstone_bricks_slab.json"
+        ]
+      }
+    },
+    {
+      "name": "Sandstonebricksstairs",
+      "type": "block",
+      "sortid": 11,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sandstone_bricks_stairs",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/blood_eye/models/block/sandstone_bricks_stairs_outer.json",
+          "src/main/java/woowz/bloodeye/block/SandstonebricksstairsBlock.java",
+          "src/main/resources/assets/blood_eye/models/item/sandstone_bricks_stairs.json",
+          "src/main/resources/assets/blood_eye/blockstates/sandstone_bricks_stairs.json",
+          "src/main/resources/assets/blood_eye/models/block/sandstone_bricks_stairs.json",
+          "src/main/resources/assets/blood_eye/models/block/sandstone_bricks_stairs_inner.json"
+        ]
+      }
+    },
+    {
+      "name": "Sandstonebrickswall",
+      "type": "block",
+      "sortid": 12,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sandstone_bricks_wall",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/blood_eye/models/block/sandstone_bricks_wall_post.json",
+          "src/main/resources/assets/blood_eye/models/block/sandstone_bricks_wall_inventory.json",
+          "src/main/resources/assets/blood_eye/models/block/sandstone_bricks_wall_side_tall.json",
+          "src/main/resources/assets/blood_eye/blockstates/sandstone_bricks_wall.json",
+          "src/main/java/woowz/bloodeye/block/SandstonebrickswallBlock.java",
+          "src/main/resources/assets/blood_eye/models/block/sandstone_bricks_wall.json",
+          "src/main/resources/assets/blood_eye/models/item/sandstone_bricks_wall.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft1",
+      "type": "recipe",
+      "sortid": 14,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_1",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_1.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft2",
+      "type": "recipe",
+      "sortid": 13,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_2",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_2.json"
         ]
       }
     }
@@ -281,10 +252,16 @@
   "sound_elements": [],
   "language_map": {
     "ru_ru": {
-      "block.blood_eye.inverting_device": "Инвертирующие Устройство"
+      "block.blood_eye.sandstone_bricks_wall": "Sandstone Bricks Wall",
+      "block.blood_eye.sandstone_bricks": "Песчанные Кирпичи",
+      "block.blood_eye.sandstone_bricks_slab": "Sandstone Bricks Slab",
+      "block.blood_eye.sandstone_bricks_stairs": "Sandstone Bricks Stairs"
     },
     "en_us": {
-      "block.blood_eye.inverting_device": "Inverting Device"
+      "block.blood_eye.sandstone_bricks_wall": "Sandstone Bricks Wall",
+      "block.blood_eye.sandstone_bricks": "Sandstone Bricks",
+      "block.blood_eye.sandstone_bricks_slab": "Sandstone Bricks Slab",
+      "block.blood_eye.sandstone_bricks_stairs": "Sandstone Bricks Stairs"
     }
   },
   "foldersRoot": {

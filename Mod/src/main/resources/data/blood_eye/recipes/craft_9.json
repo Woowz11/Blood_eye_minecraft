@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "0 ",
+    "23"
+  ],
+  "key": {
+    "0": {
+      "item": "minecraft:polished_blackstone_bricks"
+    },
+    "2": {
+      "item": "minecraft:polished_blackstone_bricks"
+    },
+    "3": {
+      "item": "minecraft:polished_blackstone_bricks"
+    }
+  },
+  "result": {
+    "item": "minecraft:polished_blackstone_brick_stairs",
+    "count": 2
+  }
+}

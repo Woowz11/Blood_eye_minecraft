@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 1,
+  "ingredient": {
+    "item": "blood_eye:sandstone_bricks"
+  },
+  "result": "blood_eye:sandstone_bricks_wall"
+}
