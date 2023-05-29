@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "0 ",
+    "23"
+  ],
+  "key": {
+    "0": {
+      "item": "minecraft:mud_bricks"
+    },
+    "2": {
+      "item": "minecraft:mud_bricks"
+    },
+    "3": {
+      "item": "minecraft:mud_bricks"
+    }
+  },
+  "result": {
+    "item": "minecraft:mud_brick_stairs",
+    "count": 2
+  }
+}

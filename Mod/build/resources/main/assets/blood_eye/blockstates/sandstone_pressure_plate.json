@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "powered=false": {
+      "model": "blood_eye:block/sandstone_pressure_plate"
+    },
+    "powered=true": {
+      "model": "blood_eye:block/sandstone_pressure_plate_down"
+    }
+  }
+}

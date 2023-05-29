@@ -1,6 +1,7 @@
 {
+  "block.blood_eye.sandstone_bricks_wall": "Sandstone Bricks Wall",
   "block.blood_eye.sandstone_bricks": "Sandstone Bricks",
   "block.blood_eye.sandstone_bricks_slab": "Sandstone Bricks Slab",
   "block.blood_eye.sandstone_bricks_stairs": "Sandstone Bricks Stairs",
-  "block.blood_eye.sandstonebrickswall": "Sandstone Bricks Wall"
+  "block.blood_eye.sandstone_pressure_plate": "Sandstone Pressure Plate"
 }

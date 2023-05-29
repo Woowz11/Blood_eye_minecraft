@@ -21,6 +21,7 @@ public class BloodEyeModItems {
 	public static final RegistryObject<Item> SANDSTONE_BRICKS = block(BloodEyeModBlocks.SANDSTONE_BRICKS, CreativeModeTab.TAB_BUILDING_BLOCKS);
 	public static final RegistryObject<Item> SANDSTONE_BRICKS_STAIRS = block(BloodEyeModBlocks.SANDSTONE_BRICKS_STAIRS, CreativeModeTab.TAB_BUILDING_BLOCKS);
 	public static final RegistryObject<Item> SANDSTONE_BRICKS_WALL = block(BloodEyeModBlocks.SANDSTONE_BRICKS_WALL, CreativeModeTab.TAB_BUILDING_BLOCKS);
+	public static final RegistryObject<Item> SANDSTONE_PRESSURE_PLATE = block(BloodEyeModBlocks.SANDSTONE_PRESSURE_PLATE, CreativeModeTab.TAB_REDSTONE);
 
 	private static RegistryObject<Item> block(RegistryObject<Block> block, CreativeModeTab tab) {
 		return REGISTRY.register(block.getId().getPath(), () -> new BlockItem(block.get(), new Item.Properties().tab(tab)));

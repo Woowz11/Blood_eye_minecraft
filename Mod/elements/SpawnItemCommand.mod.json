@@ -1,0 +1,9 @@
+{
+  "_fv": 39,
+  "_type": "command",
+  "definition": {
+    "commandName": "spawnitem",
+    "permissionLevel": "2",
+    "argsxml": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"args_start\" deletable=\"false\" x=\"40\" y=\"40\"><next><block type=\"blockpos\"><field name=\"name\">position</field><statement name=\"args\"><block type=\"item\"><field name=\"name\">item</field><statement name=\"args\"><block type=\"number_min\"><field name=\"name\">pickup_time_ticks</field><field name=\"min\">0</field><statement name=\"args\"><block type=\"logic\"><field name=\"name\">despawn</field><statement name=\"args\"><block type=\"call_procedure\"><field name=\"procedure\">SpawnItemCommandProcedure</field></block></statement></block></statement></block></statement></block></statement></block></next></block></xml>"
+  }
+}

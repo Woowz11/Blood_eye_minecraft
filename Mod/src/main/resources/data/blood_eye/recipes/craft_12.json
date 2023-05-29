@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "01",
+    "23"
+  ],
+  "key": {
+    "0": {
+      "item": "minecraft:sand"
+    },
+    "1": {
+      "item": "minecraft:sandstone"
+    },
+    "2": {
+      "item": "minecraft:sandstone"
+    },
+    "3": {
+      "item": "minecraft:sand"
+    }
+  },
+  "result": {
+    "item": "blood_eye:sandstone_bricks",
+    "count": 4
+  }
+}

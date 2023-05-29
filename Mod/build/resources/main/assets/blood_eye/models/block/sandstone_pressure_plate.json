@@ -1,0 +1,7 @@
+{
+  "parent": "block/pressure_plate_up",
+  "textures": {
+    "texture": "blood_eye:blocks/sandstone_top"
+  },
+  "render_type": "solid"
+}

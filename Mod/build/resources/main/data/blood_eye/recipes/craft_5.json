@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "0 ",
+    "23"
+  ],
+  "key": {
+    "0": {
+      "item": "minecraft:deepslate_tiles"
+    },
+    "2": {
+      "item": "minecraft:deepslate_tiles"
+    },
+    "3": {
+      "item": "minecraft:deepslate_tiles"
+    }
+  },
+  "result": {
+    "item": "minecraft:deepslate_tile_stairs",
+    "count": 2
+  }
+}
