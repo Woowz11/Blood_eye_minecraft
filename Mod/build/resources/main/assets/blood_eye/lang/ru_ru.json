@@ -1,7 +1,7 @@
 {
-  "block.blood_eye.sandstone_bricks_wall": "Ограда из Песчанных Кирпичей",
-  "block.blood_eye.sandstone_bricks": "Песчанные Кирпичи",
-  "block.blood_eye.sandstone_bricks_slab": "Полублок из Песчанных Кирпичей",
-  "block.blood_eye.sandstone_bricks_stairs": "Ступеньки из Песчанных Кирпичей",
-  "block.blood_eye.sandstone_pressure_plate": "Sandstone Pressure Plate"
+  "block.blood_eye.sandstone_bricks_wall": "Ограда из песчанных кирпичей",
+  "block.blood_eye.sandstone_bricks": "Песчанные кирпичи",
+  "block.blood_eye.sandstone_bricks_slab": "Полублок из песчанных кирпичей",
+  "block.blood_eye.sandstone_bricks_stairs": "Ступеньки из песчанных кирпичей",
+  "block.blood_eye.sandstone_pressure_plate": "Нажимная плита из песчанника"
 }

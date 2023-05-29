@@ -25,7 +25,7 @@ public class SpawnItemCommandProcedureProcedure {
 							return 0;
 						}
 					}
-				}.getX()), (new Object() {
+				}.getX() + 0.5), (new Object() {
 					public double getY() {
 						try {
 							return BlockPosArgument.getLoadedBlockPos(arguments, "position").getY();
@@ -34,7 +34,7 @@ public class SpawnItemCommandProcedureProcedure {
 							return 0;
 						}
 					}
-				}.getY()), (new Object() {
+				}.getY() + 0.5), (new Object() {
 					public double getZ() {
 						try {
 							return BlockPosArgument.getLoadedBlockPos(arguments, "position").getZ();
@@ -43,7 +43,7 @@ public class SpawnItemCommandProcedureProcedure {
 							return 0;
 						}
 					}
-				}.getZ()), (ItemArgument.getItem(arguments, "item").getItem().getDefaultInstance()));
+				}.getZ() + 0.5), (ItemArgument.getItem(arguments, "item").getItem().getDefaultInstance()));
 				entityToSpawn.setPickUpDelay((int) DoubleArgumentType.getDouble(arguments, "pickup_time_ticks"));
 				_level.addFreshEntity(entityToSpawn);
 			}
@@ -58,7 +58,7 @@ public class SpawnItemCommandProcedureProcedure {
 							return 0;
 						}
 					}
-				}.getX()), (new Object() {
+				}.getX() + 0.5), (new Object() {
 					public double getY() {
 						try {
 							return BlockPosArgument.getLoadedBlockPos(arguments, "position").getY();
@@ -67,7 +67,7 @@ public class SpawnItemCommandProcedureProcedure {
 							return 0;
 						}
 					}
-				}.getY()), (new Object() {
+				}.getY() + 0.5), (new Object() {
 					public double getZ() {
 						try {
 							return BlockPosArgument.getLoadedBlockPos(arguments, "position").getZ();
@@ -76,7 +76,7 @@ public class SpawnItemCommandProcedureProcedure {
 							return 0;
 						}
 					}
-				}.getZ()), (ItemArgument.getItem(arguments, "item").getItem().getDefaultInstance()));
+				}.getZ() + 0.5), (ItemArgument.getItem(arguments, "item").getItem().getDefaultInstance()));
 				entityToSpawn.setPickUpDelay((int) DoubleArgumentType.getDouble(arguments, "pickup_time_ticks"));
 				entityToSpawn.setUnlimitedLifetime();
 				_level.addFreshEntity(entityToSpawn);

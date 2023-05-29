@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "0 ",
+    "23"
+  ],
+  "key": {
+    "0": {
+      "item": "minecraft:polished_diorite"
+    },
+    "2": {
+      "item": "minecraft:polished_diorite"
+    },
+    "3": {
+      "item": "minecraft:polished_diorite"
+    }
+  },
+  "result": {
+    "item": "minecraft:polished_diorite_stairs",
+    "count": 2
+  }
+}

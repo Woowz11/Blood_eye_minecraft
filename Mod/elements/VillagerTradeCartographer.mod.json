@@ -1,0 +1,87 @@
+{
+  "_fv": 39,
+  "_type": "villagertrade",
+  "definition": {
+    "tradeEntries": [
+      {
+        "villagerProfession": {
+          "value": "CARTOGRAPHER"
+        },
+        "entries": [
+          {
+            "price1": {
+              "value": "Items.MAP"
+            },
+            "countPrice1": 8,
+            "price2": {
+              "value": ""
+            },
+            "countPrice2": 1,
+            "offer": {
+              "value": "Items.EMERALD"
+            },
+            "countOffer": 3,
+            "level": 1,
+            "maxTrades": 12,
+            "xp": 5,
+            "priceMultiplier": 0.05
+          },
+          {
+            "price1": {
+              "value": "Items.PIGLIN_BANNER_PATTERN"
+            },
+            "countPrice1": 1,
+            "price2": {
+              "value": ""
+            },
+            "countPrice2": 1,
+            "offer": {
+              "value": "Blocks.EMERALD_BLOCK"
+            },
+            "countOffer": 8,
+            "level": 5,
+            "maxTrades": 2,
+            "xp": 50,
+            "priceMultiplier": 0.0
+          },
+          {
+            "price1": {
+              "value": "Items.RECOVERY_COMPASS"
+            },
+            "countPrice1": 1,
+            "price2": {
+              "value": ""
+            },
+            "countPrice2": 1,
+            "offer": {
+              "value": "Blocks.EMERALD_BLOCK"
+            },
+            "countOffer": 1,
+            "level": 3,
+            "maxTrades": 2,
+            "xp": 40,
+            "priceMultiplier": 0.05
+          },
+          {
+            "price1": {
+              "value": "Items.COMPASS"
+            },
+            "countPrice1": 1,
+            "price2": {
+              "value": "Items.EMERALD"
+            },
+            "countPrice2": 16,
+            "offer": {
+              "value": "Items.RECOVERY_COMPASS"
+            },
+            "countOffer": 1,
+            "level": 4,
+            "maxTrades": 3,
+            "xp": 40,
+            "priceMultiplier": 0.05
+          }
+        ]
+      }
+    ]
+  }
+}

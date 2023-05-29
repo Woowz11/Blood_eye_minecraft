@@ -579,38 +579,6 @@
       }
     },
     {
-      "name": "NewHelpCommandProcedure",
-      "type": "procedure",
-      "sortid": 39,
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "new_help_command_procedure",
-      "metadata": {
-        "files": [
-          "src/main/java/woowz/bloodeye/procedures/NewHelpCommandProcedureProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ]
-      }
-    },
-    {
-      "name": "NewHelpCommand",
-      "type": "command",
-      "sortid": 40,
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "oldhelp_command",
-      "metadata": {
-        "files": [
-          "src/main/java/woowz/bloodeye/command/NewHelpCommandCommand.java"
-        ]
-      }
-    },
-    {
       "name": "FirecommandProcedur",
       "type": "procedure",
       "sortid": 41,
@@ -1044,17 +1012,171 @@
           "src/main/resources/data/blood_eye/recipes/craft_37.json"
         ]
       }
+    },
+    {
+      "name": "PlaceFire",
+      "type": "procedure",
+      "sortid": 74,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "place_fire",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/procedures/PlaceFireProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "HardmodeEntityFire",
+      "type": "procedure",
+      "sortid": 75,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "hardmode_entity_fire",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "RandomCommand",
+      "type": "procedure",
+      "sortid": 76,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "random_command",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/procedures/RandomCommandProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "arguments",
+            "type": "cmdcontext"
+          },
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      }
+    },
+    {
+      "name": "RandomNumberCommand",
+      "type": "command",
+      "sortid": 77,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "random_number_command",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/command/RandomNumberCommandCommand.java"
+        ]
+      }
+    },
+    {
+      "name": "VillagerTrade",
+      "type": "villagertrade",
+      "sortid": 79,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "villager_trade",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "VillagerTradeShepherd",
+      "type": "villagertrade",
+      "sortid": 78,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "villager_trade_shepherd",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "VillageTradeCleric",
+      "type": "villagertrade",
+      "sortid": 80,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "village_trade_cleric",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "VillagerTradeCartographer",
+      "type": "villagertrade",
+      "sortid": 81,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "villager_trade_cartographer",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "VillagerTradeWandering",
+      "type": "villagertrade",
+      "sortid": 82,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "villager_trade_wandering",
+      "metadata": {
+        "files": []
+      }
     }
   ],
   "variable_elements": [],
   "sound_elements": [],
   "language_map": {
     "ru_ru": {
-      "block.blood_eye.sandstone_bricks_wall": "Ограда из Песчанных Кирпичей",
-      "block.blood_eye.sandstone_bricks": "Песчанные Кирпичи",
-      "block.blood_eye.sandstone_bricks_slab": "Полублок из Песчанных Кирпичей",
-      "block.blood_eye.sandstone_bricks_stairs": "Ступеньки из Песчанных Кирпичей",
-      "block.blood_eye.sandstone_pressure_plate": "Нажимная Плита из Песчанника"
+      "block.blood_eye.sandstone_bricks_wall": "Ограда из песчанных кирпичей",
+      "block.blood_eye.sandstone_bricks": "Песчанные кирпичи",
+      "block.blood_eye.sandstone_bricks_slab": "Полублок из песчанных кирпичей",
+      "block.blood_eye.sandstone_bricks_stairs": "Ступеньки из песчанных кирпичей",
+      "block.blood_eye.sandstone_pressure_plate": "Нажимная плита из песчанника"
     },
     "en_us": {
       "block.blood_eye.sandstone_bricks_wall": "Sandstone Bricks Wall",

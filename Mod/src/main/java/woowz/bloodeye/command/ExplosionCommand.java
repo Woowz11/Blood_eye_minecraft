@@ -23,8 +23,8 @@ import com.mojang.brigadier.arguments.BoolArgumentType;
 public class ExplosionCommand {
 	@SubscribeEvent
 	public static void registerCommand(RegisterCommandsEvent event) {
-		event.getDispatcher().register(Commands.literal("explosion").requires(s -> s.hasPermission(2))
-				.then(Commands.argument("position", BlockPosArgument.blockPos()).then(Commands.argument("power", DoubleArgumentType.doubleArg(0, 10)).then(Commands.argument("destroy_drop", BoolArgumentType.bool()).executes(arguments -> {
+		event.getDispatcher().register(Commands.literal("explode").requires(s -> s.hasPermission(2))
+				.then(Commands.argument("position", BlockPosArgument.blockPos()).then(Commands.argument("power", DoubleArgumentType.doubleArg(0, 30)).then(Commands.argument("destroy_drop", BoolArgumentType.bool()).executes(arguments -> {
 					ServerLevel world = arguments.getSource().getLevel();
 					double x = arguments.getSource().getPosition().x();
 					double y = arguments.getSource().getPosition().y();

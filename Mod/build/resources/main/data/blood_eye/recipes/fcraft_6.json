@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smelting",
+  "experience": 5,
+  "cookingtime": 100,
+  "ingredient": {
+    "item": "minecraft:infested_chiseled_stone_bricks"
+  },
+  "result": "minecraft:chiseled_stone_bricks"
+}

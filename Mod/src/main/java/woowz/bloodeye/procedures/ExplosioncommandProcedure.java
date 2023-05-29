@@ -72,7 +72,7 @@ public class ExplosioncommandProcedure {
 							return 0;
 						}
 					}
-				}.getZ()), (float) DoubleArgumentType.getDouble(arguments, "power"), Explosion.BlockInteraction.NONE);
+				}.getZ()), (float) DoubleArgumentType.getDouble(arguments, "power"), Explosion.BlockInteraction.BREAK);
 		}
 	}
 }

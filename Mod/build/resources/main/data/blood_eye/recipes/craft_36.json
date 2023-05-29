@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "0 ",
+    "23"
+  ],
+  "key": {
+    "0": {
+      "item": "minecraft:smooth_red_sandstone"
+    },
+    "2": {
+      "item": "minecraft:smooth_red_sandstone"
+    },
+    "3": {
+      "item": "minecraft:smooth_red_sandstone"
+    }
+  },
+  "result": {
+    "item": "minecraft:smooth_red_sandstone_stairs",
+    "count": 2
+  }
+}
