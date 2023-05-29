@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "0 ",
+    "23"
+  ],
+  "key": {
+    "0": {
+      "item": "minecraft:andesite"
+    },
+    "2": {
+      "item": "minecraft:andesite"
+    },
+    "3": {
+      "item": "minecraft:andesite"
+    }
+  },
+  "result": {
+    "item": "minecraft:andesite_stairs",
+    "count": 2
+  }
+}

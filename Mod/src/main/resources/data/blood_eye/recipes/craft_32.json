@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "0 ",
+    "23"
+  ],
+  "key": {
+    "0": {
+      "item": "minecraft:smooth_quartz"
+    },
+    "2": {
+      "item": "minecraft:smooth_quartz"
+    },
+    "3": {
+      "item": "minecraft:smooth_quartz"
+    }
+  },
+  "result": {
+    "item": "minecraft:smooth_quartz_stairs",
+    "count": 2
+  }
+}

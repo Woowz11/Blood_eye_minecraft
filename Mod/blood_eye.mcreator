@@ -641,6 +641,409 @@
           "src/main/java/woowz/bloodeye/command/FireCommandCommand.java"
         ]
       }
+    },
+    {
+      "name": "Craft14",
+      "type": "recipe",
+      "sortid": 43,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_14",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_14.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft15",
+      "type": "recipe",
+      "sortid": 44,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_15",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_15.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft16",
+      "type": "recipe",
+      "sortid": 45,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_16",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_16.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft17",
+      "type": "recipe",
+      "sortid": 46,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_17",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_17.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft18",
+      "type": "recipe",
+      "sortid": 47,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_18",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_18.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft19",
+      "type": "recipe",
+      "sortid": 48,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_19",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_19.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft20",
+      "type": "recipe",
+      "sortid": 49,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_20",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_20.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft21",
+      "type": "recipe",
+      "sortid": 50,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_21",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_21.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft22",
+      "type": "recipe",
+      "sortid": 51,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_22",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_22.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft23",
+      "type": "recipe",
+      "sortid": 52,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_23",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_23.json"
+        ]
+      }
+    },
+    {
+      "name": "Fcraft0",
+      "type": "recipe",
+      "sortid": 53,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fcraft_0",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/fcraft_0.json"
+        ]
+      }
+    },
+    {
+      "name": "Fcraft1",
+      "type": "recipe",
+      "sortid": 54,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fcraft_1",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/fcraft_1.json"
+        ]
+      }
+    },
+    {
+      "name": "Fcraft2",
+      "type": "recipe",
+      "sortid": 55,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fcraft_2",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/fcraft_2.json"
+        ]
+      }
+    },
+    {
+      "name": "Fcraft3",
+      "type": "recipe",
+      "sortid": 56,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fcraft_3",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/fcraft_3.json"
+        ]
+      }
+    },
+    {
+      "name": "Fcraft4",
+      "type": "recipe",
+      "sortid": 57,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fcraft_4",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/fcraft_4.json"
+        ]
+      }
+    },
+    {
+      "name": "Fcraft5",
+      "type": "recipe",
+      "sortid": 58,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fcraft_5",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/fcraft_5.json"
+        ]
+      }
+    },
+    {
+      "name": "Fcraft6",
+      "type": "recipe",
+      "sortid": 59,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fcraft_6",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/fcraft_6.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft24",
+      "type": "recipe",
+      "sortid": 60,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_24",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_24.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft25",
+      "type": "recipe",
+      "sortid": 61,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_25",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_25.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft26",
+      "type": "recipe",
+      "sortid": 62,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_26",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_26.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft27",
+      "type": "recipe",
+      "sortid": 63,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_27",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_27.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft28",
+      "type": "recipe",
+      "sortid": 64,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_28",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_28.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft29",
+      "type": "recipe",
+      "sortid": 65,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_29",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_29.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft30",
+      "type": "recipe",
+      "sortid": 66,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_30",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_30.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft31",
+      "type": "recipe",
+      "sortid": 67,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_31",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_31.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft32",
+      "type": "recipe",
+      "sortid": 68,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_32",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_32.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft33",
+      "type": "recipe",
+      "sortid": 69,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_33",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_33.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft34",
+      "type": "recipe",
+      "sortid": 70,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_34",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_34.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft35",
+      "type": "recipe",
+      "sortid": 71,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_35",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_35.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft36",
+      "type": "recipe",
+      "sortid": 72,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_36",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_36.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft37",
+      "type": "recipe",
+      "sortid": 73,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_37",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_37.json"
+        ]
+      }
     }
   ],
   "variable_elements": [],

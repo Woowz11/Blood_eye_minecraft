@@ -453,6 +453,363 @@
           "src/main/resources/data/blood_eye/recipes/craft_12.json"
         ]
       }
+    },
+    {
+      "name": "RottenFleshComposter",
+      "type": "itemextension",
+      "sortid": 30,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "rotten_flesh_composter",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "PoisonPotatoComposter",
+      "type": "itemextension",
+      "sortid": 31,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "poison_potato_composter",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "SandstonePressPlate",
+      "type": "block",
+      "sortid": 32,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sandstone_pressure_plate",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/blood_eye/models/block/sandstone_pressure_plate.json",
+          "src/main/java/woowz/bloodeye/block/SandstonePressPlateBlock.java",
+          "src/main/resources/assets/blood_eye/blockstates/sandstone_pressure_plate.json",
+          "src/main/resources/assets/blood_eye/models/block/sandstone_pressure_plate_down.json",
+          "src/main/resources/assets/blood_eye/models/item/sandstone_pressure_plate.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft13",
+      "type": "recipe",
+      "sortid": 33,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_13",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_13.json"
+        ]
+      }
+    },
+    {
+      "name": "Explosioncommand",
+      "type": "procedure",
+      "sortid": 34,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "explosioncommand",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/procedures/ExplosioncommandProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "arguments",
+            "type": "cmdcontext"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Explosion",
+      "type": "command",
+      "sortid": 37,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "explosion_command",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/command/ExplosionCommand.java"
+        ]
+      }
+    },
+    {
+      "name": "SpawnItemCommand",
+      "type": "command",
+      "sortid": 36,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "spawnitem_command",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/command/SpawnItemCommandCommand.java"
+        ]
+      }
+    },
+    {
+      "name": "SpawnItemCommandProcedure",
+      "type": "procedure",
+      "sortid": 38,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "spawn_item_command_procedure",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/procedures/SpawnItemCommandProcedureProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "arguments",
+            "type": "cmdcontext"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "NewHelpCommandProcedure",
+      "type": "procedure",
+      "sortid": 39,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "new_help_command_procedure",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/procedures/NewHelpCommandProcedureProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      }
+    },
+    {
+      "name": "NewHelpCommand",
+      "type": "command",
+      "sortid": 40,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "oldhelp_command",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/command/NewHelpCommandCommand.java"
+        ]
+      }
+    },
+    {
+      "name": "FirecommandProcedur",
+      "type": "procedure",
+      "sortid": 41,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "firecommand_procedur",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/procedures/FirecommandProcedurProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "arguments",
+            "type": "cmdcontext"
+          }
+        ]
+      }
+    },
+    {
+      "name": "FireCommand",
+      "type": "command",
+      "sortid": 42,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fire_command",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/command/FireCommandCommand.java"
+        ]
+      }
+    },
+    {
+      "name": "Craft14",
+      "type": "recipe",
+      "sortid": 43,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_14",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_14.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft15",
+      "type": "recipe",
+      "sortid": 44,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_15",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_15.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft16",
+      "type": "recipe",
+      "sortid": 45,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_16",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_16.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft17",
+      "type": "recipe",
+      "sortid": 46,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_17",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_17.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft18",
+      "type": "recipe",
+      "sortid": 47,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_18",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_18.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft19",
+      "type": "recipe",
+      "sortid": 48,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_19",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_19.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft20",
+      "type": "recipe",
+      "sortid": 49,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_20",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_20.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft21",
+      "type": "recipe",
+      "sortid": 50,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_21",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_21.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft22",
+      "type": "recipe",
+      "sortid": 51,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_22",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_22.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft23",
+      "type": "recipe",
+      "sortid": 52,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_23",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_23.json"
+        ]
+      }
+    },
+    {
+      "name": "Fcraft0",
+      "type": "recipe",
+      "sortid": 53,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fcraft_0",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/fcraft_0.json"
+        ]
+      }
+    },
+    {
+      "name": "Fcraft1",
+      "type": "recipe",
+      "sortid": 54,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fcraft_1",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/fcraft_1.json"
+        ]
+      }
+    },
+    {
+      "name": "Fcraft2",
+      "type": "recipe",
+      "sortid": 55,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fcraft_2",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/fcraft_2.json"
+        ]
+      }
     }
   ],
   "variable_elements": [],
@@ -462,13 +819,15 @@
       "block.blood_eye.sandstone_bricks_wall": "Ограда из Песчанных Кирпичей",
       "block.blood_eye.sandstone_bricks": "Песчанные Кирпичи",
       "block.blood_eye.sandstone_bricks_slab": "Полублок из Песчанных Кирпичей",
-      "block.blood_eye.sandstone_bricks_stairs": "Ступеньки из Песчанных Кирпичей"
+      "block.blood_eye.sandstone_bricks_stairs": "Ступеньки из Песчанных Кирпичей",
+      "block.blood_eye.sandstone_pressure_plate": "Нажимная Плита из Песчанника"
     },
     "en_us": {
       "block.blood_eye.sandstone_bricks_wall": "Sandstone Bricks Wall",
       "block.blood_eye.sandstone_bricks": "Sandstone Bricks",
       "block.blood_eye.sandstone_bricks_slab": "Sandstone Bricks Slab",
-      "block.blood_eye.sandstone_bricks_stairs": "Sandstone Bricks Stairs"
+      "block.blood_eye.sandstone_bricks_stairs": "Sandstone Bricks Stairs",
+      "block.blood_eye.sandstone_pressure_plate": "Sandstone Pressure Plate"
     }
   },
   "foldersRoot": {

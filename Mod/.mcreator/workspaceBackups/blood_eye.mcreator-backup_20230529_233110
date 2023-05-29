@@ -428,22 +428,237 @@
           "src/main/resources/data/blood_eye/recipes/sccraft_3.json"
         ]
       }
+    },
+    {
+      "name": "Walls",
+      "type": "tag",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "walls",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/minecraft/tags/blocks/walls.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft12",
+      "type": "recipe",
+      "sortid": 29,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_12",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_12.json"
+        ]
+      }
+    },
+    {
+      "name": "RottenFleshComposter",
+      "type": "itemextension",
+      "sortid": 30,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "rotten_flesh_composter",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "PoisonPotatoComposter",
+      "type": "itemextension",
+      "sortid": 31,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "poison_potato_composter",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "SandstonePressPlate",
+      "type": "block",
+      "sortid": 32,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sandstone_pressure_plate",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/blood_eye/models/block/sandstone_pressure_plate.json",
+          "src/main/java/woowz/bloodeye/block/SandstonePressPlateBlock.java",
+          "src/main/resources/assets/blood_eye/blockstates/sandstone_pressure_plate.json",
+          "src/main/resources/assets/blood_eye/models/block/sandstone_pressure_plate_down.json",
+          "src/main/resources/assets/blood_eye/models/item/sandstone_pressure_plate.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft13",
+      "type": "recipe",
+      "sortid": 33,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_13",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_13.json"
+        ]
+      }
+    },
+    {
+      "name": "Explosioncommand",
+      "type": "procedure",
+      "sortid": 34,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "explosioncommand",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/procedures/ExplosioncommandProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "arguments",
+            "type": "cmdcontext"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Explosion",
+      "type": "command",
+      "sortid": 37,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "explosion_command",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/command/ExplosionCommand.java"
+        ]
+      }
+    },
+    {
+      "name": "SpawnItemCommand",
+      "type": "command",
+      "sortid": 36,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "spawnitem_command",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/command/SpawnItemCommandCommand.java"
+        ]
+      }
+    },
+    {
+      "name": "SpawnItemCommandProcedure",
+      "type": "procedure",
+      "sortid": 38,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "spawn_item_command_procedure",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/procedures/SpawnItemCommandProcedureProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "arguments",
+            "type": "cmdcontext"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "NewHelpCommandProcedure",
+      "type": "procedure",
+      "sortid": 39,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "new_help_command_procedure",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/procedures/NewHelpCommandProcedureProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      }
+    },
+    {
+      "name": "NewHelpCommand",
+      "type": "command",
+      "sortid": 40,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "oldhelp_command",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/command/NewHelpCommandCommand.java"
+        ]
+      }
+    },
+    {
+      "name": "FirecommandProcedur",
+      "type": "procedure",
+      "sortid": 41,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "firecommand_procedur",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/procedures/FirecommandProcedurProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "arguments",
+            "type": "cmdcontext"
+          }
+        ]
+      }
+    },
+    {
+      "name": "FireCommand",
+      "type": "command",
+      "sortid": 42,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fire_command",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/command/FireCommandCommand.java"
+        ]
+      }
     }
   ],
   "variable_elements": [],
   "sound_elements": [],
   "language_map": {
     "ru_ru": {
-      "block.blood_eye.sandstone_bricks_wall": "Sandstone Bricks Wall",
+      "block.blood_eye.sandstone_bricks_wall": "Ограда из Песчанных Кирпичей",
       "block.blood_eye.sandstone_bricks": "Песчанные Кирпичи",
-      "block.blood_eye.sandstone_bricks_slab": "Sandstone Bricks Slab",
-      "block.blood_eye.sandstone_bricks_stairs": "Sandstone Bricks Stairs"
+      "block.blood_eye.sandstone_bricks_slab": "Полублок из Песчанных Кирпичей",
+      "block.blood_eye.sandstone_bricks_stairs": "Ступеньки из Песчанных Кирпичей",
+      "block.blood_eye.sandstone_pressure_plate": "Нажимная Плита из Песчанника"
     },
     "en_us": {
       "block.blood_eye.sandstone_bricks_wall": "Sandstone Bricks Wall",
       "block.blood_eye.sandstone_bricks": "Sandstone Bricks",
       "block.blood_eye.sandstone_bricks_slab": "Sandstone Bricks Slab",
-      "block.blood_eye.sandstone_bricks_stairs": "Sandstone Bricks Stairs"
+      "block.blood_eye.sandstone_bricks_stairs": "Sandstone Bricks Stairs",
+      "block.blood_eye.sandstone_pressure_plate": "Sandstone Pressure Plate"
     }
   },
   "foldersRoot": {
