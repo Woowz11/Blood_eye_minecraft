@@ -17,7 +17,7 @@ public class RandomCommandProcedure {
 			return;
 		String result = "";
 		if (DoubleArgumentType.getDouble(arguments, "min") > DoubleArgumentType.getDouble(arguments, "max")) {
-			result = "\u00A74ERROR:\\n\u00A74Min cannot be greater than Max!";
+			result = "\u00A7cERROR: Min cannot be greater than Max!";
 		} else {
 			if (BoolArgumentType.getBool(arguments, "fractional")) {
 				result = "" + Mth.nextDouble(RandomSource.create(), DoubleArgumentType.getDouble(arguments, "min"), DoubleArgumentType.getDouble(arguments, "max"));

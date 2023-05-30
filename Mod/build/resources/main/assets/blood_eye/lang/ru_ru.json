@@ -2,6 +2,8 @@
   "block.blood_eye.sandstone_bricks_wall": "Ограда из песчанных кирпичей",
   "block.blood_eye.sandstone_bricks": "Песчанные кирпичи",
   "block.blood_eye.sandstone_bricks_slab": "Полублок из песчанных кирпичей",
+  "block.blood_eye.poison_ivy": "Ядовитый Плющ",
   "block.blood_eye.sandstone_bricks_stairs": "Ступеньки из песчанных кирпичей",
-  "block.blood_eye.sandstone_pressure_plate": "Нажимная плита из песчанника"
+  "block.blood_eye.sandstone_pressure_plate": "Нажимная плита из песчанника",
+  "block.blood_eye.nether_bush": "Куст Нижнего Мира"
 }

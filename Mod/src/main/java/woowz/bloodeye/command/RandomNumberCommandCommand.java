@@ -22,18 +22,19 @@ public class RandomNumberCommandCommand {
 	public static void registerCommand(RegisterCommandsEvent event) {
 		event.getDispatcher().register(Commands.literal("random")
 
-				.then(Commands.argument("min", DoubleArgumentType.doubleArg()).then(Commands.argument("max", DoubleArgumentType.doubleArg()).then(Commands.argument("fractional", BoolArgumentType.bool()).executes(arguments -> {
-					ServerLevel world = arguments.getSource().getLevel();
-					double x = arguments.getSource().getPosition().x();
-					double y = arguments.getSource().getPosition().y();
-					double z = arguments.getSource().getPosition().z();
-					Entity entity = arguments.getSource().getEntity();
-					if (entity == null)
-						entity = FakePlayerFactory.getMinecraft(world);
-					Direction direction = entity.getDirection();
+				.then(Commands.argument("min", DoubleArgumentType.doubleArg(-1000000000, 1000000000))
+						.then(Commands.argument("max", DoubleArgumentType.doubleArg(-1000000000, 1000000000)).then(Commands.argument("fractional", BoolArgumentType.bool()).executes(arguments -> {
+							ServerLevel world = arguments.getSource().getLevel();
+							double x = arguments.getSource().getPosition().x();
+							double y = arguments.getSource().getPosition().y();
+							double z = arguments.getSource().getPosition().z();
+							Entity entity = arguments.getSource().getEntity();
+							if (entity == null)
+								entity = FakePlayerFactory.getMinecraft(world);
+							Direction direction = entity.getDirection();
 
-					RandomCommandProcedure.execute(arguments, entity);
-					return 0;
-				})))));
+							RandomCommandProcedure.execute(arguments, entity);
+							return 0;
+						})))));
 	}
 }

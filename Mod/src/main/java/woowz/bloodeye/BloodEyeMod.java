@@ -14,6 +14,7 @@
 package woowz.bloodeye;
 
 import woowz.bloodeye.init.BloodEyeModItems;
+import woowz.bloodeye.init.BloodEyeModFeatures;
 import woowz.bloodeye.init.BloodEyeModBlocks;
 
 import org.apache.logging.log4j.Logger;
@@ -53,6 +54,8 @@ public class BloodEyeMod {
 
 		BloodEyeModBlocks.REGISTRY.register(bus);
 		BloodEyeModItems.REGISTRY.register(bus);
+
+		BloodEyeModFeatures.REGISTRY.register(bus);
 
 	}
 

@@ -132,30 +132,6 @@ public class BloodEyeModTrades {
 
 	@SubscribeEvent
 	public static void registerTrades(VillagerTradesEvent event) {
-		if (event.getType() == VillagerProfession.SHEPHERD) {
-			event.getTrades().get(2).add(new BasicItemListing(new ItemStack(Items.SHEARS),
-
-					new ItemStack(Items.EMERALD), 3, 15, 0f));
-			event.getTrades().get(1).add(new BasicItemListing(new ItemStack(Items.STRING, 16),
-
-					new ItemStack(Items.EMERALD), 8, 2, 0.05f));
-			event.getTrades().get(3).add(new BasicItemListing(new ItemStack(Items.EMERALD),
-
-					new ItemStack(Blocks.HAY_BLOCK, 6), 8, 10, 0.05f));
-			event.getTrades().get(4).add(new BasicItemListing(new ItemStack(Items.EMERALD),
-
-					new ItemStack(Items.ITEM_FRAME, 4), 12, 30, 0.05f));
-			event.getTrades().get(5).add(new BasicItemListing(new ItemStack(Items.EMERALD), new ItemStack(Items.ITEM_FRAME, 4), new ItemStack(Items.GLOW_ITEM_FRAME, 4), 6, 40, 0.05f));
-			event.getTrades().get(1).add(new BasicItemListing(new ItemStack(Items.WHEAT, 16),
-
-					new ItemStack(Items.EMERALD), 8, 5, 0.05f));
-			event.getTrades().get(4).add(new BasicItemListing(new ItemStack(Blocks.PINK_WOOL, 18),
-
-					new ItemStack(Items.EMERALD, 2), 16, 15, 0.05f));
-			event.getTrades().get(3).add(new BasicItemListing(new ItemStack(Blocks.LOOM),
-
-					new ItemStack(Items.EMERALD, 2), 3, 30, 0f));
-		}
 		if (event.getType() == VillagerProfession.MASON) {
 			event.getTrades().get(1).add(new BasicItemListing(new ItemStack(Items.EMERALD),
 
@@ -207,6 +183,30 @@ public class BloodEyeModTrades {
 
 					new ItemStack(BloodEyeModBlocks.SANDSTONE_BRICKS.get(), 32), 12, 10, 0.05f));
 		}
+		if (event.getType() == VillagerProfession.SHEPHERD) {
+			event.getTrades().get(2).add(new BasicItemListing(new ItemStack(Items.SHEARS),
+
+					new ItemStack(Items.EMERALD), 3, 15, 0f));
+			event.getTrades().get(1).add(new BasicItemListing(new ItemStack(Items.STRING, 16),
+
+					new ItemStack(Items.EMERALD), 8, 2, 0.05f));
+			event.getTrades().get(3).add(new BasicItemListing(new ItemStack(Blocks.HAY_BLOCK, 3),
+
+					new ItemStack(Items.EMERALD, 4), 8, 10, 0.05f));
+			event.getTrades().get(4).add(new BasicItemListing(new ItemStack(Items.EMERALD),
+
+					new ItemStack(Items.ITEM_FRAME, 4), 12, 30, 0.05f));
+			event.getTrades().get(5).add(new BasicItemListing(new ItemStack(Items.EMERALD), new ItemStack(Items.ITEM_FRAME, 4), new ItemStack(Items.GLOW_ITEM_FRAME, 4), 6, 40, 0.05f));
+			event.getTrades().get(1).add(new BasicItemListing(new ItemStack(Items.WHEAT, 16),
+
+					new ItemStack(Items.EMERALD), 8, 5, 0.05f));
+			event.getTrades().get(4).add(new BasicItemListing(new ItemStack(Blocks.PINK_WOOL, 18),
+
+					new ItemStack(Items.EMERALD, 2), 16, 15, 0.05f));
+			event.getTrades().get(3).add(new BasicItemListing(new ItemStack(Blocks.LOOM),
+
+					new ItemStack(Items.EMERALD, 2), 3, 30, 0f));
+		}
 		if (event.getType() == VillagerProfession.CLERIC) {
 			event.getTrades().get(3).add(new BasicItemListing(new ItemStack(Items.SLIME_BALL, 3),
 
@@ -253,6 +253,93 @@ public class BloodEyeModTrades {
 
 					new ItemStack(Blocks.EMERALD_BLOCK), 2, 40, 0.05f));
 			event.getTrades().get(4).add(new BasicItemListing(new ItemStack(Items.COMPASS), new ItemStack(Items.EMERALD, 16), new ItemStack(Items.RECOVERY_COMPASS), 3, 40, 0.05f));
+			event.getTrades().get(4).add(new BasicItemListing(new ItemStack(Items.CLOCK),
+
+					new ItemStack(Items.EMERALD, 2), 4, 25, 0.05f));
+		}
+		if (event.getType() == VillagerProfession.ARMORER) {
+			event.getTrades().get(3).add(new BasicItemListing(new ItemStack(Items.EMERALD, 4),
+
+					new ItemStack(Items.TURTLE_HELMET), 4, 25, 0.05f));
+			event.getTrades().get(2).add(new BasicItemListing(new ItemStack(Items.EMERALD),
+
+					new ItemStack(Items.IRON_INGOT, 3), 12, 5, 0.05f));
+			event.getTrades().get(4).add(new BasicItemListing(new ItemStack(Blocks.ANVIL),
+
+					new ItemStack(Items.EMERALD, 6), 2, 30, 0.05f));
+			event.getTrades().get(3).add(new BasicItemListing(new ItemStack(Items.COPPER_INGOT, 4),
+
+					new ItemStack(Items.EMERALD), 10, 20, 0.05f));
+			event.getTrades().get(5).add(new BasicItemListing(new ItemStack(Items.EMERALD, 64),
+
+					new ItemStack(Items.ELYTRA), 1, 35, 0f));
+			event.getTrades().get(4).add(new BasicItemListing(new ItemStack(Items.ELYTRA),
+
+					new ItemStack(Items.EMERALD, 32), 4, 50, 0f));
+			event.getTrades().get(3).add(new BasicItemListing(new ItemStack(Items.EMERALD, 5),
+
+					new ItemStack(Items.GOLDEN_HELMET), 12, 25, 0.05f));
+			event.getTrades().get(3).add(new BasicItemListing(new ItemStack(Items.EMERALD, 9),
+
+					new ItemStack(Items.GOLDEN_CHESTPLATE), 12, 25, 0.05f));
+			event.getTrades().get(3).add(new BasicItemListing(new ItemStack(Items.EMERALD, 7),
+
+					new ItemStack(Items.GOLDEN_LEGGINGS), 12, 25, 0.05f));
+			event.getTrades().get(3).add(new BasicItemListing(new ItemStack(Items.EMERALD, 4),
+
+					new ItemStack(Items.GOLDEN_BOOTS), 12, 25, 0.05f));
+		}
+		if (event.getType() == VillagerProfession.BUTCHER) {
+			event.getTrades().get(1).add(new BasicItemListing(new ItemStack(Items.EMERALD),
+
+					new ItemStack(Blocks.CANDLE, 16), 12, 5, 0.05f));
+			event.getTrades().get(1).add(new BasicItemListing(new ItemStack(Items.LEATHER, 12),
+
+					new ItemStack(Items.EMERALD), 12, 10, 0.05f));
+			event.getTrades().get(3).add(new BasicItemListing(new ItemStack(Items.EMERALD),
+
+					new ItemStack(Items.LEATHER, 6), 8, 5, 0.05f));
+			event.getTrades().get(4).add(new BasicItemListing(new ItemStack(Items.EMERALD),
+
+					new ItemStack(Items.LEATHER_HELMET), 10, 20, 0.05f));
+			event.getTrades().get(4).add(new BasicItemListing(new ItemStack(Items.EMERALD, 3),
+
+					new ItemStack(Items.LEATHER_CHESTPLATE), 10, 20, 0.05f));
+			event.getTrades().get(4).add(new BasicItemListing(new ItemStack(Items.EMERALD, 2),
+
+					new ItemStack(Items.LEATHER_LEGGINGS), 10, 20, 0.05f));
+			event.getTrades().get(4).add(new BasicItemListing(new ItemStack(Items.EMERALD),
+
+					new ItemStack(Items.LEATHER_BOOTS), 10, 20, 0.05f));
+			event.getTrades().get(3).add(new BasicItemListing(new ItemStack(Items.IRON_AXE),
+
+					new ItemStack(Items.EMERALD, 3), 4, 25, 0.05f));
+			event.getTrades().get(5).add(new BasicItemListing(new ItemStack(Items.DIAMOND_AXE),
+
+					new ItemStack(Items.EMERALD, 16), 1, 50, 0.05f));
+			event.getTrades().get(3).add(new BasicItemListing(new ItemStack(Items.FLINT_AND_STEEL),
+
+					new ItemStack(Items.EMERALD, 2), 4, 20, 0.05f));
+		}
+		if (event.getType() == VillagerProfession.FISHERMAN) {
+			event.getTrades().get(1).add(new BasicItemListing(new ItemStack(Items.FISHING_ROD),
+
+					new ItemStack(Items.EMERALD), 2, 5, 0.05f));
+			event.getTrades().get(2).add(new BasicItemListing(new ItemStack(Items.BUCKET),
+
+					new ItemStack(Items.EMERALD), 8, 10, 0.05f));
+			event.getTrades().get(3).add(new BasicItemListing(new ItemStack(Items.EMERALD, 2),
+
+					new ItemStack(Items.WATER_BUCKET), 4, 10, 0.05f));
+			event.getTrades().get(5).add(new BasicItemListing(new ItemStack(Items.EMERALD, 5),
+
+					new ItemStack(Items.TURTLE_HELMET), 2, 30, 0.05f));
+			event.getTrades().get(4).add(new BasicItemListing(new ItemStack(Items.EMERALD),
+
+					new ItemStack(Items.SCUTE, 2), 4, 25, 0.05f));
+			event.getTrades().get(5).add(new BasicItemListing(new ItemStack(Items.EMERALD, 27),
+
+					new ItemStack(Items.NAUTILUS_SHELL), 2, 50, 0f));
 		}
 	}
 }

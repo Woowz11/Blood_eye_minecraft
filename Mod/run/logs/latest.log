@@ -1,128 +1,22 @@
-[30May2023 00:02:33.792] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Saving and pausing game...
-[30May2023 00:02:33.851] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Test World 1]'/minecraft:overworld
-[30May2023 00:02:33.865] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Test World 1]'/minecraft:the_end
-[30May2023 00:02:33.866] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Test World 1]'/minecraft:the_nether
-[30May2023 00:02:41.243] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Saving and pausing game...
-[30May2023 00:02:41.262] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Test World 1]'/minecraft:overworld
-[30May2023 00:02:41.278] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Test World 1]'/minecraft:the_end
-[30May2023 00:02:41.280] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Test World 1]'/minecraft:the_nether
-[30May2023 00:02:46.693] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Saving and pausing game...
-[30May2023 00:02:46.712] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Test World 1]'/minecraft:overworld
-[30May2023 00:02:46.727] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Test World 1]'/minecraft:the_end
-[30May2023 00:02:46.729] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Test World 1]'/minecraft:the_nether
-[30May2023 00:04:32.890] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Неизвестная или неполная команда; см. ниже, чтобы найти ошибку
-[30May2023 00:04:32.891] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] ...sion ~ ~ ~<--[ЗДЕСЬ]
-[30May2023 00:05:08.901] [Render thread/INFO] [net.minecraft.advancements.AdvancementList/]: Loaded 176 advancements
-[30May2023 00:05:16.992] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Saving and pausing game...
-[30May2023 00:05:17.012] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Test World 1]'/minecraft:overworld
-[30May2023 00:05:17.023] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Test World 1]'/minecraft:the_end
-[30May2023 00:05:17.025] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Test World 1]'/minecraft:the_nether
-[30May2023 00:05:55.012] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Неизвестная или неполная команда; см. ниже, чтобы найти ошибку
-[30May2023 00:05:55.013] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] <--[ЗДЕСЬ]
-[30May2023 00:06:07.092] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Saving and pausing game...
-[30May2023 00:06:07.111] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Test World 1]'/minecraft:overworld
-[30May2023 00:06:07.122] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Test World 1]'/minecraft:the_end
-[30May2023 00:06:07.124] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Test World 1]'/minecraft:the_nether
-[30May2023 00:06:26.533] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Неизвестная или неполная команда; см. ниже, чтобы найти ошибку
-[30May2023 00:06:26.534] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] spawnitem<--[ЗДЕСЬ]
-[30May2023 00:06:30.206] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Неизвестная или неполная команда; см. ниже, чтобы найти ошибку
-[30May2023 00:06:30.206] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] ...8 68 -2319<--[ЗДЕСЬ]
-[30May2023 00:06:41.892] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Saving and pausing game...
-[30May2023 00:06:41.930] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Test World 1]'/minecraft:overworld
-[30May2023 00:06:41.941] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Test World 1]'/minecraft:the_end
-[30May2023 00:06:41.942] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Test World 1]'/minecraft:the_nether
-[30May2023 00:07:39.904] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/SOUNDS]: Unable to play empty soundEvent: minecraft:entity.puffer_fish.ambient
-[30May2023 00:07:50.607] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] /advancement (grant|revoke)
-[30May2023 00:07:50.607] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] /attribute <target> <attribute> (get|base|modifier)
-[30May2023 00:07:50.607] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] /execute (run|if|unless|as|at|store|positioned|rotated|facing|align|anchored|in)
-[30May2023 00:07:50.607] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] /bossbar (add|remove|list|set|get)
-[30May2023 00:07:50.608] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] /clear [<targets>]
-[30May2023 00:07:50.608] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] /clone <begin> <end> <destination> [replace|masked|filtered]
-[30May2023 00:07:50.608] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] /data (merge|get|remove|modify)
-[30May2023 00:07:50.608] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] /datapack (enable|disable|list)
-[30May2023 00:07:50.608] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] /debug (start|stop|function)
-[30May2023 00:07:50.608] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] /defaultgamemode (survival|creative|adventure|spectator)
-[30May2023 00:07:50.608] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] /difficulty [peaceful|easy|normal|hard]
-[30May2023 00:07:50.609] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] /effect (clear|give)
-[30May2023 00:07:50.609] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] /me <action>
-[30May2023 00:07:50.609] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] /enchant <targets> <enchantment> [<level>]
-[30May2023 00:07:50.609] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] /experience (add|set|query)
-[30May2023 00:07:50.609] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] /xp -> experience
-[30May2023 00:07:50.609] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] /fill <from> <to> <block> [replace|keep|outline|hollow|destroy]
-[30May2023 00:07:50.610] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] /forceload (add|remove|query)
-[30May2023 00:07:50.610] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] /function <name>
-[30May2023 00:07:50.610] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] /gamemode (survival|creative|adventure|spectator)
-[30May2023 00:07:50.610] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] /gamerule (announceAdvancements|commandBlockOutput|disableElytraMovementCheck|disableRaids|doDaylightCycle|doEntityDrops|doFireTick|doImmediateRespawn|doInsomnia|doLimitedCrafting|doMobLoot|doMobSpawning|doPatrolSpawning|doTileDrops|doTraderSpawning|doWardenSpawning|doWeatherCycle|drowningDamage|fallDamage|fireDamage|forgiveDeadPlayers|freezeDamage|keepInventory|logAdminCommands|maxCommandChainLength|maxEntityCramming|mobGriefing|naturalRegeneration|playersSleepingPercentage|randomTickSpeed|reducedDebugInfo|sendCommandFeedback|showDeathMessages|spawnRadius|spectatorsGenerateChunks|universalAnger)
-[30May2023 00:07:50.611] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] /give <targets> <item> [<count>]
-[30May2023 00:07:50.611] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] /help [<command>]
-[30May2023 00:07:50.611] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] /item (replace|modify)
-[30May2023 00:07:50.611] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] /kick <targets> [<reason>]
-[30May2023 00:07:50.611] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] /kill [<targets>]
-[30May2023 00:07:50.612] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] /list [uuids]
-[30May2023 00:07:50.612] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] /locate (structure|biome|poi)
-[30May2023 00:07:50.612] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] /loot (replace|insert|give|spawn)
-[30May2023 00:07:50.612] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] /msg <targets> <message>
-[30May2023 00:07:50.612] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] /tell -> msg
-[30May2023 00:07:50.612] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] /w -> msg
-[30May2023 00:07:50.613] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] /particle <name> [<pos>]
-[30May2023 00:07:50.613] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] /place (feature|jigsaw|structure|template)
-[30May2023 00:07:50.613] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] /playsound <sound> (master|music|record|weather|block|hostile|neutral|player|ambient|voice)
-[30May2023 00:07:50.613] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] /reload
-[30May2023 00:07:50.613] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] /recipe (give|take)
-[30May2023 00:07:50.613] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] /say <message>
-[30May2023 00:07:50.613] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] /schedule (function|clear)
-[30May2023 00:07:50.614] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] /scoreboard (objectives|players)
-[30May2023 00:07:50.614] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] /seed
-[30May2023 00:07:50.614] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] /setblock <pos> <block> [destroy|keep|replace]
-[30May2023 00:07:50.614] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] /spawnpoint [<targets>]
-[30May2023 00:07:50.614] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] /setworldspawn [<pos>]
-[30May2023 00:07:50.614] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] /spectate [<target>]
-[30May2023 00:07:50.614] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] /spreadplayers <center> <spreadDistance> <maxRange> (<respectTeams>|under)
-[30May2023 00:07:50.615] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] /stopsound <targets> [*|master|music|record|weather|block|hostile|neutral|player|ambient|voice]
-[30May2023 00:07:50.615] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] /summon <entity> [<pos>]
-[30May2023 00:07:50.615] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] /tag <targets> (add|remove|list)
-[30May2023 00:07:50.615] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] /team (list|add|remove|empty|join|leave|modify)
-[30May2023 00:07:50.615] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] /teammsg <message>
-[30May2023 00:07:50.615] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] /tm -> teammsg
-[30May2023 00:07:50.616] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] /teleport (<location>|<destination>|<targets>)
-[30May2023 00:07:50.616] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] /tp -> teleport
-[30May2023 00:07:50.616] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] /tellraw <targets> <message>
-[30May2023 00:07:50.616] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] /time (set|add|query)
-[30May2023 00:07:50.616] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] /title <targets> (clear|reset|title|subtitle|actionbar|times)
-[30May2023 00:07:50.616] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] /trigger <objective> [add|set]
-[30May2023 00:07:50.616] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] /weather (clear|rain|thunder)
-[30May2023 00:07:50.616] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] /worldborder (add|set|center|damage|get|warning)
-[30May2023 00:07:50.617] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] /jfr (start|stop)
-[30May2023 00:07:50.617] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] /test (runthis|runthese|runfailed|run|runall|export|exportthis|import|pos|create|clearall)
-[30May2023 00:07:50.617] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] /publish [<port>]
-[30May2023 00:07:50.617] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] /explosion <position> <power> <destroy_drop>
-[30May2023 00:07:50.617] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] /fire <entity> <delay_ticks>
-[30May2023 00:07:50.618] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] /?
-[30May2023 00:07:50.618] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] /spawnitem <position> <item> <pickup_time_ticks> <despawn>
-[30May2023 00:07:50.618] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] /forge (tps|track|entity|generate|dimensions|mods|tags)
-[30May2023 00:07:50.618] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] /config showfile <mod> <type>
-[30May2023 00:08:00.608] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] /explosion <position> <power> <destroy_drop>
-[30May2023 00:09:03.664] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Неизвестная или неполная команда; см. ниже, чтобы найти ошибку
-[30May2023 00:09:03.664] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] fire<--[ЗДЕСЬ]
-[30May2023 00:09:24.692] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Saving and pausing game...
-[30May2023 00:09:24.710] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Test World 1]'/minecraft:overworld
-[30May2023 00:09:24.721] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Test World 1]'/minecraft:the_end
-[30May2023 00:09:24.722] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Test World 1]'/minecraft:the_nether
-[30May2023 00:09:26.142] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Saving and pausing game...
-[30May2023 00:09:26.160] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Test World 1]'/minecraft:overworld
-[30May2023 00:09:26.171] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Test World 1]'/minecraft:the_end
-[30May2023 00:09:26.172] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Test World 1]'/minecraft:the_nether
-[30May2023 00:09:27.366] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Stopping!
-[30May2023 00:09:27.555] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Dev lost connection: Отключение
-[30May2023 00:09:27.555] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Dev покинул игру
-[30May2023 00:09:27.575] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Stopping singleplayer server as player logged out
-[30May2023 00:09:27.594] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Stopping server
-[30May2023 00:09:27.595] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving players
-[30May2023 00:09:27.595] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving worlds
-[30May2023 00:09:30.446] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Test World 1]'/minecraft:overworld
-[30May2023 00:09:35.578] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Test World 1]'/minecraft:the_end
-[30May2023 00:09:35.580] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Test World 1]'/minecraft:the_nether
-[30May2023 00:09:35.614] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (Test World 1): All chunks are saved
-[30May2023 00:09:35.614] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
-[30May2023 00:09:35.614] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
-[30May2023 00:09:35.614] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage: All dimensions are saved
+[31May2023 00:01:34.249] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: Ваш режим игры изменён на Режим наблюдателя]
+[31May2023 00:01:34.252] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Ваш режим игры изменён на Режим наблюдателя
+[31May2023 00:01:40.692] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: Ваш режим игры изменён на Творческий режим]
+[31May2023 00:01:40.697] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Ваш режим игры изменён на Творческий режим
+[31May2023 00:01:41.526] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Saving and pausing game...
+[31May2023 00:01:41.565] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Test World 1]'/minecraft:overworld
+[31May2023 00:01:41.576] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Test World 1]'/minecraft:the_end
+[31May2023 00:01:41.578] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Test World 1]'/minecraft:the_nether
+[31May2023 00:02:49.614] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Stopping!
+[31May2023 00:02:50.037] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Dev lost connection: Отключение
+[31May2023 00:02:50.037] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Dev покинул игру
+[31May2023 00:02:50.086] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Stopping singleplayer server as player logged out
+[31May2023 00:02:50.122] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Stopping server
+[31May2023 00:02:50.132] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving players
+[31May2023 00:02:50.132] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving worlds
+[31May2023 00:02:52.409] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Test World 1]'/minecraft:overworld
+[31May2023 00:02:58.326] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Test World 1]'/minecraft:the_end
+[31May2023 00:02:58.327] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Test World 1]'/minecraft:the_nether
+[31May2023 00:02:58.448] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (Test World 1): All chunks are saved
+[31May2023 00:02:58.449] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[31May2023 00:02:58.449] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[31May2023 00:02:58.449] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage: All dimensions are saved

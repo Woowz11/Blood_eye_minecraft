@@ -1,0 +1,23 @@
+
+/*
+ *    MCreator note: This file will be REGENERATED on each build.
+ */
+package woowz.bloodeye.init;
+
+import woowz.bloodeye.world.features.plants.PoisonIvyFeature;
+import woowz.bloodeye.world.features.plants.NetherbushFeature;
+import woowz.bloodeye.BloodEyeMod;
+
+import net.minecraftforge.registries.RegistryObject;
+import net.minecraftforge.registries.ForgeRegistries;
+import net.minecraftforge.registries.DeferredRegister;
+import net.minecraftforge.fml.common.Mod;
+
+import net.minecraft.world.level.levelgen.feature.Feature;
+
+@Mod.EventBusSubscriber
+public class BloodEyeModFeatures {
+	public static final DeferredRegister<Feature<?>> REGISTRY = DeferredRegister.create(ForgeRegistries.FEATURES, BloodEyeMod.MODID);
+	public static final RegistryObject<Feature<?>> POISON_IVY = REGISTRY.register("poison_ivy", PoisonIvyFeature::feature);
+	public static final RegistryObject<Feature<?>> NETHER_BUSH = REGISTRY.register("nether_bush", NetherbushFeature::feature);
+}

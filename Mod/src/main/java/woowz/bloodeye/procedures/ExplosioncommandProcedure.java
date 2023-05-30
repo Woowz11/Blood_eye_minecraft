@@ -24,7 +24,7 @@ public class ExplosioncommandProcedure {
 							return 0;
 						}
 					}
-				}.getX()), (new Object() {
+				}.getX() + 0.5), (new Object() {
 					public double getY() {
 						try {
 							return BlockPosArgument.getLoadedBlockPos(arguments, "position").getY();
@@ -33,7 +33,7 @@ public class ExplosioncommandProcedure {
 							return 0;
 						}
 					}
-				}.getY()), (new Object() {
+				}.getY() + 0.5), (new Object() {
 					public double getZ() {
 						try {
 							return BlockPosArgument.getLoadedBlockPos(arguments, "position").getZ();
@@ -42,7 +42,7 @@ public class ExplosioncommandProcedure {
 							return 0;
 						}
 					}
-				}.getZ()), (float) DoubleArgumentType.getDouble(arguments, "power"), Explosion.BlockInteraction.DESTROY);
+				}.getZ() + 0.5), (float) DoubleArgumentType.getDouble(arguments, "power"), Explosion.BlockInteraction.DESTROY);
 		} else {
 			if (world instanceof Level _level && !_level.isClientSide())
 				_level.explode(null, (new Object() {
@@ -54,7 +54,7 @@ public class ExplosioncommandProcedure {
 							return 0;
 						}
 					}
-				}.getX()), (new Object() {
+				}.getX() + 0.5), (new Object() {
 					public double getY() {
 						try {
 							return BlockPosArgument.getLoadedBlockPos(arguments, "position").getY();
@@ -63,7 +63,7 @@ public class ExplosioncommandProcedure {
 							return 0;
 						}
 					}
-				}.getY()), (new Object() {
+				}.getY() + 0.5), (new Object() {
 					public double getZ() {
 						try {
 							return BlockPosArgument.getLoadedBlockPos(arguments, "position").getZ();
@@ -72,7 +72,7 @@ public class ExplosioncommandProcedure {
 							return 0;
 						}
 					}
-				}.getZ()), (float) DoubleArgumentType.getDouble(arguments, "power"), Explosion.BlockInteraction.BREAK);
+				}.getZ() + 0.5), (float) DoubleArgumentType.getDouble(arguments, "power"), Explosion.BlockInteraction.BREAK);
 		}
 	}
 }

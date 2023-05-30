@@ -1,0 +1,8 @@
+{
+  "type": "forge:add_features",
+  "biomes": {
+    "type": "forge:any"
+  },
+  "features": "blood_eye:poison_ivy",
+  "step": "vegetal_decoration"
+}
