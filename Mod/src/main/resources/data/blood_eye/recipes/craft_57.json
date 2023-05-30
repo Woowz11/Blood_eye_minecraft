@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "0 ",
+    "23"
+  ],
+  "key": {
+    "0": {
+      "item": "minecraft:prismarine"
+    },
+    "2": {
+      "item": "minecraft:prismarine"
+    },
+    "3": {
+      "item": "minecraft:prismarine"
+    }
+  },
+  "result": {
+    "item": "minecraft:prismarine_stairs",
+    "count": 2
+  }
+}

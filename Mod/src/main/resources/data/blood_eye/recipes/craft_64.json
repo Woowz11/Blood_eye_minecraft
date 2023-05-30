@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "012",
+    "345"
+  ],
+  "key": {
+    "0": {
+      "item": "blood_eye:obsidian_bricks"
+    },
+    "1": {
+      "item": "blood_eye:obsidian_bricks"
+    },
+    "2": {
+      "item": "blood_eye:obsidian_bricks"
+    },
+    "3": {
+      "item": "blood_eye:obsidian_bricks"
+    },
+    "4": {
+      "item": "blood_eye:obsidian_bricks"
+    },
+    "5": {
+      "item": "blood_eye:obsidian_bricks"
+    }
+  },
+  "result": {
+    "item": "blood_eye:obsidian_bricks_wall",
+    "count": 6
+  }
+}

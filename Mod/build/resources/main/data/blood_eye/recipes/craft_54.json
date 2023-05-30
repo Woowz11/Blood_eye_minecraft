@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "0 ",
+    "23"
+  ],
+  "key": {
+    "0": {
+      "item": "minecraft:purpur_block"
+    },
+    "2": {
+      "item": "minecraft:purpur_block"
+    },
+    "3": {
+      "item": "minecraft:purpur_block"
+    }
+  },
+  "result": {
+    "item": "minecraft:purpur_stairs",
+    "count": 2
+  }
+}

@@ -128,6 +128,12 @@ public class BloodEyeModTrades {
 		event.getGenericTrades().add(new BasicItemListing(new ItemStack(Items.EMERALD),
 
 				new ItemStack(Items.GLOW_BERRIES, 4), 8, 5, 0.05f));
+		event.getGenericTrades().add(new BasicItemListing(new ItemStack(Items.EMERALD),
+
+				new ItemStack(BloodEyeModBlocks.POISON_IVY.get(), 3), 4, 5, 0.05f));
+		event.getGenericTrades().add(new BasicItemListing(new ItemStack(Items.EMERALD, 2),
+
+				new ItemStack(Items.DIAMOND), 9, 5, 0.05f));
 	}
 
 	@SubscribeEvent
@@ -182,6 +188,9 @@ public class BloodEyeModTrades {
 			event.getTrades().get(2).add(new BasicItemListing(new ItemStack(Items.EMERALD),
 
 					new ItemStack(BloodEyeModBlocks.SANDSTONE_BRICKS.get(), 32), 12, 10, 0.05f));
+			event.getTrades().get(5).add(new BasicItemListing(new ItemStack(Items.EMERALD, 3),
+
+					new ItemStack(BloodEyeModBlocks.OBSIDIAN_BRICKS.get(), 16), 6, 30, 0.05f));
 		}
 		if (event.getType() == VillagerProfession.SHEPHERD) {
 			event.getTrades().get(2).add(new BasicItemListing(new ItemStack(Items.SHEARS),

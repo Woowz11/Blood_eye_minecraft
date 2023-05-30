@@ -7,6 +7,9 @@
     "blocks": [
       {
         "value": "CUSTOM:Sandstonebrickswall"
+      },
+      {
+        "value": "CUSTOM:Obsidianbrickswall"
       }
     ],
     "functions": [],

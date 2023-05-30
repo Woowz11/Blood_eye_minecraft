@@ -17,5 +17,6 @@ public class BloodEyeModCompostableItems {
 	public static void addComposterItems(FMLCommonSetupEvent event) {
 		ComposterBlock.COMPOSTABLES.put(Items.ROTTEN_FLESH, 0.5f);
 		ComposterBlock.COMPOSTABLES.put(Items.POISONOUS_POTATO, 0.3f);
+		ComposterBlock.COMPOSTABLES.put(BloodEyeModBlocks.POISON_IVY.get().asItem(), 0.3f);
 	}
 }
