@@ -1,0 +1,21 @@
+{
+  "_fv": 39,
+  "_type": "tag",
+  "definition": {
+    "type": "Blocks",
+    "items": [],
+    "blocks": [
+      {
+        "value": "CUSTOM:GoldDoor"
+      },
+      {
+        "value": "CUSTOM:Goldbars"
+      }
+    ],
+    "functions": [],
+    "entities": [],
+    "biomes": [],
+    "name": "guarded_by_piglins",
+    "namespace": "minecraft"
+  }
+}

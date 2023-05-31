@@ -3,6 +3,8 @@ package woowz.bloodeye.block;
 
 import woowz.bloodeye.procedures.WitherMobCollidesWithPlantProcedure;
 
+import net.minecraftforge.common.PlantType;
+
 import net.minecraft.world.phys.shapes.VoxelShape;
 import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.Vec3;
@@ -57,7 +59,7 @@ public class NetherbushBlock extends FlowerBlock {
 
 	@Override
 	public boolean mayPlaceOn(BlockState groundState, BlockGetter worldIn, BlockPos pos) {
-		return groundState.is(Blocks.SOUL_SAND) || groundState.is(Blocks.SOUL_SOIL);
+		return groundState.is(Blocks.SOUL_SAND) || groundState.is(Blocks.SOUL_SOIL) || groundState.is(Blocks.SAND) || groundState.is(Blocks.RED_SAND);
 	}
 
 	@Override
@@ -65,6 +67,11 @@ public class NetherbushBlock extends FlowerBlock {
 		BlockPos blockpos = pos.below();
 		BlockState groundState = worldIn.getBlockState(blockpos);
 		return this.mayPlaceOn(groundState, worldIn, blockpos);
+	}
+
+	@Override
+	public PlantType getPlantType(BlockGetter world, BlockPos pos) {
+		return PlantType.NETHER;
 	}
 
 	@Override

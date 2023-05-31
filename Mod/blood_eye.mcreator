@@ -3,7 +3,7 @@
     {
       "name": "Torchfuel",
       "type": "itemextension",
-      "sortid": 13,
+      "sortid": 17,
       "compiles": true,
       "locked_code": false,
       "registry_name": "torchfuel",
@@ -14,7 +14,7 @@
     {
       "name": "Torchsoulfuel",
       "type": "itemextension",
-      "sortid": 14,
+      "sortid": 18,
       "compiles": true,
       "locked_code": false,
       "registry_name": "torchsoulfuel",
@@ -25,7 +25,7 @@
     {
       "name": "GetRedstoneSignalx",
       "type": "procedure",
-      "sortid": 15,
+      "sortid": 19,
       "compiles": true,
       "locked_code": false,
       "registry_name": "get_redstone_signalx",
@@ -57,7 +57,7 @@
     {
       "name": "GetRedstoneSignalxMinus",
       "type": "procedure",
-      "sortid": 16,
+      "sortid": 20,
       "compiles": true,
       "locked_code": false,
       "registry_name": "get_redstone_signalx_minus",
@@ -89,7 +89,7 @@
     {
       "name": "GetRedstoneSignalz",
       "type": "procedure",
-      "sortid": 17,
+      "sortid": 21,
       "compiles": true,
       "locked_code": false,
       "registry_name": "get_redstone_signalz",
@@ -121,7 +121,7 @@
     {
       "name": "GetRedstoneSignalzMinus",
       "type": "procedure",
-      "sortid": 18,
+      "sortid": 22,
       "compiles": true,
       "locked_code": false,
       "registry_name": "get_redstone_signalz_minus",
@@ -153,7 +153,7 @@
     {
       "name": "SandstoneBricks",
       "type": "block",
-      "sortid": 4,
+      "sortid": 7,
       "compiles": true,
       "locked_code": false,
       "registry_name": "sandstone_bricks",
@@ -169,7 +169,7 @@
     {
       "name": "SandstoneBricksslab",
       "type": "block",
-      "sortid": 5,
+      "sortid": 8,
       "compiles": true,
       "locked_code": false,
       "registry_name": "sandstone_bricks_slab",
@@ -187,7 +187,7 @@
     {
       "name": "Sandstonebricksstairs",
       "type": "block",
-      "sortid": 6,
+      "sortid": 9,
       "compiles": true,
       "locked_code": false,
       "registry_name": "sandstone_bricks_stairs",
@@ -205,7 +205,7 @@
     {
       "name": "Sandstonebrickswall",
       "type": "block",
-      "sortid": 9,
+      "sortid": 12,
       "compiles": true,
       "locked_code": false,
       "registry_name": "sandstone_bricks_wall",
@@ -224,7 +224,7 @@
     {
       "name": "Craft1",
       "type": "recipe",
-      "sortid": 19,
+      "sortid": 23,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_1",
@@ -237,7 +237,7 @@
     {
       "name": "Craft2",
       "type": "recipe",
-      "sortid": 20,
+      "sortid": 24,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_2",
@@ -250,7 +250,7 @@
     {
       "name": "Craft3",
       "type": "recipe",
-      "sortid": 21,
+      "sortid": 25,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_3",
@@ -263,7 +263,7 @@
     {
       "name": "Craft4",
       "type": "recipe",
-      "sortid": 22,
+      "sortid": 26,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_4",
@@ -276,7 +276,7 @@
     {
       "name": "Craft5",
       "type": "recipe",
-      "sortid": 23,
+      "sortid": 27,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_5",
@@ -289,7 +289,7 @@
     {
       "name": "Craft0",
       "type": "recipe",
-      "sortid": 24,
+      "sortid": 28,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_0",
@@ -302,7 +302,7 @@
     {
       "name": "Craft6",
       "type": "recipe",
-      "sortid": 25,
+      "sortid": 29,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_6",
@@ -315,7 +315,7 @@
     {
       "name": "Craft7",
       "type": "recipe",
-      "sortid": 26,
+      "sortid": 30,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_7",
@@ -328,7 +328,7 @@
     {
       "name": "Craft8",
       "type": "recipe",
-      "sortid": 27,
+      "sortid": 31,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_8",
@@ -341,7 +341,7 @@
     {
       "name": "Craft9",
       "type": "recipe",
-      "sortid": 28,
+      "sortid": 32,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_9",
@@ -354,7 +354,7 @@
     {
       "name": "Craft10",
       "type": "recipe",
-      "sortid": 29,
+      "sortid": 33,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_10",
@@ -367,7 +367,7 @@
     {
       "name": "Craft11",
       "type": "recipe",
-      "sortid": 30,
+      "sortid": 34,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_11",
@@ -380,7 +380,7 @@
     {
       "name": "Sccraft0",
       "type": "recipe",
-      "sortid": 31,
+      "sortid": 35,
       "compiles": true,
       "locked_code": false,
       "registry_name": "sccraft_0",
@@ -393,7 +393,7 @@
     {
       "name": "Sccraft1",
       "type": "recipe",
-      "sortid": 32,
+      "sortid": 36,
       "compiles": true,
       "locked_code": false,
       "registry_name": "sccraft_1",
@@ -406,7 +406,7 @@
     {
       "name": "Sccraft2",
       "type": "recipe",
-      "sortid": 33,
+      "sortid": 37,
       "compiles": true,
       "locked_code": false,
       "registry_name": "sccraft_2",
@@ -419,7 +419,7 @@
     {
       "name": "Sccraft3",
       "type": "recipe",
-      "sortid": 34,
+      "sortid": 38,
       "compiles": true,
       "locked_code": false,
       "registry_name": "sccraft_3",
@@ -432,7 +432,7 @@
     {
       "name": "Walls",
       "type": "tag",
-      "sortid": 35,
+      "sortid": 39,
       "compiles": true,
       "locked_code": false,
       "registry_name": "walls",
@@ -445,7 +445,7 @@
     {
       "name": "Craft12",
       "type": "recipe",
-      "sortid": 36,
+      "sortid": 40,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_12",
@@ -458,7 +458,7 @@
     {
       "name": "RottenFleshComposter",
       "type": "itemextension",
-      "sortid": 37,
+      "sortid": 41,
       "compiles": true,
       "locked_code": false,
       "registry_name": "rotten_flesh_composter",
@@ -469,7 +469,7 @@
     {
       "name": "PoisonPotatoComposter",
       "type": "itemextension",
-      "sortid": 38,
+      "sortid": 42,
       "compiles": true,
       "locked_code": false,
       "registry_name": "poison_potato_composter",
@@ -480,7 +480,7 @@
     {
       "name": "SandstonePressPlate",
       "type": "block",
-      "sortid": 12,
+      "sortid": 15,
       "compiles": true,
       "locked_code": false,
       "registry_name": "sandstone_pressure_plate",
@@ -497,7 +497,7 @@
     {
       "name": "Craft13",
       "type": "recipe",
-      "sortid": 39,
+      "sortid": 43,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_13",
@@ -510,7 +510,7 @@
     {
       "name": "Explosioncommand",
       "type": "procedure",
-      "sortid": 40,
+      "sortid": 44,
       "compiles": true,
       "locked_code": false,
       "registry_name": "explosioncommand",
@@ -533,7 +533,7 @@
     {
       "name": "Explosion",
       "type": "command",
-      "sortid": 41,
+      "sortid": 45,
       "compiles": true,
       "locked_code": false,
       "registry_name": "explosion_command",
@@ -546,7 +546,7 @@
     {
       "name": "SpawnItemCommand",
       "type": "command",
-      "sortid": 42,
+      "sortid": 46,
       "compiles": true,
       "locked_code": false,
       "registry_name": "spawnitem_command",
@@ -559,7 +559,7 @@
     {
       "name": "SpawnItemCommandProcedure",
       "type": "procedure",
-      "sortid": 43,
+      "sortid": 47,
       "compiles": true,
       "locked_code": false,
       "registry_name": "spawn_item_command_procedure",
@@ -582,7 +582,7 @@
     {
       "name": "FirecommandProcedur",
       "type": "procedure",
-      "sortid": 44,
+      "sortid": 48,
       "compiles": true,
       "locked_code": false,
       "registry_name": "firecommand_procedur",
@@ -601,7 +601,7 @@
     {
       "name": "FireCommand",
       "type": "command",
-      "sortid": 45,
+      "sortid": 49,
       "compiles": true,
       "locked_code": false,
       "registry_name": "fire_command",
@@ -614,7 +614,7 @@
     {
       "name": "Craft14",
       "type": "recipe",
-      "sortid": 46,
+      "sortid": 50,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_14",
@@ -627,7 +627,7 @@
     {
       "name": "Craft15",
       "type": "recipe",
-      "sortid": 47,
+      "sortid": 51,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_15",
@@ -640,7 +640,7 @@
     {
       "name": "Craft16",
       "type": "recipe",
-      "sortid": 48,
+      "sortid": 52,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_16",
@@ -653,7 +653,7 @@
     {
       "name": "Craft17",
       "type": "recipe",
-      "sortid": 49,
+      "sortid": 53,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_17",
@@ -666,7 +666,7 @@
     {
       "name": "Craft18",
       "type": "recipe",
-      "sortid": 50,
+      "sortid": 54,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_18",
@@ -679,7 +679,7 @@
     {
       "name": "Craft19",
       "type": "recipe",
-      "sortid": 51,
+      "sortid": 55,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_19",
@@ -692,7 +692,7 @@
     {
       "name": "Craft20",
       "type": "recipe",
-      "sortid": 52,
+      "sortid": 56,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_20",
@@ -705,7 +705,7 @@
     {
       "name": "Craft21",
       "type": "recipe",
-      "sortid": 53,
+      "sortid": 57,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_21",
@@ -718,7 +718,7 @@
     {
       "name": "Craft22",
       "type": "recipe",
-      "sortid": 54,
+      "sortid": 58,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_22",
@@ -731,7 +731,7 @@
     {
       "name": "Craft23",
       "type": "recipe",
-      "sortid": 55,
+      "sortid": 59,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_23",
@@ -744,7 +744,7 @@
     {
       "name": "Fcraft0",
       "type": "recipe",
-      "sortid": 56,
+      "sortid": 60,
       "compiles": true,
       "locked_code": false,
       "registry_name": "fcraft_0",
@@ -757,7 +757,7 @@
     {
       "name": "Fcraft1",
       "type": "recipe",
-      "sortid": 57,
+      "sortid": 61,
       "compiles": true,
       "locked_code": false,
       "registry_name": "fcraft_1",
@@ -770,7 +770,7 @@
     {
       "name": "Fcraft2",
       "type": "recipe",
-      "sortid": 58,
+      "sortid": 62,
       "compiles": true,
       "locked_code": false,
       "registry_name": "fcraft_2",
@@ -783,7 +783,7 @@
     {
       "name": "Fcraft3",
       "type": "recipe",
-      "sortid": 59,
+      "sortid": 63,
       "compiles": true,
       "locked_code": false,
       "registry_name": "fcraft_3",
@@ -796,7 +796,7 @@
     {
       "name": "Fcraft4",
       "type": "recipe",
-      "sortid": 60,
+      "sortid": 64,
       "compiles": true,
       "locked_code": false,
       "registry_name": "fcraft_4",
@@ -809,7 +809,7 @@
     {
       "name": "Fcraft5",
       "type": "recipe",
-      "sortid": 61,
+      "sortid": 65,
       "compiles": true,
       "locked_code": false,
       "registry_name": "fcraft_5",
@@ -822,7 +822,7 @@
     {
       "name": "Fcraft6",
       "type": "recipe",
-      "sortid": 62,
+      "sortid": 66,
       "compiles": true,
       "locked_code": false,
       "registry_name": "fcraft_6",
@@ -835,7 +835,7 @@
     {
       "name": "Craft24",
       "type": "recipe",
-      "sortid": 63,
+      "sortid": 67,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_24",
@@ -848,7 +848,7 @@
     {
       "name": "Craft25",
       "type": "recipe",
-      "sortid": 64,
+      "sortid": 68,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_25",
@@ -861,7 +861,7 @@
     {
       "name": "Craft26",
       "type": "recipe",
-      "sortid": 65,
+      "sortid": 69,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_26",
@@ -874,7 +874,7 @@
     {
       "name": "Craft27",
       "type": "recipe",
-      "sortid": 66,
+      "sortid": 70,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_27",
@@ -887,7 +887,7 @@
     {
       "name": "Craft28",
       "type": "recipe",
-      "sortid": 67,
+      "sortid": 71,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_28",
@@ -900,7 +900,7 @@
     {
       "name": "Craft29",
       "type": "recipe",
-      "sortid": 68,
+      "sortid": 72,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_29",
@@ -913,7 +913,7 @@
     {
       "name": "Craft30",
       "type": "recipe",
-      "sortid": 69,
+      "sortid": 73,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_30",
@@ -926,7 +926,7 @@
     {
       "name": "Craft31",
       "type": "recipe",
-      "sortid": 70,
+      "sortid": 74,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_31",
@@ -939,7 +939,7 @@
     {
       "name": "Craft32",
       "type": "recipe",
-      "sortid": 71,
+      "sortid": 75,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_32",
@@ -952,7 +952,7 @@
     {
       "name": "Craft33",
       "type": "recipe",
-      "sortid": 72,
+      "sortid": 76,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_33",
@@ -965,7 +965,7 @@
     {
       "name": "Craft34",
       "type": "recipe",
-      "sortid": 73,
+      "sortid": 77,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_34",
@@ -978,7 +978,7 @@
     {
       "name": "Craft35",
       "type": "recipe",
-      "sortid": 74,
+      "sortid": 78,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_35",
@@ -991,7 +991,7 @@
     {
       "name": "Craft36",
       "type": "recipe",
-      "sortid": 75,
+      "sortid": 79,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_36",
@@ -1004,7 +1004,7 @@
     {
       "name": "Craft37",
       "type": "recipe",
-      "sortid": 76,
+      "sortid": 80,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_37",
@@ -1017,7 +1017,7 @@
     {
       "name": "PlaceFire",
       "type": "procedure",
-      "sortid": 77,
+      "sortid": 81,
       "compiles": true,
       "locked_code": false,
       "registry_name": "place_fire",
@@ -1048,7 +1048,7 @@
     {
       "name": "HardmodeEntityFire",
       "type": "procedure",
-      "sortid": 78,
+      "sortid": 82,
       "compiles": true,
       "locked_code": false,
       "registry_name": "hardmode_entity_fire",
@@ -1083,7 +1083,7 @@
     {
       "name": "RandomCommand",
       "type": "procedure",
-      "sortid": 79,
+      "sortid": 83,
       "compiles": true,
       "locked_code": false,
       "registry_name": "random_command",
@@ -1106,7 +1106,7 @@
     {
       "name": "RandomNumberCommand",
       "type": "command",
-      "sortid": 80,
+      "sortid": 84,
       "compiles": true,
       "locked_code": false,
       "registry_name": "random_number_command",
@@ -1119,7 +1119,7 @@
     {
       "name": "VillagerTrade",
       "type": "villagertrade",
-      "sortid": 81,
+      "sortid": 85,
       "compiles": true,
       "locked_code": false,
       "registry_name": "villager_trade",
@@ -1130,7 +1130,7 @@
     {
       "name": "VillagerTradeShepherd",
       "type": "villagertrade",
-      "sortid": 82,
+      "sortid": 86,
       "compiles": true,
       "locked_code": false,
       "registry_name": "villager_trade_shepherd",
@@ -1141,7 +1141,7 @@
     {
       "name": "VillageTradeCleric",
       "type": "villagertrade",
-      "sortid": 83,
+      "sortid": 87,
       "compiles": true,
       "locked_code": false,
       "registry_name": "village_trade_cleric",
@@ -1152,7 +1152,7 @@
     {
       "name": "VillagerTradeCartographer",
       "type": "villagertrade",
-      "sortid": 84,
+      "sortid": 88,
       "compiles": true,
       "locked_code": false,
       "registry_name": "villager_trade_cartographer",
@@ -1163,7 +1163,7 @@
     {
       "name": "VillagerTradeWandering",
       "type": "villagertrade",
-      "sortid": 85,
+      "sortid": 89,
       "compiles": true,
       "locked_code": false,
       "registry_name": "villager_trade_wandering",
@@ -1174,7 +1174,7 @@
     {
       "name": "VillagerTradeArmorer",
       "type": "villagertrade",
-      "sortid": 86,
+      "sortid": 90,
       "compiles": true,
       "locked_code": false,
       "registry_name": "villager_trade_armorer",
@@ -1185,7 +1185,7 @@
     {
       "name": "VillagerTradeButcher",
       "type": "villagertrade",
-      "sortid": 87,
+      "sortid": 91,
       "compiles": true,
       "locked_code": false,
       "registry_name": "villager_trade_butcher",
@@ -1196,7 +1196,7 @@
     {
       "name": "VillagerTradeFisherman",
       "type": "villagertrade",
-      "sortid": 88,
+      "sortid": 92,
       "compiles": true,
       "locked_code": false,
       "registry_name": "villager_trade_fisherman",
@@ -1207,7 +1207,7 @@
     {
       "name": "Fcraft7",
       "type": "recipe",
-      "sortid": 89,
+      "sortid": 93,
       "compiles": true,
       "locked_code": false,
       "registry_name": "fcraft_7",
@@ -1220,7 +1220,7 @@
     {
       "name": "PoisonIvy",
       "type": "plant",
-      "sortid": 10,
+      "sortid": 13,
       "compiles": true,
       "locked_code": false,
       "registry_name": "poison_ivy",
@@ -1238,7 +1238,7 @@
     {
       "name": "PoisonIvyMobplayerCollidesWithPlant",
       "type": "procedure",
-      "sortid": 90,
+      "sortid": 94,
       "compiles": true,
       "locked_code": false,
       "registry_name": "poison_ivy_mobplayer_collides_with_plant",
@@ -1261,7 +1261,7 @@
     {
       "name": "InSurvival",
       "type": "procedure",
-      "sortid": 91,
+      "sortid": 95,
       "compiles": true,
       "locked_code": false,
       "registry_name": "in_survival",
@@ -1281,7 +1281,7 @@
     {
       "name": "Craft38",
       "type": "recipe",
-      "sortid": 92,
+      "sortid": 96,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_38",
@@ -1294,7 +1294,7 @@
     {
       "name": "Craft39",
       "type": "recipe",
-      "sortid": 93,
+      "sortid": 97,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_39",
@@ -1307,7 +1307,7 @@
     {
       "name": "Craft40",
       "type": "recipe",
-      "sortid": 94,
+      "sortid": 98,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_40",
@@ -1320,7 +1320,7 @@
     {
       "name": "Craft41",
       "type": "recipe",
-      "sortid": 95,
+      "sortid": 99,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_41",
@@ -1333,7 +1333,7 @@
     {
       "name": "Craft42",
       "type": "recipe",
-      "sortid": 96,
+      "sortid": 100,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_42",
@@ -1346,7 +1346,7 @@
     {
       "name": "Netherbush",
       "type": "plant",
-      "sortid": 11,
+      "sortid": 14,
       "compiles": true,
       "locked_code": false,
       "registry_name": "nether_bush",
@@ -1364,7 +1364,7 @@
     {
       "name": "WitherMobCollidesWithPlant",
       "type": "procedure",
-      "sortid": 97,
+      "sortid": 101,
       "compiles": true,
       "locked_code": false,
       "registry_name": "wither_mob_collides_with_plant",
@@ -1387,7 +1387,7 @@
     {
       "name": "PoisonIvyComposter",
       "type": "itemextension",
-      "sortid": 98,
+      "sortid": 102,
       "compiles": true,
       "locked_code": false,
       "registry_name": "poison_ivy_composter",
@@ -1398,7 +1398,7 @@
     {
       "name": "Mossybricks",
       "type": "block",
-      "sortid": 7,
+      "sortid": 1,
       "compiles": true,
       "locked_code": false,
       "registry_name": "mossy_bricks",
@@ -1414,7 +1414,7 @@
     {
       "name": "Craft43",
       "type": "recipe",
-      "sortid": 99,
+      "sortid": 103,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_43",
@@ -1427,7 +1427,7 @@
     {
       "name": "Craft44",
       "type": "recipe",
-      "sortid": 100,
+      "sortid": 104,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_44",
@@ -1440,7 +1440,7 @@
     {
       "name": "Craft45",
       "type": "recipe",
-      "sortid": 101,
+      "sortid": 105,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_45",
@@ -1453,7 +1453,7 @@
     {
       "name": "Craft46",
       "type": "recipe",
-      "sortid": 102,
+      "sortid": 106,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_46",
@@ -1466,7 +1466,7 @@
     {
       "name": "Craft47",
       "type": "recipe",
-      "sortid": 103,
+      "sortid": 107,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_47",
@@ -1479,7 +1479,7 @@
     {
       "name": "Fcraft8",
       "type": "recipe",
-      "sortid": 104,
+      "sortid": 108,
       "compiles": true,
       "locked_code": false,
       "registry_name": "fcraft_8",
@@ -1492,7 +1492,7 @@
     {
       "name": "Fcraft9",
       "type": "recipe",
-      "sortid": 105,
+      "sortid": 109,
       "compiles": true,
       "locked_code": false,
       "registry_name": "fcraft_9",
@@ -1505,7 +1505,7 @@
     {
       "name": "Craft48",
       "type": "recipe",
-      "sortid": 106,
+      "sortid": 110,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_48",
@@ -1518,7 +1518,7 @@
     {
       "name": "Craft49",
       "type": "recipe",
-      "sortid": 107,
+      "sortid": 111,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_49",
@@ -1531,7 +1531,7 @@
     {
       "name": "Craft50",
       "type": "recipe",
-      "sortid": 108,
+      "sortid": 112,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_50",
@@ -1544,7 +1544,7 @@
     {
       "name": "Craft51",
       "type": "recipe",
-      "sortid": 109,
+      "sortid": 113,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_51",
@@ -1557,7 +1557,7 @@
     {
       "name": "Craft52",
       "type": "recipe",
-      "sortid": 110,
+      "sortid": 114,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_52",
@@ -1570,7 +1570,7 @@
     {
       "name": "Craft53",
       "type": "recipe",
-      "sortid": 111,
+      "sortid": 115,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_53",
@@ -1583,7 +1583,7 @@
     {
       "name": "Craft54",
       "type": "recipe",
-      "sortid": 112,
+      "sortid": 116,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_54",
@@ -1596,7 +1596,7 @@
     {
       "name": "Craft55",
       "type": "recipe",
-      "sortid": 113,
+      "sortid": 117,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_55",
@@ -1609,7 +1609,7 @@
     {
       "name": "Craft56",
       "type": "recipe",
-      "sortid": 114,
+      "sortid": 118,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_56",
@@ -1622,7 +1622,7 @@
     {
       "name": "Craft57",
       "type": "recipe",
-      "sortid": 115,
+      "sortid": 119,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_57",
@@ -1635,7 +1635,7 @@
     {
       "name": "Craft58",
       "type": "recipe",
-      "sortid": 116,
+      "sortid": 120,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_58",
@@ -1648,7 +1648,7 @@
     {
       "name": "Craft59",
       "type": "recipe",
-      "sortid": 117,
+      "sortid": 121,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_59",
@@ -1661,7 +1661,7 @@
     {
       "name": "Obsidianbricks",
       "type": "block",
-      "sortid": 1,
+      "sortid": 4,
       "compiles": true,
       "locked_code": false,
       "registry_name": "obsidian_bricks",
@@ -1677,7 +1677,7 @@
     {
       "name": "Craft60",
       "type": "recipe",
-      "sortid": 118,
+      "sortid": 122,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_60",
@@ -1690,7 +1690,7 @@
     {
       "name": "Sccraft4",
       "type": "recipe",
-      "sortid": 119,
+      "sortid": 123,
       "compiles": true,
       "locked_code": false,
       "registry_name": "sccraft_4",
@@ -1703,7 +1703,7 @@
     {
       "name": "Obsidianbricksslab",
       "type": "block",
-      "sortid": 2,
+      "sortid": 5,
       "compiles": true,
       "locked_code": false,
       "registry_name": "obsidian_bricks_slab",
@@ -1721,7 +1721,7 @@
     {
       "name": "Obsidianbricksstairs",
       "type": "block",
-      "sortid": 3,
+      "sortid": 6,
       "compiles": true,
       "locked_code": false,
       "registry_name": "obsidian_bricks_stairs",
@@ -1739,7 +1739,7 @@
     {
       "name": "Obsidianbrickswall",
       "type": "block",
-      "sortid": 8,
+      "sortid": 11,
       "compiles": true,
       "locked_code": false,
       "registry_name": "obsidian_bricks_wall",
@@ -1758,7 +1758,7 @@
     {
       "name": "Craft61",
       "type": "recipe",
-      "sortid": 120,
+      "sortid": 124,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_61",
@@ -1771,7 +1771,7 @@
     {
       "name": "Craft62",
       "type": "recipe",
-      "sortid": 121,
+      "sortid": 125,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_62",
@@ -1784,7 +1784,7 @@
     {
       "name": "Craft63",
       "type": "recipe",
-      "sortid": 122,
+      "sortid": 126,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_63",
@@ -1797,7 +1797,7 @@
     {
       "name": "Craft64",
       "type": "recipe",
-      "sortid": 123,
+      "sortid": 127,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_64",
@@ -1810,7 +1810,7 @@
     {
       "name": "Sccraft5",
       "type": "recipe",
-      "sortid": 124,
+      "sortid": 128,
       "compiles": true,
       "locked_code": false,
       "registry_name": "sccraft_5",
@@ -1823,7 +1823,7 @@
     {
       "name": "Sccraft6",
       "type": "recipe",
-      "sortid": 125,
+      "sortid": 129,
       "compiles": true,
       "locked_code": false,
       "registry_name": "sccraft_6",
@@ -1836,7 +1836,7 @@
     {
       "name": "Sccraft7",
       "type": "recipe",
-      "sortid": 126,
+      "sortid": 130,
       "compiles": true,
       "locked_code": false,
       "registry_name": "sccraft_7",
@@ -1849,7 +1849,7 @@
     {
       "name": "Craft65",
       "type": "recipe",
-      "sortid": 127,
+      "sortid": 131,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_65",
@@ -1862,7 +1862,7 @@
     {
       "name": "Craft66",
       "type": "recipe",
-      "sortid": 128,
+      "sortid": 132,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_66",
@@ -1875,7 +1875,7 @@
     {
       "name": "MossyBricksSlab",
       "type": "block",
-      "sortid": 129,
+      "sortid": 2,
       "compiles": true,
       "locked_code": false,
       "registry_name": "mossy_bricks_slab",
@@ -1893,7 +1893,7 @@
     {
       "name": "MossyBricksSteps",
       "type": "block",
-      "sortid": 130,
+      "sortid": 3,
       "compiles": true,
       "locked_code": false,
       "registry_name": "mossy_bricks_stairs",
@@ -1911,7 +1911,7 @@
     {
       "name": "MossyBricksWall",
       "type": "block",
-      "sortid": 131,
+      "sortid": 10,
       "compiles": true,
       "locked_code": false,
       "registry_name": "mossy_bricks_wall",
@@ -1930,7 +1930,7 @@
     {
       "name": "Craft67",
       "type": "recipe",
-      "sortid": 132,
+      "sortid": 133,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_67",
@@ -1943,7 +1943,7 @@
     {
       "name": "Craft68",
       "type": "recipe",
-      "sortid": 133,
+      "sortid": 134,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_68",
@@ -1956,7 +1956,7 @@
     {
       "name": "Craft69",
       "type": "recipe",
-      "sortid": 134,
+      "sortid": 135,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_69",
@@ -1969,7 +1969,7 @@
     {
       "name": "Craft70",
       "type": "recipe",
-      "sortid": 135,
+      "sortid": 136,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_70",
@@ -1982,7 +1982,7 @@
     {
       "name": "Sccraft8",
       "type": "recipe",
-      "sortid": 136,
+      "sortid": 137,
       "compiles": true,
       "locked_code": false,
       "registry_name": "sccraft_8",
@@ -1995,7 +1995,7 @@
     {
       "name": "Sccraft9",
       "type": "recipe",
-      "sortid": 137,
+      "sortid": 138,
       "compiles": true,
       "locked_code": false,
       "registry_name": "sccraft_9",
@@ -2008,7 +2008,7 @@
     {
       "name": "Sccraft10",
       "type": "recipe",
-      "sortid": 138,
+      "sortid": 139,
       "compiles": true,
       "locked_code": false,
       "registry_name": "sccraft_10",
@@ -2021,7 +2021,7 @@
     {
       "name": "Craft71",
       "type": "recipe",
-      "sortid": 139,
+      "sortid": 140,
       "compiles": true,
       "locked_code": false,
       "registry_name": "craft_71",
@@ -2034,7 +2034,7 @@
     {
       "name": "Scrambledegg",
       "type": "item",
-      "sortid": 140,
+      "sortid": 16,
       "compiles": true,
       "locked_code": false,
       "registry_name": "scrambled_egg",
@@ -2057,6 +2057,171 @@
           "src/main/resources/data/blood_eye/recipes/fcraft_10.json"
         ]
       }
+    },
+    {
+      "name": "Craft72",
+      "type": "recipe",
+      "sortid": 142,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_72",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_72.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft73",
+      "type": "recipe",
+      "sortid": 143,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_73",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_73.json"
+        ]
+      }
+    },
+    {
+      "name": "Stonedoor",
+      "type": "block",
+      "sortid": 144,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "stonedoor",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/blood_eye/models/block/stonedoor_bottom_left_open.json",
+          "src/main/resources/assets/blood_eye/models/block/stonedoor_bottom_left.json",
+          "src/main/resources/assets/blood_eye/models/block/stonedoor_bottom_right_open.json",
+          "src/main/resources/assets/blood_eye/models/block/stonedoor_top_right_open.json",
+          "src/main/java/woowz/bloodeye/block/StonedoorBlock.java",
+          "src/main/resources/assets/blood_eye/models/block/stonedoor_bottom_right.json",
+          "src/main/resources/assets/blood_eye/models/block/stonedoor_top_left_open.json",
+          "src/main/resources/assets/blood_eye/models/block/stonedoor_top_left.json",
+          "src/main/resources/assets/blood_eye/blockstates/stonedoor.json",
+          "src/main/resources/assets/blood_eye/models/block/stonedoor_top_right.json",
+          "src/main/resources/assets/blood_eye/models/item/stonedoor.json"
+        ]
+      }
+    },
+    {
+      "name": "GoldDoor",
+      "type": "block",
+      "sortid": 145,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "gold_door",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/blood_eye/models/block/gold_door_bottom_left_open.json",
+          "src/main/resources/assets/blood_eye/models/block/gold_door_bottom_left.json",
+          "src/main/resources/assets/blood_eye/models/item/gold_door.json",
+          "src/main/java/woowz/bloodeye/block/GoldDoorBlock.java",
+          "src/main/resources/assets/blood_eye/models/block/gold_door_bottom_right_open.json",
+          "src/main/resources/assets/blood_eye/models/block/gold_door_top_right.json",
+          "src/main/resources/assets/blood_eye/models/block/gold_door_bottom_right.json",
+          "src/main/resources/assets/blood_eye/models/block/gold_door_top_left_open.json",
+          "src/main/resources/assets/blood_eye/models/block/gold_door_top_left.json",
+          "src/main/resources/assets/blood_eye/models/block/gold_door_top_right_open.json",
+          "src/main/resources/assets/blood_eye/blockstates/gold_door.json"
+        ]
+      }
+    },
+    {
+      "name": "Goldbars",
+      "type": "block",
+      "sortid": 146,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "gold_bars",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/blood_eye/models/block/gold_bars_side.json",
+          "src/main/resources/assets/blood_eye/models/block/gold_bars_noside.json",
+          "src/main/resources/assets/blood_eye/models/item/gold_bars.json",
+          "src/main/resources/assets/blood_eye/models/block/gold_bars_noside_alt.json",
+          "src/main/resources/assets/blood_eye/models/block/gold_bars_post.json",
+          "src/main/resources/assets/blood_eye/models/block/gold_bars_side_alt.json",
+          "src/main/java/woowz/bloodeye/block/GoldbarsBlock.java",
+          "src/main/resources/assets/blood_eye/blockstates/gold_bars.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft74",
+      "type": "recipe",
+      "sortid": 147,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_74",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_74.json"
+        ]
+      }
+    },
+    {
+      "name": "C4",
+      "type": "block",
+      "sortid": 148,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "c4",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/blood_eye/blockstates/c4.json",
+          "src/main/java/woowz/bloodeye/block/C4Block.java",
+          "src/main/resources/assets/blood_eye/models/item/c4.json",
+          "src/main/resources/assets/blood_eye/models/block/c4.json"
+        ]
+      }
+    },
+    {
+      "name": "C4RedstoneOn",
+      "type": "procedure",
+      "sortid": 149,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "c_4_redstone_on",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/procedures/C4RedstoneOnProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "GuardedByPiglins",
+      "type": "tag",
+      "sortid": 150,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "guarded_by_piglins",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/minecraft/tags/blocks/guarded_by_piglins.json"
+        ]
+      }
     }
   ],
   "variable_elements": [],
@@ -2065,9 +2230,13 @@
     "ru_ru": {
       "block.blood_eye.sandstone_bricks_wall": "Ограда из песчанных кирпичей",
       "block.blood_eye.mossy_bricks_stairs": "Ступеньки из замшелых кирпичей",
+      "block.blood_eye.stonedoor": "Stone Door",
+      "block.blood_eye.gold_bars": "Gold Bars",
       "block.blood_eye.obsidian_bricks_wall": "Ограда из обсидиановых кирпичей",
+      "block.blood_eye.c4": "C4",
       "block.blood_eye.obsidian_bricks_stairs": "Ступеньки из обсидиановых кирпичей",
       "block.blood_eye.mossy_bricks_wall": "Ограда из замшелых кирпичей",
+      "block.blood_eye.gold_door": "Золотая дверь",
       "block.blood_eye.sandstone_bricks": "Песчанные кирпичи",
       "block.blood_eye.sandstone_bricks_slab": "Плита из песчанных кирпичей",
       "block.blood_eye.poison_ivy": "Ядовитый плющ",
@@ -2083,9 +2252,13 @@
     "en_us": {
       "block.blood_eye.sandstone_bricks_wall": "Sandstone Bricks Wall",
       "block.blood_eye.mossy_bricks_stairs": "Mossy Bricks Stairs",
+      "block.blood_eye.stonedoor": "Stone Door",
+      "block.blood_eye.gold_bars": "Gold Bars",
       "block.blood_eye.obsidian_bricks_wall": "Obsidian Bricks Wall",
+      "block.blood_eye.c4": "C4",
       "block.blood_eye.obsidian_bricks_stairs": "Obsidian Bricks Stairs",
       "block.blood_eye.mossy_bricks_wall": "Mossy Bricks Wall",
+      "block.blood_eye.gold_door": "Gold Door",
       "block.blood_eye.sandstone_bricks": "Sandstone Bricks",
       "block.blood_eye.sandstone_bricks_slab": "Sandstone Bricks Slab",
       "block.blood_eye.poison_ivy": "Poison Ivy",

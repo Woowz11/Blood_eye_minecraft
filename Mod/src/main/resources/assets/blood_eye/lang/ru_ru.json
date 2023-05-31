@@ -1,9 +1,13 @@
 {
   "block.blood_eye.sandstone_bricks_wall": "Ограда из песчанных кирпичей",
   "block.blood_eye.mossy_bricks_stairs": "Ступеньки из замшелых кирпичей",
+  "block.blood_eye.stonedoor": "Stone Door",
+  "block.blood_eye.gold_bars": "Gold Bars",
   "block.blood_eye.obsidian_bricks_wall": "Ограда из обсидиановых кирпичей",
+  "block.blood_eye.c4": "C4",
   "block.blood_eye.obsidian_bricks_stairs": "Ступеньки из обсидиановых кирпичей",
   "block.blood_eye.mossy_bricks_wall": "Ограда из замшелых кирпичей",
+  "block.blood_eye.gold_door": "Gold Door",
   "block.blood_eye.sandstone_bricks": "Песчанные кирпичи",
   "block.blood_eye.sandstone_bricks_slab": "Плита из песчанных кирпичей",
   "block.blood_eye.poison_ivy": "Ядовитый плющ",
@@ -14,5 +18,5 @@
   "block.blood_eye.obsidian_bricks_slab": "Плита из обсидиановых кирпичей",
   "block.blood_eye.mossy_bricks_slab": "Плита из замшелых кирпичей",
   "block.blood_eye.mossy_bricks": "Замшелые кирпичи",
-  "item.blood_eye.scrambled_egg": "Scrambled Egg"
+  "item.blood_eye.scrambled_egg": "Яичница"
 }

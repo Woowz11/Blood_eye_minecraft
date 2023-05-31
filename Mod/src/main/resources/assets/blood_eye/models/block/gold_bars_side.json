@@ -1,0 +1,8 @@
+{
+  "parent": "block/template_glass_pane_side",
+  "textures": {
+    "edge": "blood_eye:blocks/gold_bars",
+    "pane": "blood_eye:blocks/gold_bars"
+  },
+  "render_type": "cutout_mipped"
+}

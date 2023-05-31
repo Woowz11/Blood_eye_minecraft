@@ -1,10 +1,13 @@
 {
   "block.blood_eye.sandstone_bricks_wall": "Sandstone Bricks Wall",
   "block.blood_eye.mossy_bricks_stairs": "Mossy Bricks Stairs",
+  "block.blood_eye.stonedoor": "Stone Door",
+  "block.blood_eye.gold_bars": "Gold Bars",
   "block.blood_eye.obsidian_bricks_wall": "Obsidian Bricks Wall",
+  "block.blood_eye.c4": "C4",
   "block.blood_eye.obsidian_bricks_stairs": "Obsidian Bricks Stairs",
   "block.blood_eye.mossy_bricks_wall": "Mossy Bricks Wall",
-  "item.blood_eye.scrambledegg": "Scrambled Egg",
+  "block.blood_eye.gold_door": "Gold Door",
   "block.blood_eye.sandstone_bricks": "Sandstone Bricks",
   "block.blood_eye.sandstone_bricks_slab": "Sandstone Bricks Slab",
   "block.blood_eye.poison_ivy": "Poison Ivy",
@@ -14,5 +17,6 @@
   "block.blood_eye.nether_bush": "Nether Bush",
   "block.blood_eye.obsidian_bricks_slab": "Obsidian Bricks Slab",
   "block.blood_eye.mossy_bricks_slab": "Mossy Bricks Slab",
-  "block.blood_eye.mossy_bricks": "Mossy Bricks"
+  "block.blood_eye.mossy_bricks": "Mossy Bricks",
+  "item.blood_eye.scrambled_egg": "Scrambled Egg"
 }
