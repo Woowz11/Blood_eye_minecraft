@@ -16,6 +16,9 @@ import woowz.bloodeye.block.ObsidianbricksslabBlock;
 import woowz.bloodeye.block.ObsidianbricksBlock;
 import woowz.bloodeye.block.NetherbushBlock;
 import woowz.bloodeye.block.MossybricksBlock;
+import woowz.bloodeye.block.MossyBricksWallBlock;
+import woowz.bloodeye.block.MossyBricksStepsBlock;
+import woowz.bloodeye.block.MossyBricksSlabBlock;
 import woowz.bloodeye.BloodEyeMod;
 
 import net.minecraftforge.registries.RegistryObject;
@@ -42,6 +45,9 @@ public class BloodEyeModBlocks {
 	public static final RegistryObject<Block> POISON_IVY = REGISTRY.register("poison_ivy", () -> new PoisonIvyBlock());
 	public static final RegistryObject<Block> NETHER_BUSH = REGISTRY.register("nether_bush", () -> new NetherbushBlock());
 	public static final RegistryObject<Block> SANDSTONE_PRESSURE_PLATE = REGISTRY.register("sandstone_pressure_plate", () -> new SandstonePressPlateBlock());
+	public static final RegistryObject<Block> MOSSY_BRICKS_SLAB = REGISTRY.register("mossy_bricks_slab", () -> new MossyBricksSlabBlock());
+	public static final RegistryObject<Block> MOSSY_BRICKS_STAIRS = REGISTRY.register("mossy_bricks_stairs", () -> new MossyBricksStepsBlock());
+	public static final RegistryObject<Block> MOSSY_BRICKS_WALL = REGISTRY.register("mossy_bricks_wall", () -> new MossyBricksWallBlock());
 
 	@Mod.EventBusSubscriber(bus = Mod.EventBusSubscriber.Bus.MOD, value = Dist.CLIENT)
 	public static class ClientSideHandler {

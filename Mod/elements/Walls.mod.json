@@ -10,6 +10,9 @@
       },
       {
         "value": "CUSTOM:Obsidianbrickswall"
+      },
+      {
+        "value": "CUSTOM:MossyBricksWall"
       }
     ],
     "functions": [],

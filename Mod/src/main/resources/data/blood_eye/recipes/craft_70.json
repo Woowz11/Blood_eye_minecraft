@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "012"
+  ],
+  "key": {
+    "0": {
+      "item": "blood_eye:mossy_bricks"
+    },
+    "1": {
+      "item": "blood_eye:mossy_bricks"
+    },
+    "2": {
+      "item": "blood_eye:mossy_bricks"
+    }
+  },
+  "result": {
+    "item": "blood_eye:mossy_bricks_slab",
+    "count": 6
+  }
+}

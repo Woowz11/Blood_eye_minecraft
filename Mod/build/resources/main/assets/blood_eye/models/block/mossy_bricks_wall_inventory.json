@@ -1,0 +1,8 @@
+{
+  "parent": "block/wall_inventory",
+  "textures": {
+    "wall": "blood_eye:blocks/bricks_moss",
+    "particle": "blood_eye:blocks/bricks_moss"
+  },
+  "render_type": "solid"
+}

@@ -13,37 +13,7 @@ import com.mojang.brigadier.arguments.BoolArgumentType;
 
 public class ExplosioncommandProcedure {
 	public static void execute(LevelAccessor world, CommandContext<CommandSourceStack> arguments) {
-		if (BoolArgumentType.getBool(arguments, "destroy_drop")) {
-			if (world instanceof Level _level && !_level.isClientSide())
-				_level.explode(null, (new Object() {
-					public double getX() {
-						try {
-							return BlockPosArgument.getLoadedBlockPos(arguments, "position").getX();
-						} catch (CommandSyntaxException e) {
-							e.printStackTrace();
-							return 0;
-						}
-					}
-				}.getX() + 0.5), (new Object() {
-					public double getY() {
-						try {
-							return BlockPosArgument.getLoadedBlockPos(arguments, "position").getY();
-						} catch (CommandSyntaxException e) {
-							e.printStackTrace();
-							return 0;
-						}
-					}
-				}.getY() + 0.5), (new Object() {
-					public double getZ() {
-						try {
-							return BlockPosArgument.getLoadedBlockPos(arguments, "position").getZ();
-						} catch (CommandSyntaxException e) {
-							e.printStackTrace();
-							return 0;
-						}
-					}
-				}.getZ() + 0.5), (float) DoubleArgumentType.getDouble(arguments, "power"), Explosion.BlockInteraction.DESTROY);
-		} else {
+		if (BoolArgumentType.getBool(arguments, "save_drop")) {
 			if (world instanceof Level _level && !_level.isClientSide())
 				_level.explode(null, (new Object() {
 					public double getX() {
@@ -73,6 +43,36 @@ public class ExplosioncommandProcedure {
 						}
 					}
 				}.getZ() + 0.5), (float) DoubleArgumentType.getDouble(arguments, "power"), Explosion.BlockInteraction.BREAK);
+		} else {
+			if (world instanceof Level _level && !_level.isClientSide())
+				_level.explode(null, (new Object() {
+					public double getX() {
+						try {
+							return BlockPosArgument.getLoadedBlockPos(arguments, "position").getX();
+						} catch (CommandSyntaxException e) {
+							e.printStackTrace();
+							return 0;
+						}
+					}
+				}.getX() + 0.5), (new Object() {
+					public double getY() {
+						try {
+							return BlockPosArgument.getLoadedBlockPos(arguments, "position").getY();
+						} catch (CommandSyntaxException e) {
+							e.printStackTrace();
+							return 0;
+						}
+					}
+				}.getY() + 0.5), (new Object() {
+					public double getZ() {
+						try {
+							return BlockPosArgument.getLoadedBlockPos(arguments, "position").getZ();
+						} catch (CommandSyntaxException e) {
+							e.printStackTrace();
+							return 0;
+						}
+					}
+				}.getZ() + 0.5), (float) DoubleArgumentType.getDouble(arguments, "power"), Explosion.BlockInteraction.DESTROY);
 		}
 	}
 }

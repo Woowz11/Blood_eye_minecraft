@@ -1,0 +1,46 @@
+{
+  "_fv": 39,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "recipeRetstackSize": 6,
+    "group": "",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      {
+        "value": "CUSTOM:Mossybricks"
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": "CUSTOM:Mossybricks"
+      },
+      {
+        "value": "CUSTOM:Mossybricks"
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": "CUSTOM:Mossybricks"
+      },
+      {
+        "value": "CUSTOM:Mossybricks"
+      },
+      {
+        "value": "CUSTOM:Mossybricks"
+      }
+    ],
+    "recipeReturnStack": {
+      "value": "CUSTOM:MossyBricksSteps"
+    },
+    "name": "craft_69",
+    "namespace": "mod"
+  }
+}

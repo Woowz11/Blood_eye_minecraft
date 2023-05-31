@@ -1871,6 +1871,192 @@
           "src/main/resources/data/blood_eye/recipes/craft_66.json"
         ]
       }
+    },
+    {
+      "name": "MossyBricksSlab",
+      "type": "block",
+      "sortid": 129,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "mossy_bricks_slab",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/blood_eye/blockstates/mossy_bricks_slab.json",
+          "src/main/java/woowz/bloodeye/block/MossyBricksSlabBlock.java",
+          "src/main/resources/assets/blood_eye/models/item/mossy_bricks_slab.json",
+          "src/main/resources/assets/blood_eye/models/block/mossy_bricks_slab_top.json",
+          "src/main/resources/assets/blood_eye/models/block/mossy_bricks_slab_full.json",
+          "src/main/resources/assets/blood_eye/models/block/mossy_bricks_slab.json"
+        ]
+      }
+    },
+    {
+      "name": "MossyBricksSteps",
+      "type": "block",
+      "sortid": 130,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "mossy_bricks_stairs",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/blood_eye/models/item/mossy_bricks_stairs.json",
+          "src/main/resources/assets/blood_eye/models/block/mossy_bricks_stairs_inner.json",
+          "src/main/resources/assets/blood_eye/blockstates/mossy_bricks_stairs.json",
+          "src/main/resources/assets/blood_eye/models/block/mossy_bricks_stairs_outer.json",
+          "src/main/java/woowz/bloodeye/block/MossyBricksStepsBlock.java",
+          "src/main/resources/assets/blood_eye/models/block/mossy_bricks_stairs.json"
+        ]
+      }
+    },
+    {
+      "name": "MossyBricksWall",
+      "type": "block",
+      "sortid": 131,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "mossy_bricks_wall",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/blood_eye/models/block/mossy_bricks_wall_side_tall.json",
+          "src/main/resources/assets/blood_eye/models/block/mossy_bricks_wall_inventory.json",
+          "src/main/resources/assets/blood_eye/blockstates/mossy_bricks_wall.json",
+          "src/main/resources/assets/blood_eye/models/block/mossy_bricks_wall.json",
+          "src/main/resources/assets/blood_eye/models/block/mossy_bricks_wall_post.json",
+          "src/main/java/woowz/bloodeye/block/MossyBricksWallBlock.java",
+          "src/main/resources/assets/blood_eye/models/item/mossy_bricks_wall.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft67",
+      "type": "recipe",
+      "sortid": 132,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_67",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_67.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft68",
+      "type": "recipe",
+      "sortid": 133,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_68",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_68.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft69",
+      "type": "recipe",
+      "sortid": 134,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_69",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_69.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft70",
+      "type": "recipe",
+      "sortid": 135,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_70",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_70.json"
+        ]
+      }
+    },
+    {
+      "name": "Sccraft8",
+      "type": "recipe",
+      "sortid": 136,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sccraft_8",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/sccraft_8.json"
+        ]
+      }
+    },
+    {
+      "name": "Sccraft9",
+      "type": "recipe",
+      "sortid": 137,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sccraft_9",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/sccraft_9.json"
+        ]
+      }
+    },
+    {
+      "name": "Sccraft10",
+      "type": "recipe",
+      "sortid": 138,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sccraft_10",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/sccraft_10.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft71",
+      "type": "recipe",
+      "sortid": 139,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_71",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/minecraft/recipes/stone_stairs.json"
+        ]
+      }
+    },
+    {
+      "name": "Scrambledegg",
+      "type": "item",
+      "sortid": 140,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "scrambled_egg",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/item/ScrambledeggItem.java",
+          "src/main/resources/assets/blood_eye/models/item/scrambled_egg.json"
+        ]
+      }
+    },
+    {
+      "name": "Fcraft10",
+      "type": "recipe",
+      "sortid": 141,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fcraft_10",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/fcraft_10.json"
+        ]
+      }
     }
   ],
   "variable_elements": [],
@@ -1878,8 +2064,10 @@
   "language_map": {
     "ru_ru": {
       "block.blood_eye.sandstone_bricks_wall": "Ограда из песчанных кирпичей",
+      "block.blood_eye.mossy_bricks_stairs": "Ступеньки из замшелых кирпичей",
       "block.blood_eye.obsidian_bricks_wall": "Ограда из обсидиановых кирпичей",
       "block.blood_eye.obsidian_bricks_stairs": "Ступеньки из обсидиановых кирпичей",
+      "block.blood_eye.mossy_bricks_wall": "Ограда из замшелых кирпичей",
       "block.blood_eye.sandstone_bricks": "Песчанные кирпичи",
       "block.blood_eye.sandstone_bricks_slab": "Плита из песчанных кирпичей",
       "block.blood_eye.poison_ivy": "Ядовитый плющ",
@@ -1888,12 +2076,16 @@
       "block.blood_eye.sandstone_pressure_plate": "Нажимная плита из песчанника",
       "block.blood_eye.nether_bush": "Куст кижнего мира",
       "block.blood_eye.obsidian_bricks_slab": "Плита из обсидиановых кирпичей",
-      "block.blood_eye.mossy_bricks": "Замшелые кирпичи"
+      "block.blood_eye.mossy_bricks_slab": "Плита из замшелых кирпичей",
+      "block.blood_eye.mossy_bricks": "Замшелые кирпичи",
+      "item.blood_eye.scrambled_egg": "Яичница"
     },
     "en_us": {
       "block.blood_eye.sandstone_bricks_wall": "Sandstone Bricks Wall",
+      "block.blood_eye.mossy_bricks_stairs": "Mossy Bricks Stairs",
       "block.blood_eye.obsidian_bricks_wall": "Obsidian Bricks Wall",
       "block.blood_eye.obsidian_bricks_stairs": "Obsidian Bricks Stairs",
+      "block.blood_eye.mossy_bricks_wall": "Mossy Bricks Wall",
       "block.blood_eye.sandstone_bricks": "Sandstone Bricks",
       "block.blood_eye.sandstone_bricks_slab": "Sandstone Bricks Slab",
       "block.blood_eye.poison_ivy": "Poison Ivy",
@@ -1902,7 +2094,9 @@
       "block.blood_eye.sandstone_pressure_plate": "Sandstone Pressure Plate",
       "block.blood_eye.nether_bush": "Nether Bush",
       "block.blood_eye.obsidian_bricks_slab": "Obsidian Bricks Slab",
-      "block.blood_eye.mossy_bricks": "Mossy Bricks"
+      "block.blood_eye.mossy_bricks_slab": "Mossy Bricks Slab",
+      "block.blood_eye.mossy_bricks": "Mossy Bricks",
+      "item.blood_eye.scrambled_egg": "Scrambled Egg"
     }
   },
   "foldersRoot": {

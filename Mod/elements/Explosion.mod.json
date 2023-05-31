@@ -4,6 +4,6 @@
   "definition": {
     "commandName": "explode",
     "permissionLevel": "2",
-    "argsxml": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"args_start\" deletable=\"false\" x=\"40\" y=\"40\"><next><block type=\"blockpos\"><field name=\"name\">position</field><statement name=\"args\"><block type=\"number_min_max\"><field name=\"name\">power</field><field name=\"min\">0</field><field name=\"max\">30</field><statement name=\"args\"><block type=\"logic\"><field name=\"name\">destroy_drop</field><statement name=\"args\"><block type=\"call_procedure\"><field name=\"procedure\">Explosioncommand</field></block></statement></block></statement></block></statement></block></next></block></xml>"
+    "argsxml": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"args_start\" deletable=\"false\" x=\"40\" y=\"40\"><next><block type=\"blockpos\"><field name=\"name\">position</field><statement name=\"args\"><block type=\"number_min_max\"><field name=\"name\">power</field><field name=\"min\">0</field><field name=\"max\">30</field><statement name=\"args\"><block type=\"logic\"><field name=\"name\">save_drop</field><statement name=\"args\"><block type=\"call_procedure\"><field name=\"procedure\">Explosioncommand</field></block></statement></block></statement></block></statement></block></next></block></xml>"
   }
 }

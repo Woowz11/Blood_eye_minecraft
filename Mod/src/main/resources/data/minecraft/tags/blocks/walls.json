@@ -1,6 +1,7 @@
 {
   "replace": false,
   "values": [
+    "blood_eye:mossy_bricks_wall",
     "blood_eye:sandstone_bricks_wall",
     "blood_eye:obsidian_bricks_wall"
   ]

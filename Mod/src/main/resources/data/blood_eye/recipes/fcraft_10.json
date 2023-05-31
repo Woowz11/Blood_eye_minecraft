@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smelting",
+  "experience": 0.35,
+  "cookingtime": 200,
+  "ingredient": {
+    "item": "minecraft:egg"
+  },
+  "result": "blood_eye:scrambled_egg"
+}

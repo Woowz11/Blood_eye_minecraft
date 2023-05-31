@@ -1,7 +1,9 @@
 {
   "block.blood_eye.sandstone_bricks_wall": "Sandstone Bricks Wall",
+  "block.blood_eye.mossy_bricks_stairs": "Mossy Bricks Stairs",
   "block.blood_eye.obsidian_bricks_wall": "Obsidian Bricks Wall",
   "block.blood_eye.obsidian_bricks_stairs": "Obsidian Bricks Stairs",
+  "block.blood_eye.mossy_bricks_wall": "Mossy Bricks Wall",
   "block.blood_eye.sandstone_bricks": "Sandstone Bricks",
   "block.blood_eye.sandstone_bricks_slab": "Sandstone Bricks Slab",
   "block.blood_eye.poison_ivy": "Poison Ivy",
@@ -10,5 +12,7 @@
   "block.blood_eye.sandstone_pressure_plate": "Sandstone Pressure Plate",
   "block.blood_eye.nether_bush": "Nether Bush",
   "block.blood_eye.obsidian_bricks_slab": "Obsidian Bricks Slab",
-  "block.blood_eye.mossy_bricks": "Mossy Bricks"
+  "block.blood_eye.mossy_bricks_slab": "Mossy Bricks Slab",
+  "block.blood_eye.mossy_bricks": "Mossy Bricks",
+  "item.blood_eye.scrambled_egg": "Scrambled Egg"
 }

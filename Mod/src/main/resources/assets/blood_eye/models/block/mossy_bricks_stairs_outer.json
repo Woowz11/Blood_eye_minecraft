@@ -1,0 +1,9 @@
+{
+  "parent": "block/outer_stairs",
+  "textures": {
+    "bottom": "blood_eye:blocks/bricks_moss",
+    "top": "blood_eye:blocks/bricks_moss",
+    "side": "blood_eye:blocks/bricks_moss"
+  },
+  "render_type": "solid"
+}
