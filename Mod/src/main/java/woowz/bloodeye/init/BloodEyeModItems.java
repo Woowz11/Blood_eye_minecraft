@@ -35,10 +35,11 @@ public class BloodEyeModItems {
 	public static final RegistryObject<Item> NETHER_BUSH = block(BloodEyeModBlocks.NETHER_BUSH, CreativeModeTab.TAB_DECORATIONS);
 	public static final RegistryObject<Item> SANDSTONE_PRESSURE_PLATE = block(BloodEyeModBlocks.SANDSTONE_PRESSURE_PLATE, CreativeModeTab.TAB_REDSTONE);
 	public static final RegistryObject<Item> SCRAMBLED_EGG = REGISTRY.register("scrambled_egg", () -> new ScrambledeggItem());
-	public static final RegistryObject<Item> STONEDOOR = doubleBlock(BloodEyeModBlocks.STONEDOOR, CreativeModeTab.TAB_REDSTONE);
+	public static final RegistryObject<Item> STONE_DOOR = doubleBlock(BloodEyeModBlocks.STONE_DOOR, CreativeModeTab.TAB_REDSTONE);
 	public static final RegistryObject<Item> GOLD_DOOR = doubleBlock(BloodEyeModBlocks.GOLD_DOOR, CreativeModeTab.TAB_REDSTONE);
 	public static final RegistryObject<Item> GOLD_BARS = block(BloodEyeModBlocks.GOLD_BARS, CreativeModeTab.TAB_DECORATIONS);
 	public static final RegistryObject<Item> C4 = block(BloodEyeModBlocks.C4, CreativeModeTab.TAB_REDSTONE);
+	public static final RegistryObject<Item> DRIPSTONE_BLOCK_WET = block(BloodEyeModBlocks.DRIPSTONE_BLOCK_WET, CreativeModeTab.TAB_BUILDING_BLOCKS);
 
 	private static RegistryObject<Item> block(RegistryObject<Block> block, CreativeModeTab tab) {
 		return REGISTRY.register(block.getId().getPath(), () -> new BlockItem(block.get(), new Item.Properties().tab(tab)));

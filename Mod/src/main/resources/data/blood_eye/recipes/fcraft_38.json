@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smelting",
+  "experience": 0,
+  "cookingtime": 200,
+  "ingredient": {
+    "item": "minecraft:powered_rail"
+  },
+  "result": "minecraft:gold_ingot"
+}

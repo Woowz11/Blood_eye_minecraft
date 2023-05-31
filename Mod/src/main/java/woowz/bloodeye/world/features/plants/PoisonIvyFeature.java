@@ -1,6 +1,7 @@
 
 package woowz.bloodeye.world.features.plants;
 
+import woowz.bloodeye.procedures.PoisonIvyAdditionalGenerationConditionProcedure;
 import woowz.bloodeye.init.BloodEyeModBlocks;
 
 import net.minecraft.world.level.levelgen.placement.PlacedFeature;
@@ -46,6 +47,11 @@ public class PoisonIvyFeature extends RandomPatchFeature {
 	public boolean place(FeaturePlaceContext<RandomPatchConfiguration> context) {
 		WorldGenLevel world = context.level();
 		if (!generate_dimensions.contains(world.getLevel().dimension()))
+			return false;
+		int x = context.origin().getX();
+		int y = context.origin().getY();
+		int z = context.origin().getZ();
+		if (!PoisonIvyAdditionalGenerationConditionProcedure.execute(world, x, y, z))
 			return false;
 		return super.place(context);
 	}

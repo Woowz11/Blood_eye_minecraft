@@ -1,7 +1,7 @@
 {
   "parent": "item/generated",
   "textures": {
-    "layer0": "blood_eye:blocks/debug_arrow"
+    "layer0": "blood_eye:items/golddoor_item"
   },
-  "render_type": "solid"
+  "render_type": "translucent"
 }

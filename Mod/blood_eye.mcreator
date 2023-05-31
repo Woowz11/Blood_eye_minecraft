@@ -2090,20 +2090,20 @@
       "sortid": 144,
       "compiles": true,
       "locked_code": false,
-      "registry_name": "stonedoor",
+      "registry_name": "stone_door",
       "metadata": {
         "files": [
-          "src/main/resources/assets/blood_eye/models/block/stonedoor_bottom_left_open.json",
-          "src/main/resources/assets/blood_eye/models/block/stonedoor_bottom_left.json",
-          "src/main/resources/assets/blood_eye/models/block/stonedoor_bottom_right_open.json",
-          "src/main/resources/assets/blood_eye/models/block/stonedoor_top_right_open.json",
+          "src/main/resources/assets/blood_eye/models/block/stone_door_bottom_left.json",
+          "src/main/resources/assets/blood_eye/models/block/stone_door_bottom_right.json",
+          "src/main/resources/assets/blood_eye/models/block/stone_door_top_left_open.json",
+          "src/main/resources/assets/blood_eye/models/block/stone_door_top_left.json",
+          "src/main/resources/assets/blood_eye/models/item/stone_door.json",
+          "src/main/resources/assets/blood_eye/models/block/stone_door_top_right_open.json",
           "src/main/java/woowz/bloodeye/block/StonedoorBlock.java",
-          "src/main/resources/assets/blood_eye/models/block/stonedoor_bottom_right.json",
-          "src/main/resources/assets/blood_eye/models/block/stonedoor_top_left_open.json",
-          "src/main/resources/assets/blood_eye/models/block/stonedoor_top_left.json",
-          "src/main/resources/assets/blood_eye/blockstates/stonedoor.json",
-          "src/main/resources/assets/blood_eye/models/block/stonedoor_top_right.json",
-          "src/main/resources/assets/blood_eye/models/item/stonedoor.json"
+          "src/main/resources/assets/blood_eye/models/block/stone_door_bottom_left_open.json",
+          "src/main/resources/assets/blood_eye/models/block/stone_door_top_right.json",
+          "src/main/resources/assets/blood_eye/models/block/stone_door_bottom_right_open.json",
+          "src/main/resources/assets/blood_eye/blockstates/stone_door.json"
         ]
       }
     },
@@ -2222,6 +2222,564 @@
           "src/main/resources/data/minecraft/tags/blocks/guarded_by_piglins.json"
         ]
       }
+    },
+    {
+      "name": "Craft75",
+      "type": "recipe",
+      "sortid": 151,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_75",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_75.json"
+        ]
+      }
+    },
+    {
+      "name": "Fcraft11",
+      "type": "recipe",
+      "sortid": 152,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fcraft_11",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/fcraft_11.json"
+        ]
+      }
+    },
+    {
+      "name": "Fcraft12",
+      "type": "recipe",
+      "sortid": 153,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fcraft_12",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/fcraft_12.json"
+        ]
+      }
+    },
+    {
+      "name": "Fcraft13",
+      "type": "recipe",
+      "sortid": 154,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fcraft_13",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/fcraft_13.json"
+        ]
+      }
+    },
+    {
+      "name": "Fcraft14",
+      "type": "recipe",
+      "sortid": 155,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fcraft_14",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/fcraft_14.json"
+        ]
+      }
+    },
+    {
+      "name": "Fcraft15",
+      "type": "recipe",
+      "sortid": 156,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fcraft_15",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/fcraft_15.json"
+        ]
+      }
+    },
+    {
+      "name": "Fcraft16",
+      "type": "recipe",
+      "sortid": 157,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fcraft_16",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/fcraft_16.json"
+        ]
+      }
+    },
+    {
+      "name": "Fcraft17",
+      "type": "recipe",
+      "sortid": 158,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fcraft_17",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/fcraft_17.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft76",
+      "type": "recipe",
+      "sortid": 159,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_76",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_76.json"
+        ]
+      }
+    },
+    {
+      "name": "Fcraft18",
+      "type": "recipe",
+      "sortid": 160,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fcraft_18",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/fcraft_18.json"
+        ]
+      }
+    },
+    {
+      "name": "Fcraft19",
+      "type": "recipe",
+      "sortid": 161,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fcraft_19",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/fcraft_19.json"
+        ]
+      }
+    },
+    {
+      "name": "Fcraft20",
+      "type": "recipe",
+      "sortid": 162,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fcraft_20",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/fcraft_20.json"
+        ]
+      }
+    },
+    {
+      "name": "Fcraft21",
+      "type": "recipe",
+      "sortid": 163,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fcraft_21",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/fcraft_21.json"
+        ]
+      }
+    },
+    {
+      "name": "Fcraft22",
+      "type": "recipe",
+      "sortid": 164,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fcraft_22",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/fcraft_22.json"
+        ]
+      }
+    },
+    {
+      "name": "Fcraft23",
+      "type": "recipe",
+      "sortid": 165,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fcraft_23",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/fcraft_23.json"
+        ]
+      }
+    },
+    {
+      "name": "Fcraft24",
+      "type": "recipe",
+      "sortid": 166,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fcraft_24",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/fcraft_24.json"
+        ]
+      }
+    },
+    {
+      "name": "Fcraft25",
+      "type": "recipe",
+      "sortid": 167,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fcraft_25",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/fcraft_25.json"
+        ]
+      }
+    },
+    {
+      "name": "Fcraft26",
+      "type": "recipe",
+      "sortid": 168,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fcraft_26",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/fcraft_26.json"
+        ]
+      }
+    },
+    {
+      "name": "Fcraft27",
+      "type": "recipe",
+      "sortid": 169,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fcraft_27",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/fcraft_27.json"
+        ]
+      }
+    },
+    {
+      "name": "Fcraft28",
+      "type": "recipe",
+      "sortid": 170,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fcraft_28",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/fcraft_28.json"
+        ]
+      }
+    },
+    {
+      "name": "Fcraft29",
+      "type": "recipe",
+      "sortid": 171,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fcraft_29",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/fcraft_29.json"
+        ]
+      }
+    },
+    {
+      "name": "Fcraft30",
+      "type": "recipe",
+      "sortid": 172,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fcraft_30",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/fcraft_30.json"
+        ]
+      }
+    },
+    {
+      "name": "Fcraft31",
+      "type": "recipe",
+      "sortid": 173,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fcraft_31",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/fcraft_31.json"
+        ]
+      }
+    },
+    {
+      "name": "Fcraft32",
+      "type": "recipe",
+      "sortid": 174,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fcraft_32",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/fcraft_32.json"
+        ]
+      }
+    },
+    {
+      "name": "Fcraft33",
+      "type": "recipe",
+      "sortid": 175,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fcraft_33",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/fcraft_33.json"
+        ]
+      }
+    },
+    {
+      "name": "Fcraft34",
+      "type": "recipe",
+      "sortid": 176,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fcraft_34",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/fcraft_34.json"
+        ]
+      }
+    },
+    {
+      "name": "Fcraft35",
+      "type": "recipe",
+      "sortid": 177,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fcraft_35",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/fcraft_35.json"
+        ]
+      }
+    },
+    {
+      "name": "Fcraft36",
+      "type": "recipe",
+      "sortid": 178,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fcraft_36",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/fcraft_36.json"
+        ]
+      }
+    },
+    {
+      "name": "Fcraft37",
+      "type": "recipe",
+      "sortid": 179,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fcraft_37",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/fcraft_37.json"
+        ]
+      }
+    },
+    {
+      "name": "Fcraft38",
+      "type": "recipe",
+      "sortid": 180,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fcraft_38",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/fcraft_38.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft77",
+      "type": "recipe",
+      "sortid": 181,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_77",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_77.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft78",
+      "type": "recipe",
+      "sortid": 182,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_78",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_78.json"
+        ]
+      }
+    },
+    {
+      "name": "PoisonIvyAdditionalGenerationCondition",
+      "type": "procedure",
+      "sortid": 183,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "poison_ivy_additional_generation_condition",
+      "metadata": {
+        "return_type": "logic",
+        "files": [
+          "src/main/java/woowz/bloodeye/procedures/PoisonIvyAdditionalGenerationConditionProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Dripstonewet",
+      "type": "block",
+      "sortid": 184,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "dripstone_block_wet",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/world/features/ores/DripstonewetFeature.java",
+          "src/main/resources/assets/blood_eye/models/block/dripstone_block_wet.json",
+          "src/main/java/woowz/bloodeye/block/DripstonewetBlock.java",
+          "src/main/resources/assets/blood_eye/models/item/dripstone_block_wet.json",
+          "src/main/resources/data/blood_eye/forge/biome_modifier/dripstone_block_wet_biome_modifier.json",
+          "src/main/resources/assets/blood_eye/blockstates/dripstone_block_wet.json"
+        ]
+      }
+    },
+    {
+      "name": "GetRandom",
+      "type": "procedure",
+      "sortid": 185,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "get_random",
+      "metadata": {
+        "return_type": "number",
+        "files": [
+          "src/main/java/woowz/bloodeye/procedures/GetRandomProcedure.java"
+        ],
+        "dependencies": []
+      }
+    },
+    {
+      "name": "GetRandomWithMinus",
+      "type": "procedure",
+      "sortid": 186,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "get_random_with_minus",
+      "metadata": {
+        "return_type": "number",
+        "files": [
+          "src/main/java/woowz/bloodeye/procedures/GetRandomWithMinusProcedure.java"
+        ],
+        "dependencies": []
+      }
+    },
+    {
+      "name": "DripstonewetClientDisplayRandomTick",
+      "type": "procedure",
+      "sortid": 187,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "dripstonewet_client_display_random_tick",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/procedures/DripstonewetClientDisplayRandomTickProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "DripstonewetBlockDestroyedByPlayer",
+      "type": "procedure",
+      "sortid": 188,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "dripstonewet_block_destroyed_by_player",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/procedures/DripstonewetBlockDestroyedByPlayerProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
     }
   ],
   "variable_elements": [],
@@ -2230,11 +2788,12 @@
     "ru_ru": {
       "block.blood_eye.sandstone_bricks_wall": "Ограда из песчанных кирпичей",
       "block.blood_eye.mossy_bricks_stairs": "Ступеньки из замшелых кирпичей",
-      "block.blood_eye.stonedoor": "Stone Door",
-      "block.blood_eye.gold_bars": "Gold Bars",
+      "block.blood_eye.gold_bars": "Золотая решётка",
       "block.blood_eye.obsidian_bricks_wall": "Ограда из обсидиановых кирпичей",
       "block.blood_eye.c4": "C4",
       "block.blood_eye.obsidian_bricks_stairs": "Ступеньки из обсидиановых кирпичей",
+      "block.blood_eye.stone_door": "Каменная дверь",
+      "block.blood_eye.dripstone_block_wet": "Wet Dripstone Block",
       "block.blood_eye.mossy_bricks_wall": "Ограда из замшелых кирпичей",
       "block.blood_eye.gold_door": "Золотая дверь",
       "block.blood_eye.sandstone_bricks": "Песчанные кирпичи",
@@ -2243,7 +2802,7 @@
       "block.blood_eye.obsidian_bricks": "Обсидиановые кирпичи",
       "block.blood_eye.sandstone_bricks_stairs": "Ступеньки из песчанных кирпичей",
       "block.blood_eye.sandstone_pressure_plate": "Нажимная плита из песчанника",
-      "block.blood_eye.nether_bush": "Куст кижнего мира",
+      "block.blood_eye.nether_bush": "Куст нижнего мира",
       "block.blood_eye.obsidian_bricks_slab": "Плита из обсидиановых кирпичей",
       "block.blood_eye.mossy_bricks_slab": "Плита из замшелых кирпичей",
       "block.blood_eye.mossy_bricks": "Замшелые кирпичи",
@@ -2252,11 +2811,12 @@
     "en_us": {
       "block.blood_eye.sandstone_bricks_wall": "Sandstone Bricks Wall",
       "block.blood_eye.mossy_bricks_stairs": "Mossy Bricks Stairs",
-      "block.blood_eye.stonedoor": "Stone Door",
       "block.blood_eye.gold_bars": "Gold Bars",
       "block.blood_eye.obsidian_bricks_wall": "Obsidian Bricks Wall",
       "block.blood_eye.c4": "C4",
       "block.blood_eye.obsidian_bricks_stairs": "Obsidian Bricks Stairs",
+      "block.blood_eye.stone_door": "Stone Door",
+      "block.blood_eye.dripstone_block_wet": "Wet Dripstone Block",
       "block.blood_eye.mossy_bricks_wall": "Mossy Bricks Wall",
       "block.blood_eye.gold_door": "Gold Door",
       "block.blood_eye.sandstone_bricks": "Sandstone Bricks",

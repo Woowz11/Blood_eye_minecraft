@@ -1,8 +1,8 @@
 {
   "parent": "block/door_top_right",
   "textures": {
-    "bottom": "blood_eye:blocks/debug_arrow",
-    "top": "blood_eye:blocks/debug_arrow"
+    "bottom": "blood_eye:blocks/golddoor_bottom",
+    "top": "blood_eye:blocks/golddoor_top"
   },
   "render_type": "solid"
 }

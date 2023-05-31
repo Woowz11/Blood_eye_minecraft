@@ -85,6 +85,9 @@
       "Surface"
     ],
     "restrictionBiomes": [],
+    "generateCondition": {
+      "name": "PoisonIvyAdditionalGenerationCondition"
+    },
     "patchSize": 3,
     "generateAtAnyHeight": false,
     "onEntityCollides": {

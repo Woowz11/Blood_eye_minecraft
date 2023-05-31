@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "blood_eye:sandstone_bricks_slab"
+    },
+    {
+      "item": "blood_eye:sandstone_bricks_stairs"
+    },
+    {
+      "item": "blood_eye:sandstone_bricks_stairs"
+    }
+  ],
+  "result": {
+    "item": "blood_eye:sandstone_bricks",
+    "count": 2
+  }
+}

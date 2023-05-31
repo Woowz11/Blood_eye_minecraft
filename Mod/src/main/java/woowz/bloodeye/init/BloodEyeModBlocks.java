@@ -22,6 +22,7 @@ import woowz.bloodeye.block.MossyBricksStepsBlock;
 import woowz.bloodeye.block.MossyBricksSlabBlock;
 import woowz.bloodeye.block.GoldbarsBlock;
 import woowz.bloodeye.block.GoldDoorBlock;
+import woowz.bloodeye.block.DripstonewetBlock;
 import woowz.bloodeye.block.C4Block;
 import woowz.bloodeye.BloodEyeMod;
 
@@ -52,10 +53,11 @@ public class BloodEyeModBlocks {
 	public static final RegistryObject<Block> POISON_IVY = REGISTRY.register("poison_ivy", () -> new PoisonIvyBlock());
 	public static final RegistryObject<Block> NETHER_BUSH = REGISTRY.register("nether_bush", () -> new NetherbushBlock());
 	public static final RegistryObject<Block> SANDSTONE_PRESSURE_PLATE = REGISTRY.register("sandstone_pressure_plate", () -> new SandstonePressPlateBlock());
-	public static final RegistryObject<Block> STONEDOOR = REGISTRY.register("stonedoor", () -> new StonedoorBlock());
+	public static final RegistryObject<Block> STONE_DOOR = REGISTRY.register("stone_door", () -> new StonedoorBlock());
 	public static final RegistryObject<Block> GOLD_DOOR = REGISTRY.register("gold_door", () -> new GoldDoorBlock());
 	public static final RegistryObject<Block> GOLD_BARS = REGISTRY.register("gold_bars", () -> new GoldbarsBlock());
 	public static final RegistryObject<Block> C4 = REGISTRY.register("c4", () -> new C4Block());
+	public static final RegistryObject<Block> DRIPSTONE_BLOCK_WET = REGISTRY.register("dripstone_block_wet", () -> new DripstonewetBlock());
 
 	@Mod.EventBusSubscriber(bus = Mod.EventBusSubscriber.Bus.MOD, value = Dist.CLIENT)
 	public static class ClientSideHandler {

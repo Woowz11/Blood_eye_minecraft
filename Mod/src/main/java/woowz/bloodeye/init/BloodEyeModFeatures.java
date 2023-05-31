@@ -6,6 +6,7 @@ package woowz.bloodeye.init;
 
 import woowz.bloodeye.world.features.plants.PoisonIvyFeature;
 import woowz.bloodeye.world.features.plants.NetherbushFeature;
+import woowz.bloodeye.world.features.ores.DripstonewetFeature;
 import woowz.bloodeye.BloodEyeMod;
 
 import net.minecraftforge.registries.RegistryObject;
@@ -20,4 +21,5 @@ public class BloodEyeModFeatures {
 	public static final DeferredRegister<Feature<?>> REGISTRY = DeferredRegister.create(ForgeRegistries.FEATURES, BloodEyeMod.MODID);
 	public static final RegistryObject<Feature<?>> POISON_IVY = REGISTRY.register("poison_ivy", PoisonIvyFeature::feature);
 	public static final RegistryObject<Feature<?>> NETHER_BUSH = REGISTRY.register("nether_bush", NetherbushFeature::feature);
+	public static final RegistryObject<Feature<?>> DRIPSTONE_BLOCK_WET = REGISTRY.register("dripstone_block_wet", DripstonewetFeature::feature);
 }
