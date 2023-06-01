@@ -22,6 +22,7 @@ import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.GrassColor;
 import net.minecraft.world.level.BlockGetter;
+import net.minecraft.world.item.context.BlockPlaceContext;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.entity.Mob;
 import net.minecraft.world.entity.Entity;
@@ -47,6 +48,11 @@ public class PoisonIvyBlock extends FlowerBlock {
 	@Override
 	public int getEffectDuration() {
 		return 3600;
+	}
+
+	@Override
+	public boolean canBeReplaced(BlockState state, BlockPlaceContext useContext) {
+		return useContext.getItemInHand().getItem() != this.asItem();
 	}
 
 	@Override

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:polished_andesite_stairs"
+    },
+    {
+      "item": "minecraft:polished_andesite_stairs"
+    },
+    {
+      "item": "minecraft:polished_andesite_slab"
+    }
+  ],
+  "result": {
+    "item": "minecraft:polished_andesite",
+    "count": 2
+  }
+}

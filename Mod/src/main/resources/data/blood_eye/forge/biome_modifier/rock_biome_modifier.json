@@ -4,5 +4,5 @@
     "type": "forge:any"
   },
   "features": "blood_eye:rock",
-  "step": "lakes"
+  "step": "underground_decoration"
 }

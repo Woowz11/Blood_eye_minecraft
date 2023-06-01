@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:waxed_cut_copper_slab"
+    },
+    {
+      "item": "minecraft:waxed_cut_copper_stairs"
+    },
+    {
+      "item": "minecraft:waxed_cut_copper_stairs"
+    }
+  ],
+  "result": {
+    "item": "minecraft:waxed_cut_copper",
+    "count": 2
+  }
+}

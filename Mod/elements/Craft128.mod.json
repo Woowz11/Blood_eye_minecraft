@@ -1,0 +1,46 @@
+{
+  "_fv": 39,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "recipeRetstackSize": 2,
+    "group": "",
+    "recipeShapeless": true,
+    "recipeSlots": [
+      {
+        "value": ""
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": "Blocks.BRICK_STAIRS"
+      },
+      {
+        "value": "Blocks.BRICK_STAIRS"
+      },
+      {
+        "value": "Blocks.STONE_SLAB#4"
+      }
+    ],
+    "recipeReturnStack": {
+      "value": "Blocks.BRICK_BLOCK"
+    },
+    "name": "craft_128",
+    "namespace": "mod"
+  }
+}

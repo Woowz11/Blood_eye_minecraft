@@ -3541,9 +3541,883 @@
           "src/main/java/woowz/bloodeye/command/InfotempCommand.java"
         ]
       }
+    },
+    {
+      "name": "Craft84",
+      "type": "recipe",
+      "sortid": 232,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_84",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_84.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft85",
+      "type": "recipe",
+      "sortid": 233,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_85",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_85.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft86",
+      "type": "recipe",
+      "sortid": 234,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_86",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_86.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft87",
+      "type": "recipe",
+      "sortid": 235,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_87",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_87.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft88",
+      "type": "recipe",
+      "sortid": 236,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_88",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_88.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft89",
+      "type": "recipe",
+      "sortid": 237,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_89",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_89.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft90",
+      "type": "recipe",
+      "sortid": 238,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_90",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_90.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft91",
+      "type": "recipe",
+      "sortid": 239,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_91",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_91.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft92",
+      "type": "recipe",
+      "sortid": 240,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_92",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_92.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft93",
+      "type": "recipe",
+      "sortid": 241,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_93",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_93.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft94",
+      "type": "recipe",
+      "sortid": 242,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_94",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_94.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft95",
+      "type": "recipe",
+      "sortid": 243,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_95",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_95.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft96",
+      "type": "recipe",
+      "sortid": 244,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_96",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_96.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft97",
+      "type": "recipe",
+      "sortid": 245,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_97",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_97.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft98",
+      "type": "recipe",
+      "sortid": 246,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_98",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_98.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft99",
+      "type": "recipe",
+      "sortid": 247,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_99",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_99.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft100",
+      "type": "recipe",
+      "sortid": 248,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_100",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_100.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft101",
+      "type": "recipe",
+      "sortid": 249,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_101",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_101.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft102",
+      "type": "recipe",
+      "sortid": 250,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_102",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_102.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft103",
+      "type": "recipe",
+      "sortid": 251,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_103",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_103.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft104",
+      "type": "recipe",
+      "sortid": 252,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_104",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_104.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft105",
+      "type": "recipe",
+      "sortid": 253,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_105",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_105.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft106",
+      "type": "recipe",
+      "sortid": 254,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_106",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_106.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft107",
+      "type": "recipe",
+      "sortid": 255,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_107",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_107.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft108",
+      "type": "recipe",
+      "sortid": 256,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_108",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_108.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft109",
+      "type": "recipe",
+      "sortid": 257,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_109",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_109.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft110",
+      "type": "recipe",
+      "sortid": 258,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_110",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_110.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft111",
+      "type": "recipe",
+      "sortid": 259,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_111",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_111.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft112",
+      "type": "recipe",
+      "sortid": 260,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_112",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_112.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft113",
+      "type": "recipe",
+      "sortid": 261,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_113",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_113.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft114",
+      "type": "recipe",
+      "sortid": 262,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_114",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_114.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft115",
+      "type": "recipe",
+      "sortid": 263,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_115",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_115.json"
+        ]
+      }
+    },
+    {
+      "name": "CopperNugget",
+      "type": "item",
+      "sortid": 264,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "copper_nugget",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/blood_eye/models/item/copper_nugget.json",
+          "src/main/java/woowz/bloodeye/item/CopperNuggetItem.java"
+        ]
+      }
+    },
+    {
+      "name": "Craft116",
+      "type": "recipe",
+      "sortid": 265,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_116",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_116.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft117",
+      "type": "recipe",
+      "sortid": 266,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_117",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_117.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft118",
+      "type": "recipe",
+      "sortid": 267,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_118",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_118.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft119",
+      "type": "recipe",
+      "sortid": 268,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_119",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_119.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft120",
+      "type": "recipe",
+      "sortid": 269,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_120",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_120.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft121",
+      "type": "recipe",
+      "sortid": 270,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_121",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_121.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft122",
+      "type": "recipe",
+      "sortid": 271,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_122",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_122.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft123",
+      "type": "recipe",
+      "sortid": 272,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_123",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_123.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft124",
+      "type": "recipe",
+      "sortid": 273,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_124",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_124.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft125",
+      "type": "recipe",
+      "sortid": 274,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_125",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_125.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft126",
+      "type": "recipe",
+      "sortid": 275,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_126",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_126.json"
+        ]
+      }
+    },
+    {
+      "name": "Fcraft40",
+      "type": "recipe",
+      "sortid": 276,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fcraft_40",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/fcraft_40.json"
+        ]
+      }
+    },
+    {
+      "name": "Fcraft41",
+      "type": "recipe",
+      "sortid": 277,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fcraft_41",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/fcraft_41.json"
+        ]
+      }
+    },
+    {
+      "name": "Fcraft42",
+      "type": "recipe",
+      "sortid": 278,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fcraft_42",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/fcraft_42.json"
+        ]
+      }
+    },
+    {
+      "name": "Fcraft43",
+      "type": "recipe",
+      "sortid": 279,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fcraft_43",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/fcraft_43.json"
+        ]
+      }
+    },
+    {
+      "name": "Fcraft44",
+      "type": "recipe",
+      "sortid": 280,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fcraft_44",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/fcraft_44.json"
+        ]
+      }
+    },
+    {
+      "name": "Deathpositionshow",
+      "type": "procedure",
+      "sortid": 281,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "deathpositionshow",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/procedures/DeathpositionshowProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "arguments",
+            "type": "cmdcontext"
+          },
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Deathcommand",
+      "type": "command",
+      "sortid": 282,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "deathcommand",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/command/DeathcommandCommand.java"
+        ]
+      }
+    },
+    {
+      "name": "PlayerDeadSavePos",
+      "type": "procedure",
+      "sortid": 283,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "player_dead_save_pos",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/procedures/PlayerDeadSavePosProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Craft127",
+      "type": "recipe",
+      "sortid": 284,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_127",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_127.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft128",
+      "type": "recipe",
+      "sortid": 285,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_128",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_128.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft129",
+      "type": "recipe",
+      "sortid": 286,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_129",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_129.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft130",
+      "type": "recipe",
+      "sortid": 287,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_130",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_130.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft131",
+      "type": "recipe",
+      "sortid": 288,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_131",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_131.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft132",
+      "type": "recipe",
+      "sortid": 289,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_132",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_132.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft133",
+      "type": "recipe",
+      "sortid": 290,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_133",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_133.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft134",
+      "type": "recipe",
+      "sortid": 291,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_134",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_134.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft135",
+      "type": "recipe",
+      "sortid": 292,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_135",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_135.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft136",
+      "type": "recipe",
+      "sortid": 293,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_136",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_136.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft137",
+      "type": "recipe",
+      "sortid": 294,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_137",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_137.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft138",
+      "type": "recipe",
+      "sortid": 295,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_138",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_138.json"
+        ]
+      }
     }
   ],
-  "variable_elements": [],
+  "variable_elements": [
+    {
+      "name": "death_position_x",
+      "type": "number",
+      "scope": "player_persistent",
+      "value": "0"
+    },
+    {
+      "name": "death_position_y",
+      "type": "number",
+      "scope": "player_persistent",
+      "value": "0"
+    },
+    {
+      "name": "death_position_z",
+      "type": "number",
+      "scope": "player_persistent",
+      "value": "0"
+    },
+    {
+      "name": "death_position_have",
+      "type": "logic",
+      "scope": "player_persistent",
+      "value": "false"
+    }
+  ],
   "sound_elements": [],
   "language_map": {
     "ru_ru": {
@@ -3568,6 +4442,7 @@
       "block.blood_eye.obsidian_bricks_stairs": "Ступеньки из обсидиановых кирпичей",
       "block.blood_eye.stone_door": "Каменная дверь",
       "item.blood_eye.debug_entity_spawn_egg": "Яйцо призыва тестовой сущности",
+      "item.blood_eye.copper_nugget": "Медный самородок",
       "item.blood_eye.plate": "Тарелка",
       "block.blood_eye.sandstone_bricks_slab": "Плита из песчанных кирпичей",
       "block.blood_eye.poison_ivy": "Ядовитый плющ",
@@ -3580,8 +4455,8 @@
       "block.blood_eye.obsidian_bricks_wall": "Obsidian Bricks Wall",
       "block.blood_eye.c4": "C4",
       "block.blood_eye.dripstone_block_wet": "Wet Dripstone Block",
-      "block.blood_eye.mossy_bricks_wall": "Mossy Bricks Wall",
       "block.blood_eye.gold_door": "Gold Door",
+      "block.blood_eye.mossy_bricks_wall": "Mossy Bricks Wall",
       "block.blood_eye.oak_table": "Oak Table",
       "block.blood_eye.sandstone_bricks": "Sandstone Bricks",
       "block.blood_eye.obsidian_bricks": "Obsidian Bricks",
@@ -3598,6 +4473,7 @@
       "block.blood_eye.obsidian_bricks_stairs": "Obsidian Bricks Stairs",
       "block.blood_eye.stone_door": "Stone Door",
       "item.blood_eye.debug_entity_spawn_egg": "Debug Entity Spawn Egg",
+      "item.blood_eye.copper_nugget": "Copper Nugget",
       "item.blood_eye.plate": "Plate",
       "block.blood_eye.sandstone_bricks_slab": "Sandstone Bricks Slab",
       "block.blood_eye.poison_ivy": "Poison Ivy",

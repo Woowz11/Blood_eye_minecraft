@@ -13,6 +13,8 @@ public class MathexpprocedureProcedure {
 		if (entity == null)
 			return;
 		if (entity instanceof Player _player && !_player.level.isClientSide())
+			_player.displayClientMessage(Component.literal("\u00A76It works weird."), (false));
+		if (entity instanceof Player _player && !_player.level.isClientSide())
 			_player.displayClientMessage(Component.literal(("Result: " + Math.pow(DoubleArgumentType.getDouble(arguments, "i"), DoubleArgumentType.getDouble(arguments, "exposure")))), (false));
 	}
 }

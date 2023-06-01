@@ -6,6 +6,7 @@ package woowz.bloodeye.init;
 
 import woowz.bloodeye.item.ScrambledeggItem;
 import woowz.bloodeye.item.QuartzplateItem;
+import woowz.bloodeye.item.CopperNuggetItem;
 import woowz.bloodeye.item.ChickenfishsauceItem;
 import woowz.bloodeye.BloodEyeMod;
 
@@ -47,6 +48,7 @@ public class BloodEyeModItems {
 	public static final RegistryObject<Item> DISH_CHICKEN_IN_FISH_SAUCE = REGISTRY.register("dish_chicken_in_fish_sauce", () -> new ChickenfishsauceItem());
 	public static final RegistryObject<Item> OAK_TABLE = block(BloodEyeModBlocks.OAK_TABLE, CreativeModeTab.TAB_DECORATIONS);
 	public static final RegistryObject<Item> OAK_CHAIR = block(BloodEyeModBlocks.OAK_CHAIR, CreativeModeTab.TAB_DECORATIONS);
+	public static final RegistryObject<Item> COPPER_NUGGET = REGISTRY.register("copper_nugget", () -> new CopperNuggetItem());
 
 	private static RegistryObject<Item> block(RegistryObject<Block> block, CreativeModeTab tab) {
 		return REGISTRY.register(block.getId().getPath(), () -> new BlockItem(block.get(), new Item.Properties().tab(tab)));
