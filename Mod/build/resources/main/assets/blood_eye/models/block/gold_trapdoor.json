@@ -1,8 +1,8 @@
 {
   "parent": "block/template_orientable_trapdoor_bottom",
   "textures": {
-    "texture": "blood_eye:blocks/debug_arrow",
-    "particle": "blood_eye:blocks/debug_arrow"
+    "texture": "blood_eye:blocks/gold_trapdoor",
+    "particle": "blood_eye:blocks/gold_trapdoor"
   },
   "render_type": "cutout"
 }

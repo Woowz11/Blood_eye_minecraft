@@ -79,8 +79,8 @@
     "jumpFactor": 1.0,
     "speedFactor": 1.0,
     "canBePlacedOn": [],
-    "isBonemealable": true,
-    "frequencyOnChunks": 1,
+    "isBonemealable": false,
+    "frequencyOnChunks": 3,
     "spawnWorldTypes": [
       "Surface"
     ],

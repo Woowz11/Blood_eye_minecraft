@@ -1,0 +1,9 @@
+{
+  "_fv": 39,
+  "_type": "command",
+  "definition": {
+    "commandName": "info_temperature",
+    "permissionLevel": "No requirement",
+    "argsxml": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"args_start\" deletable=\"false\" x=\"51\" y=\"63\"><next><block type=\"blockpos\"><field name=\"name\">pos</field><statement name=\"args\"><block type=\"call_procedure\"><field name=\"procedure\">Infotemperatureprocedure</field></block></statement></block></next></block></xml>"
+  }
+}

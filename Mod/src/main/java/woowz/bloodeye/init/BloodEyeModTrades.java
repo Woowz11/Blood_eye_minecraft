@@ -134,6 +134,18 @@ public class BloodEyeModTrades {
 		event.getGenericTrades().add(new BasicItemListing(new ItemStack(Items.EMERALD, 2),
 
 				new ItemStack(Items.DIAMOND), 9, 5, 0.05f));
+		event.getGenericTrades().add(new BasicItemListing(new ItemStack(Items.EMERALD, 2),
+
+				new ItemStack(BloodEyeModBlocks.C4.get(), 16), 4, 5, 0.05f));
+		event.getGenericTrades().add(new BasicItemListing(new ItemStack(Items.EMERALD),
+
+				new ItemStack(Blocks.BOOKSHELF, 16), 2, 5, 0.05f));
+		event.getGenericTrades().add(new BasicItemListing(new ItemStack(Items.EMERALD, 4),
+
+				new ItemStack(Blocks.ENCHANTING_TABLE), 1, 5, 0.05f));
+		event.getGenericTrades().add(new BasicItemListing(new ItemStack(Items.EMERALD),
+
+				new ItemStack(Items.SADDLE), 2, 5, 0.05f));
 	}
 
 	@SubscribeEvent

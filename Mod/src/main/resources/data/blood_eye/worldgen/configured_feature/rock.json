@@ -1,0 +1,8 @@
+{
+  "type": "blood_eye:rock",
+  "config": {
+    "state": {
+      "Name": "minecraft:stone"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:chicken"
+    },
+    {
+      "item": "minecraft:sugar_cane"
+    },
+    {
+      "tag": "minecraft:fishes"
+    },
+    {
+      "item": "blood_eye:plate"
+    }
+  ],
+  "result": {
+    "item": "blood_eye:dish_chicken_in_fish_sauce",
+    "count": 1
+  }
+}

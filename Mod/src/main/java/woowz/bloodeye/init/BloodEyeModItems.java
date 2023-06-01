@@ -5,6 +5,8 @@
 package woowz.bloodeye.init;
 
 import woowz.bloodeye.item.ScrambledeggItem;
+import woowz.bloodeye.item.QuartzplateItem;
+import woowz.bloodeye.item.ChickenfishsauceItem;
 import woowz.bloodeye.BloodEyeMod;
 
 import net.minecraftforge.registries.RegistryObject;
@@ -41,6 +43,10 @@ public class BloodEyeModItems {
 	public static final RegistryObject<Item> C4 = block(BloodEyeModBlocks.C4, CreativeModeTab.TAB_REDSTONE);
 	public static final RegistryObject<Item> DRIPSTONE_BLOCK_WET = block(BloodEyeModBlocks.DRIPSTONE_BLOCK_WET, CreativeModeTab.TAB_BUILDING_BLOCKS);
 	public static final RegistryObject<Item> GOLD_TRAPDOOR = block(BloodEyeModBlocks.GOLD_TRAPDOOR, CreativeModeTab.TAB_REDSTONE);
+	public static final RegistryObject<Item> PLATE = REGISTRY.register("plate", () -> new QuartzplateItem());
+	public static final RegistryObject<Item> DISH_CHICKEN_IN_FISH_SAUCE = REGISTRY.register("dish_chicken_in_fish_sauce", () -> new ChickenfishsauceItem());
+	public static final RegistryObject<Item> OAK_TABLE = block(BloodEyeModBlocks.OAK_TABLE, CreativeModeTab.TAB_DECORATIONS);
+	public static final RegistryObject<Item> OAK_CHAIR = block(BloodEyeModBlocks.OAK_CHAIR, CreativeModeTab.TAB_DECORATIONS);
 
 	private static RegistryObject<Item> block(RegistryObject<Block> block, CreativeModeTab tab) {
 		return REGISTRY.register(block.getId().getPath(), () -> new BlockItem(block.get(), new Item.Properties().tab(tab)));

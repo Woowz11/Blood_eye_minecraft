@@ -34,7 +34,7 @@ public class PoisonIvyFeature extends RandomPatchFeature {
 		FEATURE = new PoisonIvyFeature();
 		CONFIGURED_FEATURE = FeatureUtils.register("blood_eye:poison_ivy", FEATURE,
 				FeatureUtils.simplePatchConfiguration(Feature.SIMPLE_BLOCK, new SimpleBlockConfiguration(BlockStateProvider.simple(BloodEyeModBlocks.POISON_IVY.get())), List.of(), 3));
-		PLACED_FEATURE = PlacementUtils.register("blood_eye:poison_ivy", CONFIGURED_FEATURE, List.of(CountPlacement.of(1), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome()));
+		PLACED_FEATURE = PlacementUtils.register("blood_eye:poison_ivy", CONFIGURED_FEATURE, List.of(CountPlacement.of(3), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome()));
 		return FEATURE;
 	}
 
