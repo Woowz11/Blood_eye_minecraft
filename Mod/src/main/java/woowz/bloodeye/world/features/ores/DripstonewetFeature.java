@@ -34,9 +34,9 @@ public class DripstonewetFeature extends OreFeature {
 	public static Feature<?> feature() {
 		FEATURE = new DripstonewetFeature();
 		CONFIGURED_FEATURE = FeatureUtils.register("blood_eye:dripstone_block_wet", FEATURE,
-				new OreConfiguration(List.of(OreConfiguration.target(new BlockStateMatchTest(Blocks.DRIPSTONE_BLOCK.defaultBlockState()), BloodEyeModBlocks.DRIPSTONE_BLOCK_WET.get().defaultBlockState())), 32));
+				new OreConfiguration(List.of(OreConfiguration.target(new BlockStateMatchTest(Blocks.DRIPSTONE_BLOCK.defaultBlockState()), BloodEyeModBlocks.DRIPSTONE_BLOCK_WET.get().defaultBlockState())), 8));
 		PLACED_FEATURE = PlacementUtils.register("blood_eye:dripstone_block_wet", CONFIGURED_FEATURE,
-				List.of(CountPlacement.of(32), InSquarePlacement.spread(), HeightRangePlacement.uniform(VerticalAnchor.absolute(-64), VerticalAnchor.absolute(320)), BiomeFilter.biome()));
+				List.of(CountPlacement.of(64), InSquarePlacement.spread(), HeightRangePlacement.uniform(VerticalAnchor.absolute(-64), VerticalAnchor.absolute(320)), BiomeFilter.biome()));
 		return FEATURE;
 	}
 

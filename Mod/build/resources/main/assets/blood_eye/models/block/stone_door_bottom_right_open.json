@@ -4,5 +4,5 @@
     "bottom": "blood_eye:blocks/debug",
     "top": "blood_eye:blocks/debug"
   },
-  "render_type": "solid"
+  "render_type": "cutout"
 }

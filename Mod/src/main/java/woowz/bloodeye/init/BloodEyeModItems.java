@@ -40,6 +40,7 @@ public class BloodEyeModItems {
 	public static final RegistryObject<Item> GOLD_BARS = block(BloodEyeModBlocks.GOLD_BARS, CreativeModeTab.TAB_DECORATIONS);
 	public static final RegistryObject<Item> C4 = block(BloodEyeModBlocks.C4, CreativeModeTab.TAB_REDSTONE);
 	public static final RegistryObject<Item> DRIPSTONE_BLOCK_WET = block(BloodEyeModBlocks.DRIPSTONE_BLOCK_WET, CreativeModeTab.TAB_BUILDING_BLOCKS);
+	public static final RegistryObject<Item> GOLD_TRAPDOOR = block(BloodEyeModBlocks.GOLD_TRAPDOOR, CreativeModeTab.TAB_REDSTONE);
 
 	private static RegistryObject<Item> block(RegistryObject<Block> block, CreativeModeTab tab) {
 		return REGISTRY.register(block.getId().getPath(), () -> new BlockItem(block.get(), new Item.Properties().tab(tab)));

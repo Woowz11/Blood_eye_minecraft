@@ -20,7 +20,7 @@ import com.mojang.brigadier.arguments.BoolArgumentType;
 public class RandomNumberCommandCommand {
 	@SubscribeEvent
 	public static void registerCommand(RegisterCommandsEvent event) {
-		event.getDispatcher().register(Commands.literal("random")
+		event.getDispatcher().register(Commands.literal("math_random")
 
 				.then(Commands.argument("min", DoubleArgumentType.doubleArg(-1000000000, 1000000000))
 						.then(Commands.argument("max", DoubleArgumentType.doubleArg(-1000000000, 1000000000)).then(Commands.argument("fractional", BoolArgumentType.bool()).executes(arguments -> {

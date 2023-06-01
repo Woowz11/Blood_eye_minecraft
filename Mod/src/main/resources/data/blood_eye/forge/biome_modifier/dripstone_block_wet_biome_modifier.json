@@ -1,8 +1,6 @@
 {
   "type": "forge:add_features",
-  "biomes": {
-    "type": "forge:any"
-  },
+  "biomes": "dripstone_caves",
   "features": "blood_eye:dripstone_block_wet",
   "step": "underground_ores"
 }

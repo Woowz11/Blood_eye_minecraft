@@ -21,6 +21,7 @@ import woowz.bloodeye.block.MossyBricksWallBlock;
 import woowz.bloodeye.block.MossyBricksStepsBlock;
 import woowz.bloodeye.block.MossyBricksSlabBlock;
 import woowz.bloodeye.block.GoldbarsBlock;
+import woowz.bloodeye.block.GoldTrapdoorBlock;
 import woowz.bloodeye.block.GoldDoorBlock;
 import woowz.bloodeye.block.DripstonewetBlock;
 import woowz.bloodeye.block.C4Block;
@@ -58,6 +59,7 @@ public class BloodEyeModBlocks {
 	public static final RegistryObject<Block> GOLD_BARS = REGISTRY.register("gold_bars", () -> new GoldbarsBlock());
 	public static final RegistryObject<Block> C4 = REGISTRY.register("c4", () -> new C4Block());
 	public static final RegistryObject<Block> DRIPSTONE_BLOCK_WET = REGISTRY.register("dripstone_block_wet", () -> new DripstonewetBlock());
+	public static final RegistryObject<Block> GOLD_TRAPDOOR = REGISTRY.register("gold_trapdoor", () -> new GoldTrapdoorBlock());
 
 	@Mod.EventBusSubscriber(bus = Mod.EventBusSubscriber.Bus.MOD, value = Dist.CLIENT)
 	public static class ClientSideHandler {

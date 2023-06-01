@@ -4,5 +4,5 @@
     "bottom": "blood_eye:blocks/golddoor_bottom",
     "top": "blood_eye:blocks/golddoor_top"
   },
-  "render_type": "solid"
+  "render_type": "cutout"
 }

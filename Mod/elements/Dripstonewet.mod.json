@@ -126,15 +126,19 @@
     "spawnWorldTypes": [
       "Surface"
     ],
-    "restrictionBiomes": [],
+    "restrictionBiomes": [
+      {
+        "value": "dripstone_caves"
+      }
+    ],
     "blocksToReplace": [
       {
         "value": "Blocks.DRIPSTONE_BLOCK"
       }
     ],
     "generationShape": "UNIFORM",
-    "frequencyPerChunks": 32,
-    "frequencyOnChunk": 32,
+    "frequencyPerChunks": 64,
+    "frequencyOnChunk": 8,
     "minGenerateHeight": -64,
     "maxGenerateHeight": 320
   }

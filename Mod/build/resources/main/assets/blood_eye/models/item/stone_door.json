@@ -3,5 +3,5 @@
   "textures": {
     "layer0": "blood_eye:blocks/debug"
   },
-  "render_type": "solid"
+  "render_type": "cutout"
 }

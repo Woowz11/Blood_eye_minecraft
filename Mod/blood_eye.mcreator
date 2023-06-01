@@ -2763,6 +2763,10 @@
         ],
         "dependencies": [
           {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
             "name": "x",
             "type": "number"
           },
@@ -2777,6 +2781,276 @@
           {
             "name": "world",
             "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "GoldTrapdoor",
+      "type": "block",
+      "sortid": 189,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "gold_trapdoor",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/blood_eye/blockstates/gold_trapdoor.json",
+          "src/main/resources/assets/blood_eye/models/item/gold_trapdoor.json",
+          "src/main/resources/assets/blood_eye/models/block/gold_trapdoor_top.json",
+          "src/main/resources/assets/blood_eye/models/block/gold_trapdoor_open.json",
+          "src/main/resources/assets/blood_eye/models/block/gold_trapdoor.json",
+          "src/main/java/woowz/bloodeye/block/GoldTrapdoorBlock.java"
+        ]
+      }
+    },
+    {
+      "name": "Mathsumprocedure",
+      "type": "procedure",
+      "sortid": 190,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "mathsumprocedure",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/procedures/MathsumprocedureProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "arguments",
+            "type": "cmdcontext"
+          },
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Mathsum",
+      "type": "command",
+      "sortid": 191,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "mathsum",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/command/MathsumCommand.java"
+        ]
+      }
+    },
+    {
+      "name": "Mathsubprocedure",
+      "type": "procedure",
+      "sortid": 192,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "mathsubprocedure",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/procedures/MathsubprocedureProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "arguments",
+            "type": "cmdcontext"
+          },
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Mathsub",
+      "type": "command",
+      "sortid": 193,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "mathsub",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/command/MathsubCommand.java"
+        ]
+      }
+    },
+    {
+      "name": "Mathmul",
+      "type": "command",
+      "sortid": 194,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "mathmul",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/command/MathmulCommand.java"
+        ]
+      }
+    },
+    {
+      "name": "Mathmulprocedrue",
+      "type": "procedure",
+      "sortid": 195,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "mathmulprocedrue",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/procedures/MathmulprocedrueProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "arguments",
+            "type": "cmdcontext"
+          },
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Mathdiv",
+      "type": "command",
+      "sortid": 196,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "mathdiv",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/command/MathdivCommand.java"
+        ]
+      }
+    },
+    {
+      "name": "Mathdivprocedure",
+      "type": "procedure",
+      "sortid": 197,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "mathdivprocedure",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/procedures/MathdivprocedureProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "arguments",
+            "type": "cmdcontext"
+          },
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Mathexp",
+      "type": "command",
+      "sortid": 198,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "mathexp",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/command/MathexpCommand.java"
+        ]
+      }
+    },
+    {
+      "name": "Mathexpprocedure",
+      "type": "procedure",
+      "sortid": 199,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "mathexpprocedure",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/procedures/MathexpprocedureProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "arguments",
+            "type": "cmdcontext"
+          },
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Mathlog",
+      "type": "command",
+      "sortid": 200,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "mathlog",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/command/MathlogCommand.java"
+        ]
+      }
+    },
+    {
+      "name": "Mathlogprocedure",
+      "type": "procedure",
+      "sortid": 201,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "mathlogprocedure",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/procedures/MathlogprocedureProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "arguments",
+            "type": "cmdcontext"
+          },
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Mathsqrt",
+      "type": "command",
+      "sortid": 202,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "mathsqrt",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/command/MathsqrtCommand.java"
+        ]
+      }
+    },
+    {
+      "name": "Mathsqrtprocedure",
+      "type": "procedure",
+      "sortid": 203,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "mathsqrtprocedure",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/procedures/MathsqrtprocedureProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "arguments",
+            "type": "cmdcontext"
+          },
+          {
+            "name": "entity",
+            "type": "entity"
           }
         ]
       }
@@ -2800,6 +3074,7 @@
       "block.blood_eye.sandstone_bricks_slab": "Плита из песчанных кирпичей",
       "block.blood_eye.poison_ivy": "Ядовитый плющ",
       "block.blood_eye.obsidian_bricks": "Обсидиановые кирпичи",
+      "block.blood_eye.gold_trapdoor": "Gold Trapdoor",
       "block.blood_eye.sandstone_bricks_stairs": "Ступеньки из песчанных кирпичей",
       "block.blood_eye.sandstone_pressure_plate": "Нажимная плита из песчанника",
       "block.blood_eye.nether_bush": "Куст нижнего мира",
@@ -2823,6 +3098,7 @@
       "block.blood_eye.sandstone_bricks_slab": "Sandstone Bricks Slab",
       "block.blood_eye.poison_ivy": "Poison Ivy",
       "block.blood_eye.obsidian_bricks": "Obsidian Bricks",
+      "block.blood_eye.gold_trapdoor": "Gold Trapdoor",
       "block.blood_eye.sandstone_bricks_stairs": "Sandstone Bricks Stairs",
       "block.blood_eye.sandstone_pressure_plate": "Sandstone Pressure Plate",
       "block.blood_eye.nether_bush": "Nether Bush",
