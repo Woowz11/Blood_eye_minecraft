@@ -1,0 +1,9 @@
+{
+  "parent": "blood_eye:custom/table",
+  "textures": {
+    "all": "blood_eye:blocks/dark_oak_furniture",
+    "particle": "blood_eye:blocks/dark_oak_planks",
+    "0": "blood_eye:blocks/dark_oak_furniture"
+  },
+  "render_type": "cutout"
+}

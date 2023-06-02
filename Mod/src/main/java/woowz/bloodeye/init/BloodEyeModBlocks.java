@@ -4,7 +4,11 @@
  */
 package woowz.bloodeye.init;
 
+import woowz.bloodeye.block.WarpedTableBlock;
+import woowz.bloodeye.block.WarpedChairBlock;
 import woowz.bloodeye.block.StonedoorBlock;
+import woowz.bloodeye.block.SpruceTableBlock;
+import woowz.bloodeye.block.SpruceChairBlock;
 import woowz.bloodeye.block.SandstonebrickswallBlock;
 import woowz.bloodeye.block.SandstonebricksstairsBlock;
 import woowz.bloodeye.block.SandstonePressPlateBlock;
@@ -22,11 +26,23 @@ import woowz.bloodeye.block.MossybricksBlock;
 import woowz.bloodeye.block.MossyBricksWallBlock;
 import woowz.bloodeye.block.MossyBricksStepsBlock;
 import woowz.bloodeye.block.MossyBricksSlabBlock;
+import woowz.bloodeye.block.MangroveTableBlock;
+import woowz.bloodeye.block.MangroveChairBlock;
+import woowz.bloodeye.block.JungleTableBlock;
+import woowz.bloodeye.block.JungleChairBlock;
 import woowz.bloodeye.block.GoldbarsBlock;
 import woowz.bloodeye.block.GoldTrapdoorBlock;
 import woowz.bloodeye.block.GoldDoorBlock;
 import woowz.bloodeye.block.DripstonewetBlock;
+import woowz.bloodeye.block.DarkOakTableBlock;
+import woowz.bloodeye.block.DarkOakChairBlock;
+import woowz.bloodeye.block.CrimsonTableBlock;
+import woowz.bloodeye.block.CrimsonChairBlock;
 import woowz.bloodeye.block.C4Block;
+import woowz.bloodeye.block.BirchTableBlock;
+import woowz.bloodeye.block.BirchChairBlock;
+import woowz.bloodeye.block.AcaciaTableBlock;
+import woowz.bloodeye.block.AcaciaChairBlock;
 import woowz.bloodeye.BloodEyeMod;
 
 import net.minecraftforge.registries.RegistryObject;
@@ -41,6 +57,7 @@ import net.minecraft.world.level.block.Block;
 
 public class BloodEyeModBlocks {
 	public static final DeferredRegister<Block> REGISTRY = DeferredRegister.create(ForgeRegistries.BLOCKS, BloodEyeMod.MODID);
+	public static final RegistryObject<Block> DRIPSTONE_BLOCK_WET = REGISTRY.register("dripstone_block_wet", () -> new DripstonewetBlock());
 	public static final RegistryObject<Block> MOSSY_BRICKS = REGISTRY.register("mossy_bricks", () -> new MossybricksBlock());
 	public static final RegistryObject<Block> MOSSY_BRICKS_SLAB = REGISTRY.register("mossy_bricks_slab", () -> new MossyBricksSlabBlock());
 	public static final RegistryObject<Block> MOSSY_BRICKS_STAIRS = REGISTRY.register("mossy_bricks_stairs", () -> new MossyBricksStepsBlock());
@@ -50,20 +67,35 @@ public class BloodEyeModBlocks {
 	public static final RegistryObject<Block> SANDSTONE_BRICKS = REGISTRY.register("sandstone_bricks", () -> new SandstoneBricksBlock());
 	public static final RegistryObject<Block> SANDSTONE_BRICKS_SLAB = REGISTRY.register("sandstone_bricks_slab", () -> new SandstoneBricksslabBlock());
 	public static final RegistryObject<Block> SANDSTONE_BRICKS_STAIRS = REGISTRY.register("sandstone_bricks_stairs", () -> new SandstonebricksstairsBlock());
+	public static final RegistryObject<Block> GOLD_BARS = REGISTRY.register("gold_bars", () -> new GoldbarsBlock());
 	public static final RegistryObject<Block> MOSSY_BRICKS_WALL = REGISTRY.register("mossy_bricks_wall", () -> new MossyBricksWallBlock());
 	public static final RegistryObject<Block> OBSIDIAN_BRICKS_WALL = REGISTRY.register("obsidian_bricks_wall", () -> new ObsidianbrickswallBlock());
 	public static final RegistryObject<Block> SANDSTONE_BRICKS_WALL = REGISTRY.register("sandstone_bricks_wall", () -> new SandstonebrickswallBlock());
 	public static final RegistryObject<Block> POISON_IVY = REGISTRY.register("poison_ivy", () -> new PoisonIvyBlock());
 	public static final RegistryObject<Block> NETHER_BUSH = REGISTRY.register("nether_bush", () -> new NetherbushBlock());
-	public static final RegistryObject<Block> SANDSTONE_PRESSURE_PLATE = REGISTRY.register("sandstone_pressure_plate", () -> new SandstonePressPlateBlock());
-	public static final RegistryObject<Block> STONE_DOOR = REGISTRY.register("stone_door", () -> new StonedoorBlock());
-	public static final RegistryObject<Block> GOLD_DOOR = REGISTRY.register("gold_door", () -> new GoldDoorBlock());
-	public static final RegistryObject<Block> GOLD_BARS = REGISTRY.register("gold_bars", () -> new GoldbarsBlock());
-	public static final RegistryObject<Block> C4 = REGISTRY.register("c4", () -> new C4Block());
-	public static final RegistryObject<Block> DRIPSTONE_BLOCK_WET = REGISTRY.register("dripstone_block_wet", () -> new DripstonewetBlock());
-	public static final RegistryObject<Block> GOLD_TRAPDOOR = REGISTRY.register("gold_trapdoor", () -> new GoldTrapdoorBlock());
 	public static final RegistryObject<Block> OAK_TABLE = REGISTRY.register("oak_table", () -> new OaktableBlock());
 	public static final RegistryObject<Block> OAK_CHAIR = REGISTRY.register("oak_chair", () -> new OakChairBlock());
+	public static final RegistryObject<Block> C4 = REGISTRY.register("c4", () -> new C4Block());
+	public static final RegistryObject<Block> STONE_DOOR = REGISTRY.register("stone_door", () -> new StonedoorBlock());
+	public static final RegistryObject<Block> GOLD_DOOR = REGISTRY.register("gold_door", () -> new GoldDoorBlock());
+	public static final RegistryObject<Block> GOLD_TRAPDOOR = REGISTRY.register("gold_trapdoor", () -> new GoldTrapdoorBlock());
+	public static final RegistryObject<Block> SANDSTONE_PRESSURE_PLATE = REGISTRY.register("sandstone_pressure_plate", () -> new SandstonePressPlateBlock());
+	public static final RegistryObject<Block> SPRUCE_TABLE = REGISTRY.register("spruce_table", () -> new SpruceTableBlock());
+	public static final RegistryObject<Block> SPRUCE_CHAIR = REGISTRY.register("spruce_chair", () -> new SpruceChairBlock());
+	public static final RegistryObject<Block> BIRCH_TABLE = REGISTRY.register("birch_table", () -> new BirchTableBlock());
+	public static final RegistryObject<Block> BIRCH_CHAIR = REGISTRY.register("birch_chair", () -> new BirchChairBlock());
+	public static final RegistryObject<Block> ACACIA_TABLE = REGISTRY.register("acacia_table", () -> new AcaciaTableBlock());
+	public static final RegistryObject<Block> ACACIA_CHAIR = REGISTRY.register("acacia_chair", () -> new AcaciaChairBlock());
+	public static final RegistryObject<Block> CRIMSON_TABLE = REGISTRY.register("crimson_table", () -> new CrimsonTableBlock());
+	public static final RegistryObject<Block> CRIMSON_CHAIR = REGISTRY.register("crimson_chair", () -> new CrimsonChairBlock());
+	public static final RegistryObject<Block> DARK_OAK_TABLE = REGISTRY.register("dark_oak_table", () -> new DarkOakTableBlock());
+	public static final RegistryObject<Block> DARK_OAK_CHAIR = REGISTRY.register("dark_oak_chair", () -> new DarkOakChairBlock());
+	public static final RegistryObject<Block> JUNGLE_TABLE = REGISTRY.register("jungle_table", () -> new JungleTableBlock());
+	public static final RegistryObject<Block> JUNGLE_CHAIR = REGISTRY.register("jungle_chair", () -> new JungleChairBlock());
+	public static final RegistryObject<Block> WARPED_TABLE = REGISTRY.register("warped_table", () -> new WarpedTableBlock());
+	public static final RegistryObject<Block> WARPED_CHAIR = REGISTRY.register("warped_chair", () -> new WarpedChairBlock());
+	public static final RegistryObject<Block> MANGROVE_TABLE = REGISTRY.register("mangrove_table", () -> new MangroveTableBlock());
+	public static final RegistryObject<Block> MANGROVE_CHAIR = REGISTRY.register("mangrove_chair", () -> new MangroveChairBlock());
 
 	@Mod.EventBusSubscriber(bus = Mod.EventBusSubscriber.Bus.MOD, value = Dist.CLIENT)
 	public static class ClientSideHandler {

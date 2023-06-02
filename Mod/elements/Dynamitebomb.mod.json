@@ -1,0 +1,46 @@
+{
+  "_fv": 39,
+  "_type": "rangeditem",
+  "definition": {
+    "renderType": 0,
+    "texture": "dinomyte",
+    "customModelName": "Normal",
+    "name": "Dynamite Bomb",
+    "specialInfo": [],
+    "creativeTab": {
+      "value": "COMBAT"
+    },
+    "stackSize": 8,
+    "ammoItem": {
+      "value": "CUSTOM:Dynamitebomb"
+    },
+    "shootConstantly": false,
+    "usageCount": 0,
+    "actionSound": {
+      "value": "entity.arrow.shoot"
+    },
+    "hasGlow": false,
+    "animation": "spear",
+    "enableMeleeDamage": false,
+    "damageVsEntity": 0.0,
+    "bulletPower": 2.0,
+    "bulletDamage": 0.0,
+    "bulletKnockback": 0,
+    "bulletParticles": false,
+    "bulletIgnitesFire": false,
+    "bulletItemTexture": {
+      "value": "CUSTOM:Dynamitebomb"
+    },
+    "bulletModel": "Default",
+    "customBulletModelTexture": "debug.png",
+    "onBulletHitsBlock": {
+      "name": "DynamitebombProjectileHitsBlock"
+    },
+    "onBulletHitsEntity": {
+      "name": "DynamitebombProjectileHitsBlock"
+    },
+    "onBulletFlyingTick": {
+      "name": "DynamitebombWhileProjectileFlyingTick"
+    }
+  }
+}

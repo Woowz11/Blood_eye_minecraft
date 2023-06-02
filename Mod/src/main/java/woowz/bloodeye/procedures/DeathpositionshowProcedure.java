@@ -26,7 +26,7 @@ public class DeathpositionshowProcedure {
 			}
 		}.getEntity()).getCapability(BloodEyeModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new BloodEyeModVariables.PlayerVariables())).death_position_have) {
 			if (entity instanceof Player _player && !_player.level.isClientSide())
-				_player.displayClientMessage(Component.literal(("Death Player ($) Position:".replace("$", (new Object() {
+				_player.displayClientMessage(Component.literal((("Death Player ($) Position: [ ".replace("$", (new Object() {
 					public Entity getEntity() {
 						try {
 							return EntityArgument.getEntity(arguments, "player");
@@ -62,7 +62,7 @@ public class DeathpositionshowProcedure {
 							return null;
 						}
 					}
-				}.getEntity()).getCapability(BloodEyeModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new BloodEyeModVariables.PlayerVariables())).death_position_z).replace(".0", "")))), (false));
+				}.getEntity()).getCapability(BloodEyeModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new BloodEyeModVariables.PlayerVariables())).death_position_z).replace(".0", ""))) + " ]")), (false));
 		} else {
 			if (entity instanceof Player _player && !_player.level.isClientSide())
 				_player.displayClientMessage(Component.literal(("\u00A7aPlayer ($) Never Died!".replace("$", (new Object() {

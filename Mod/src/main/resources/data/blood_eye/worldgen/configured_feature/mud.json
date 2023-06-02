@@ -1,0 +1,18 @@
+{
+  "type": "blood_eye:mud",
+  "config": {
+    "target": {
+      "Name": "minecraft:mud"
+    },
+    "state": {
+      "Name": "minecraft:mud"
+    },
+    "radius": {
+      "type": "uniform",
+      "value": {
+        "min_inclusive": 1,
+        "max_inclusive": 8
+      }
+    }
+  }
+}

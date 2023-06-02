@@ -5,6 +5,54 @@
         "0": "oak_furniture"
       },
       "name": "default"
+    },
+    "spr": {
+      "map": {
+        "0": "spurce_furniture"
+      },
+      "name": "spr"
+    },
+    "bri": {
+      "map": {
+        "0": "birch_furniture"
+      },
+      "name": "bri"
+    },
+    "aca": {
+      "map": {
+        "0": "acacia_furniture"
+      },
+      "name": "aca"
+    },
+    "cri": {
+      "map": {
+        "0": "crimson_furniture"
+      },
+      "name": "cri"
+    },
+    "dark": {
+      "map": {
+        "0": "dark_oak_furniture"
+      },
+      "name": "dark"
+    },
+    "war": {
+      "map": {
+        "0": "warped_furniture"
+      },
+      "name": "war"
+    },
+    "j": {
+      "map": {
+        "0": "jungle_furniture"
+      },
+      "name": "j"
+    },
+    "man": {
+      "map": {
+        "0": "mangrove_furniture"
+      },
+      "name": "man"
     }
   }
 }

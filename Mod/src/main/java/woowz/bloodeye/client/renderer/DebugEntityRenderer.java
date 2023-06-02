@@ -1,11 +1,8 @@
 
 package woowz.bloodeye.client.renderer;
 
-import woowz.bloodeye.procedures.AlwaysTrueProcedure;
 import woowz.bloodeye.entity.DebugEntityEntity;
 
-import net.minecraft.world.level.Level;
-import net.minecraft.world.entity.Entity;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.client.renderer.entity.layers.HumanoidArmorLayer;
 import net.minecraft.client.renderer.entity.HumanoidMobRenderer;
@@ -22,15 +19,5 @@ public class DebugEntityRenderer extends HumanoidMobRenderer<DebugEntityEntity, 
 	@Override
 	public ResourceLocation getTextureLocation(DebugEntityEntity entity) {
 		return new ResourceLocation("blood_eye:textures/entities/null.png");
-	}
-
-	@Override
-	protected boolean isBodyVisible(DebugEntityEntity _ent) {
-		Entity entity = _ent;
-		Level world = entity.level;
-		double x = entity.getX();
-		double y = entity.getY();
-		double z = entity.getZ();
-		return !AlwaysTrueProcedure.execute();
 	}
 }

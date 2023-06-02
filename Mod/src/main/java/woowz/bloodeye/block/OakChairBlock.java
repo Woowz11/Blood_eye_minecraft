@@ -2,6 +2,7 @@
 package woowz.bloodeye.block;
 
 import woowz.bloodeye.procedures.OakChairOnBlockRightClickedProcedure;
+import woowz.bloodeye.procedures.OakChairBlockDestroyedByPlayerProcedure;
 
 import net.minecraft.world.phys.shapes.VoxelShape;
 import net.minecraft.world.phys.shapes.Shapes;
@@ -26,6 +27,7 @@ import net.minecraft.world.level.block.HorizontalDirectionalBlock;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.level.Level;
+import net.minecraft.world.level.Explosion;
 import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.item.context.BlockPlaceContext;
 import net.minecraft.world.item.ItemStack;
@@ -65,10 +67,10 @@ public class OakChairBlock extends Block implements SimpleWaterloggedBlock {
 	@Override
 	public VoxelShape getShape(BlockState state, BlockGetter world, BlockPos pos, CollisionContext context) {
 		return switch (state.getValue(FACING)) {
-			default -> Shapes.or(box(2, 6, 2, 14, 8, 14), box(11, 0, 11, 13, 6, 13), box(3, 0, 11, 5, 6, 13), box(11, 0, 3, 13, 6, 5), box(3, 0, 3, 5, 6, 5), box(11, 6, 1, 13, 17, 2), box(3, 6, 1, 5, 17, 2), box(2, 10, 2, 14, 18, 3));
-			case NORTH -> Shapes.or(box(2, 6, 2, 14, 8, 14), box(3, 0, 3, 5, 6, 5), box(11, 0, 3, 13, 6, 5), box(3, 0, 11, 5, 6, 13), box(11, 0, 11, 13, 6, 13), box(3, 6, 14, 5, 17, 15), box(11, 6, 14, 13, 17, 15), box(2, 10, 13, 14, 18, 14));
-			case EAST -> Shapes.or(box(2, 6, 2, 14, 8, 14), box(11, 0, 3, 13, 6, 5), box(11, 0, 11, 13, 6, 13), box(3, 0, 3, 5, 6, 5), box(3, 0, 11, 5, 6, 13), box(1, 6, 3, 2, 17, 5), box(1, 6, 11, 2, 17, 13), box(2, 10, 2, 3, 18, 14));
-			case WEST -> Shapes.or(box(2, 6, 2, 14, 8, 14), box(3, 0, 11, 5, 6, 13), box(3, 0, 3, 5, 6, 5), box(11, 0, 11, 13, 6, 13), box(11, 0, 3, 13, 6, 5), box(14, 6, 11, 15, 17, 13), box(14, 6, 3, 15, 17, 5), box(13, 10, 2, 14, 18, 14));
+			default -> Shapes.or(box(11, 0, 11, 13, 6, 13), box(3, 0, 11, 5, 6, 13), box(11, 0, 3, 13, 6, 5), box(3, 0, 3, 5, 6, 5), box(2, 6, 3, 14, 8, 14), box(2, 6, 1, 14, 18, 3));
+			case NORTH -> Shapes.or(box(3, 0, 3, 5, 6, 5), box(11, 0, 3, 13, 6, 5), box(3, 0, 11, 5, 6, 13), box(11, 0, 11, 13, 6, 13), box(2, 6, 2, 14, 8, 13), box(2, 6, 13, 14, 18, 15));
+			case EAST -> Shapes.or(box(11, 0, 3, 13, 6, 5), box(11, 0, 11, 13, 6, 13), box(3, 0, 3, 5, 6, 5), box(3, 0, 11, 5, 6, 13), box(3, 6, 2, 14, 8, 14), box(1, 6, 2, 3, 18, 14));
+			case WEST -> Shapes.or(box(3, 0, 11, 5, 6, 13), box(3, 0, 3, 5, 6, 5), box(11, 0, 11, 13, 6, 13), box(11, 0, 3, 13, 6, 5), box(2, 6, 2, 13, 8, 14), box(13, 6, 2, 15, 18, 14));
 		};
 	}
 
@@ -105,11 +107,29 @@ public class OakChairBlock extends Block implements SimpleWaterloggedBlock {
 	}
 
 	@Override
+	public int getFlammability(BlockState state, BlockGetter world, BlockPos pos, Direction face) {
+		return 20;
+	}
+
+	@Override
 	public List<ItemStack> getDrops(BlockState state, LootContext.Builder builder) {
 		List<ItemStack> dropsOriginal = super.getDrops(state, builder);
 		if (!dropsOriginal.isEmpty())
 			return dropsOriginal;
 		return Collections.singletonList(new ItemStack(this, 1));
+	}
+
+	@Override
+	public boolean onDestroyedByPlayer(BlockState blockstate, Level world, BlockPos pos, Player entity, boolean willHarvest, FluidState fluid) {
+		boolean retval = super.onDestroyedByPlayer(blockstate, world, pos, entity, willHarvest, fluid);
+		OakChairBlockDestroyedByPlayerProcedure.execute(world, pos.getX(), pos.getY(), pos.getZ());
+		return retval;
+	}
+
+	@Override
+	public void wasExploded(Level world, BlockPos pos, Explosion e) {
+		super.wasExploded(world, pos, e);
+		OakChairBlockDestroyedByPlayerProcedure.execute(world, pos.getX(), pos.getY(), pos.getZ());
 	}
 
 	@Override

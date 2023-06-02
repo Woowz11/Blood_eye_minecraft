@@ -1,0 +1,9 @@
+{
+  "parent": "blood_eye:custom/chair",
+  "textures": {
+    "all": "blood_eye:blocks/birch_furniture",
+    "particle": "blood_eye:blocks/birch_planks",
+    "0": "blood_eye:blocks/birch_furniture"
+  },
+  "render_type": "cutout"
+}

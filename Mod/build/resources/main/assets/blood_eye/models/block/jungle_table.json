@@ -1,0 +1,9 @@
+{
+  "parent": "blood_eye:custom/table",
+  "textures": {
+    "all": "blood_eye:blocks/jungle_furniture",
+    "particle": "blood_eye:blocks/jungle_planks",
+    "0": "blood_eye:blocks/jungle_furniture"
+  },
+  "render_type": "cutout"
+}

@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "0  ",
+    "345",
+    "6 8"
+  ],
+  "key": {
+    "0": {
+      "item": "minecraft:stick"
+    },
+    "3": {
+      "item": "minecraft:warped_slab"
+    },
+    "4": {
+      "item": "minecraft:warped_slab"
+    },
+    "5": {
+      "item": "minecraft:warped_slab"
+    },
+    "6": {
+      "item": "minecraft:stick"
+    },
+    "8": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "item": "blood_eye:warped_chair",
+    "count": 2
+  }
+}

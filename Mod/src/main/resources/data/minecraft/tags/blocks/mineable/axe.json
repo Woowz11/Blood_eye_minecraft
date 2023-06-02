@@ -2,6 +2,22 @@
   "replace": false,
   "values": [
     "blood_eye:oak_table",
-    "blood_eye:oak_chair"
+    "blood_eye:oak_chair",
+    "blood_eye:spruce_table",
+    "blood_eye:spruce_chair",
+    "blood_eye:birch_table",
+    "blood_eye:birch_chair",
+    "blood_eye:acacia_table",
+    "blood_eye:acacia_chair",
+    "blood_eye:crimson_table",
+    "blood_eye:crimson_chair",
+    "blood_eye:dark_oak_table",
+    "blood_eye:dark_oak_chair",
+    "blood_eye:jungle_table",
+    "blood_eye:jungle_chair",
+    "blood_eye:warped_table",
+    "blood_eye:warped_chair",
+    "blood_eye:mangrove_table",
+    "blood_eye:mangrove_chair"
   ]
 }

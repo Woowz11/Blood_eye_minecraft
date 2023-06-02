@@ -24,75 +24,57 @@
     "disableOffset": false,
     "boundingBoxes": [
       {
+        "mx": 3.0,
+        "my": 0.0,
+        "mz": 3.0,
+        "Mx": 5.0,
+        "My": 6.0,
+        "Mz": 5.0,
+        "subtract": false
+      },
+      {
+        "mx": 11.0,
+        "my": 0.0,
+        "mz": 3.0,
+        "Mx": 13.0,
+        "My": 6.0,
+        "Mz": 5.0,
+        "subtract": false
+      },
+      {
+        "mx": 3.0,
+        "my": 0.0,
+        "mz": 11.0,
+        "Mx": 5.0,
+        "My": 6.0,
+        "Mz": 13.0,
+        "subtract": false
+      },
+      {
+        "mx": 11.0,
+        "my": 0.0,
+        "mz": 11.0,
+        "Mx": 13.0,
+        "My": 6.0,
+        "Mz": 13.0,
+        "subtract": false
+      },
+      {
         "mx": 2.0,
         "my": 6.0,
         "mz": 2.0,
         "Mx": 14.0,
         "My": 8.0,
-        "Mz": 14.0,
-        "subtract": false
-      },
-      {
-        "mx": 3.0,
-        "my": 0.0,
-        "mz": 3.0,
-        "Mx": 5.0,
-        "My": 6.0,
-        "Mz": 5.0,
-        "subtract": false
-      },
-      {
-        "mx": 11.0,
-        "my": 0.0,
-        "mz": 3.0,
-        "Mx": 13.0,
-        "My": 6.0,
-        "Mz": 5.0,
-        "subtract": false
-      },
-      {
-        "mx": 3.0,
-        "my": 0.0,
-        "mz": 11.0,
-        "Mx": 5.0,
-        "My": 6.0,
         "Mz": 13.0,
-        "subtract": false
-      },
-      {
-        "mx": 11.0,
-        "my": 0.0,
-        "mz": 11.0,
-        "Mx": 13.0,
-        "My": 6.0,
-        "Mz": 13.0,
-        "subtract": false
-      },
-      {
-        "mx": 3.0,
-        "my": 6.0,
-        "mz": 14.0,
-        "Mx": 5.0,
-        "My": 17.0,
-        "Mz": 15.0,
-        "subtract": false
-      },
-      {
-        "mx": 11.0,
-        "my": 6.0,
-        "mz": 14.0,
-        "Mx": 13.0,
-        "My": 17.0,
-        "Mz": 15.0,
         "subtract": false
       },
       {
         "mx": 2.0,
-        "my": 10.0,
+        "my": 6.0,
         "mz": 13.0,
         "Mx": 14.0,
         "My": 18.0,
-        "Mz": 14.0,
+        "Mz": 15.0,
         "subtract": false
       }
     ],
@@ -132,7 +114,7 @@
     },
     "offsetType": "NONE",
     "aiPathNodeType": "DEFAULT",
-    "flammability": 0,
+    "flammability": 20,
     "fireSpreadSpeed": 0,
     "isLadder": false,
     "slipperiness": 0.6,
@@ -182,6 +164,12 @@
     "fluidRestrictions": [],
     "onRightClicked": {
       "name": "OakChairOnBlockRightClicked"
+    },
+    "onDestroyedByPlayer": {
+      "name": "OakChairBlockDestroyedByPlayer"
+    },
+    "onDestroyedByExplosion": {
+      "name": "OakChairBlockDestroyedByPlayer"
     },
     "spawnWorldTypes": [],
     "restrictionBiomes": [],

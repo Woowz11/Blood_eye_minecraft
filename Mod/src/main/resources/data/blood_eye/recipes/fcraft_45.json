@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smelting",
+  "experience": 0.05,
+  "cookingtime": 300,
+  "ingredient": {
+    "item": "minecraft:sugar"
+  },
+  "result": "blood_eye:caramel"
+}

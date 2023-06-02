@@ -1,6 +1,7 @@
 {
   "replace": false,
   "values": [
+    "blood_eye:dripstone_block_wet",
     "blood_eye:mossy_bricks",
     "blood_eye:mossy_bricks_slab",
     "blood_eye:mossy_bricks_stairs",
@@ -10,13 +11,13 @@
     "blood_eye:sandstone_bricks",
     "blood_eye:sandstone_bricks_slab",
     "blood_eye:sandstone_bricks_stairs",
+    "blood_eye:gold_bars",
     "blood_eye:mossy_bricks_wall",
     "blood_eye:obsidian_bricks_wall",
     "blood_eye:sandstone_bricks_wall",
-    "blood_eye:sandstone_pressure_plate",
+    "blood_eye:stone_door",
     "blood_eye:gold_door",
-    "blood_eye:gold_bars",
-    "blood_eye:dripstone_block_wet",
-    "blood_eye:gold_trapdoor"
+    "blood_eye:gold_trapdoor",
+    "blood_eye:sandstone_pressure_plate"
   ]
 }

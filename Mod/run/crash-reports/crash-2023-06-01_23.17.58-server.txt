@@ -1,0 +1,242 @@
+---- Minecraft Crash Report ----
+// You should try our sister game, Minceraft!
+
+Time: 2023-06-01 23:17:58
+Description: Accessing PalettedContainer from multiple threads
+
+java.lang.IllegalStateException: Accessing PalettedContainer from multiple threads
+	at net.minecraft.util.ThreadingDetector.makeThreadingException(ThreadingDetector.java:79) ~[forge-1.19.2-43.2.0_mapped_official_1.19.2-recomp.jar:?] {re:classloading}
+	at net.minecraft.util.ThreadingDetector.checkAndUnlock(ThreadingDetector.java:63) ~[forge-1.19.2-43.2.0_mapped_official_1.19.2-recomp.jar:?] {re:classloading}
+	at net.minecraft.world.level.chunk.PalettedContainer.release(PalettedContainer.java:42) ~[forge-1.19.2-43.2.0_mapped_official_1.19.2-recomp.jar:?] {re:classloading}
+	at net.minecraft.world.level.chunk.PalettedContainer.getAndSet(PalettedContainer.java:108) ~[forge-1.19.2-43.2.0_mapped_official_1.19.2-recomp.jar:?] {re:classloading}
+	at net.minecraft.world.level.chunk.LevelChunkSection.setBlockState(LevelChunkSection.java:69) ~[forge-1.19.2-43.2.0_mapped_official_1.19.2-recomp.jar:?] {re:classloading}
+	at net.minecraft.world.level.chunk.LevelChunkSection.setBlockState(LevelChunkSection.java:63) ~[forge-1.19.2-43.2.0_mapped_official_1.19.2-recomp.jar:?] {re:classloading}
+	at net.minecraft.world.level.chunk.LevelChunk.setBlockState(LevelChunk.java:224) ~[forge-1.19.2-43.2.0_mapped_official_1.19.2-recomp.jar:?] {re:classloading}
+	at net.minecraft.world.level.Level.setBlock(Level.java:211) ~[forge-1.19.2-43.2.0_mapped_official_1.19.2-recomp.jar:?] {re:classloading,pl:accesstransformer:B}
+	at net.minecraft.client.multiplayer.ClientLevel.setBlock(ClientLevel.java:165) ~[forge-1.19.2-43.2.0_mapped_official_1.19.2-recomp.jar:?] {re:classloading,pl:runtimedistcleaner:A}
+	at net.minecraft.world.level.Level.setBlock(Level.java:188) ~[forge-1.19.2-43.2.0_mapped_official_1.19.2-recomp.jar:?] {re:classloading,pl:accesstransformer:B}
+	at net.minecraftforge.common.extensions.IForgeBlock.onBlockExploded(IForgeBlock.java:697) ~[forge-1.19.2-43.2.0_mapped_official_1.19.2-recomp.jar:?] {re:classloading}
+	at net.minecraftforge.common.extensions.IForgeBlockState.onBlockExploded(IForgeBlockState.java:621) ~[forge-1.19.2-43.2.0_mapped_official_1.19.2-recomp.jar:?] {re:classloading}
+	at net.minecraft.world.level.Explosion.finalizeExplosion(Explosion.java:265) ~[forge-1.19.2-43.2.0_mapped_official_1.19.2-recomp.jar:?] {re:classloading}
+	at net.minecraft.client.multiplayer.ClientPacketListener.handleExplosion(ClientPacketListener.java:967) ~[forge-1.19.2-43.2.0_mapped_official_1.19.2-recomp.jar:?] {re:classloading,pl:accesstransformer:B,pl:runtimedistcleaner:A}
+	at net.minecraft.network.protocol.game.ClientboundExplodePacket.handle(ClientboundExplodePacket.java:81) ~[forge-1.19.2-43.2.0_mapped_official_1.19.2-recomp.jar:?] {re:classloading}
+	at net.minecraft.network.protocol.game.ClientboundExplodePacket.handle(ClientboundExplodePacket.java:12) ~[forge-1.19.2-43.2.0_mapped_official_1.19.2-recomp.jar:?] {re:classloading}
+	at net.minecraft.network.protocol.PacketUtils.lambda$ensureRunningOnSameThread$0(PacketUtils.java:22) ~[forge-1.19.2-43.2.0_mapped_official_1.19.2-recomp.jar:?] {re:classloading}
+	at net.minecraft.util.thread.BlockableEventLoop.doRunTask(BlockableEventLoop.java:143) ~[forge-1.19.2-43.2.0_mapped_official_1.19.2-recomp.jar:?] {re:classloading,pl:accesstransformer:B}
+	at net.minecraft.util.thread.ReentrantBlockableEventLoop.doRunTask(ReentrantBlockableEventLoop.java:22) ~[forge-1.19.2-43.2.0_mapped_official_1.19.2-recomp.jar:?] {re:classloading}
+	at net.minecraft.util.thread.BlockableEventLoop.pollTask(BlockableEventLoop.java:116) ~[forge-1.19.2-43.2.0_mapped_official_1.19.2-recomp.jar:?] {re:classloading,pl:accesstransformer:B}
+	at net.minecraft.util.thread.BlockableEventLoop.runAllTasks(BlockableEventLoop.java:104) ~[forge-1.19.2-43.2.0_mapped_official_1.19.2-recomp.jar:?] {re:classloading,pl:accesstransformer:B}
+	at net.minecraft.client.Minecraft.runTick(Minecraft.java:1072) ~[forge-1.19.2-43.2.0_mapped_official_1.19.2-recomp.jar:?] {re:classloading,pl:accesstransformer:B,pl:runtimedistcleaner:A}
+	at net.minecraft.client.Minecraft.run(Minecraft.java:700) ~[forge-1.19.2-43.2.0_mapped_official_1.19.2-recomp.jar:?] {re:classloading,pl:accesstransformer:B,pl:runtimedistcleaner:A}
+	at net.minecraft.client.main.Main.run(Main.java:212) ~[forge-1.19.2-43.2.0_mapped_official_1.19.2-recomp.jar:?] {re:classloading,pl:runtimedistcleaner:A}
+	at net.minecraft.client.main.Main.main(Main.java:51) ~[forge-1.19.2-43.2.0_mapped_official_1.19.2-recomp.jar:?] {re:classloading,pl:runtimedistcleaner:A}
+	at jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:?] {}
+	at jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[?:?] {}
+	at jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:?] {}
+	at java.lang.reflect.Method.invoke(Method.java:568) ~[?:?] {}
+	at net.minecraftforge.fml.loading.targets.ForgeClientUserdevLaunchHandler.lambda$launchService$0(ForgeClientUserdevLaunchHandler.java:25) ~[fmlloader-1.19.2-43.2.0.jar:?] {}
+	at cpw.mods.modlauncher.LaunchServiceHandlerDecorator.launch(LaunchServiceHandlerDecorator.java:30) ~[modlauncher-10.0.8.jar:?] {}
+	at cpw.mods.modlauncher.LaunchServiceHandler.launch(LaunchServiceHandler.java:53) ~[modlauncher-10.0.8.jar:?] {}
+	at cpw.mods.modlauncher.LaunchServiceHandler.launch(LaunchServiceHandler.java:71) ~[modlauncher-10.0.8.jar:?] {}
+	at cpw.mods.modlauncher.Launcher.run(Launcher.java:106) ~[modlauncher-10.0.8.jar:?] {}
+	at cpw.mods.modlauncher.Launcher.main(Launcher.java:77) ~[modlauncher-10.0.8.jar:?] {}
+	at cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:26) ~[modlauncher-10.0.8.jar:?] {}
+	at cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:23) ~[modlauncher-10.0.8.jar:?] {}
+	at cpw.mods.bootstraplauncher.BootstrapLauncher.main(BootstrapLauncher.java:141) ~[bootstraplauncher-1.1.2.jar:?] {}
+
+
+A detailed walkthrough of the error, its code path and all known details is as follows:
+---------------------------------------------------------------------------------------
+
+-- Head --
+Thread: Server thread
+Stacktrace:
+	at net.minecraft.util.ThreadingDetector.makeThreadingException(ThreadingDetector.java:79) ~[forge-1.19.2-43.2.0_mapped_official_1.19.2-recomp.jar%23188!/:?] {re:classloading}
+-- Thread dumps --
+Details:
+	Thread dumps: Render thread: 
+	at java.base/java.lang.Thread.getStackTrace(Thread.java:1610)
+	at TRANSFORMER/minecraft@1.19.2/net.minecraft.util.ThreadingDetector.stackTrace(ThreadingDetector.java:87)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179)
+	at java.base/java.util.Spliterators$ArraySpliterator.forEachRemaining(Spliterators.java:992)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:921)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:682)
+	at TRANSFORMER/minecraft@1.19.2/net.minecraft.util.ThreadingDetector.makeThreadingException(ThreadingDetector.java:77)
+	at TRANSFORMER/minecraft@1.19.2/net.minecraft.util.ThreadingDetector.checkAndUnlock(ThreadingDetector.java:63)
+	at TRANSFORMER/minecraft@1.19.2/net.minecraft.world.level.chunk.PalettedContainer.release(PalettedContainer.java:42)
+	at TRANSFORMER/minecraft@1.19.2/net.minecraft.world.level.chunk.PalettedContainer.getAndSet(PalettedContainer.java:108)
+	at TRANSFORMER/minecraft@1.19.2/net.minecraft.world.level.chunk.LevelChunkSection.setBlockState(LevelChunkSection.java:69)
+	at TRANSFORMER/minecraft@1.19.2/net.minecraft.world.level.chunk.LevelChunkSection.setBlockState(LevelChunkSection.java:63)
+	at TRANSFORMER/minecraft@1.19.2/net.minecraft.world.level.chunk.LevelChunk.setBlockState(LevelChunk.java:224)
+	at TRANSFORMER/minecraft@1.19.2/net.minecraft.world.level.Level.setBlock(Level.java:211)
+	at TRANSFORMER/minecraft@1.19.2/net.minecraft.client.multiplayer.ClientLevel.setBlock(ClientLevel.java:165)
+	at TRANSFORMER/minecraft@1.19.2/net.minecraft.world.level.Level.setBlock(Level.java:188)
+	at TRANSFORMER/forge@43.2.0/net.minecraftforge.common.extensions.IForgeBlock.onBlockExploded(IForgeBlock.java:697)
+	at TRANSFORMER/forge@43.2.0/net.minecraftforge.common.extensions.IForgeBlockState.onBlockExploded(IForgeBlockState.java:621)
+	at TRANSFORMER/minecraft@1.19.2/net.minecraft.world.level.Explosion.finalizeExplosion(Explosion.java:265)
+	at TRANSFORMER/minecraft@1.19.2/net.minecraft.client.multiplayer.ClientPacketListener.handleExplosion(ClientPacketListener.java:967)
+	at TRANSFORMER/minecraft@1.19.2/net.minecraft.network.protocol.game.ClientboundExplodePacket.handle(ClientboundExplodePacket.java:81)
+	at TRANSFORMER/minecraft@1.19.2/net.minecraft.network.protocol.game.ClientboundExplodePacket.handle(ClientboundExplodePacket.java:12)
+	at TRANSFORMER/minecraft@1.19.2/net.minecraft.network.protocol.PacketUtils.lambda$ensureRunningOnSameThread$0(PacketUtils.java:22)
+	at TRANSFORMER/minecraft@1.19.2/net.minecraft.util.thread.BlockableEventLoop.doRunTask(BlockableEventLoop.java:143)
+	at TRANSFORMER/minecraft@1.19.2/net.minecraft.util.thread.ReentrantBlockableEventLoop.doRunTask(ReentrantBlockableEventLoop.java:22)
+	at TRANSFORMER/minecraft@1.19.2/net.minecraft.util.thread.BlockableEventLoop.pollTask(BlockableEventLoop.java:116)
+	at TRANSFORMER/minecraft@1.19.2/net.minecraft.util.thread.BlockableEventLoop.runAllTasks(BlockableEventLoop.java:104)
+	at TRANSFORMER/minecraft@1.19.2/net.minecraft.client.Minecraft.runTick(Minecraft.java:1072)
+	at TRANSFORMER/minecraft@1.19.2/net.minecraft.client.Minecraft.run(Minecraft.java:700)
+	at TRANSFORMER/minecraft@1.19.2/net.minecraft.client.main.Main.run(Main.java:212)
+	at TRANSFORMER/minecraft@1.19.2/net.minecraft.client.main.Main.main(Main.java:51)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at MC-BOOTSTRAP/fmlloader@1.19.2-43.2.0/net.minecraftforge.fml.loading.targets.ForgeClientUserdevLaunchHandler.lambda$launchService$0(ForgeClientUserdevLaunchHandler.java:25)
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@10.0.8/cpw.mods.modlauncher.LaunchServiceHandlerDecorator.launch(LaunchServiceHandlerDecorator.java:30)
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@10.0.8/cpw.mods.modlauncher.LaunchServiceHandler.launch(LaunchServiceHandler.java:53)
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@10.0.8/cpw.mods.modlauncher.LaunchServiceHandler.launch(LaunchServiceHandler.java:71)
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@10.0.8/cpw.mods.modlauncher.Launcher.run(Launcher.java:106)
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@10.0.8/cpw.mods.modlauncher.Launcher.main(Launcher.java:77)
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@10.0.8/cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:26)
+	at MC-BOOTSTRAP/cpw.mods.modlauncher@10.0.8/cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:23)
+	at cpw.mods.bootstraplauncher@1.1.2/cpw.mods.bootstraplauncher.BootstrapLauncher.main(BootstrapLauncher.java:141)
+Server thread: 
+	at java.base@17.0.5/java.util.concurrent.locks.AbstractQueuedSynchronizer.acquire(AbstractQueuedSynchronizer.java:656)
+	at java.base@17.0.5/java.util.concurrent.locks.AbstractQueuedSynchronizer.acquireSharedInterruptibly(AbstractQueuedSynchronizer.java:1047)
+	at java.base@17.0.5/java.util.concurrent.Semaphore.acquire(Semaphore.java:318)
+	at TRANSFORMER/minecraft@1.19.2/net.minecraft.util.ThreadingDetector.checkAndLock(ThreadingDetector.java:42)
+	at TRANSFORMER/minecraft@1.19.2/net.minecraft.world.level.chunk.PalettedContainer.acquire(PalettedContainer.java:38)
+	at TRANSFORMER/minecraft@1.19.2/net.minecraft.world.level.chunk.PalettedContainer.getAndSet(PalettedContainer.java:102)
+	at TRANSFORMER/minecraft@1.19.2/net.minecraft.world.level.chunk.LevelChunkSection.setBlockState(LevelChunkSection.java:69)
+	at TRANSFORMER/minecraft@1.19.2/net.minecraft.world.level.chunk.LevelChunkSection.setBlockState(LevelChunkSection.java:63)
+	at TRANSFORMER/minecraft@1.19.2/net.minecraft.world.level.chunk.LevelChunk.setBlockState(LevelChunk.java:224)
+	at TRANSFORMER/minecraft@1.19.2/net.minecraft.world.level.Level.setBlock(Level.java:211)
+	at TRANSFORMER/minecraft@1.19.2/net.minecraft.client.multiplayer.ClientLevel.setBlock(ClientLevel.java:165)
+	at TRANSFORMER/minecraft@1.19.2/net.minecraft.world.level.Level.setBlock(Level.java:188)
+	at TRANSFORMER/blood_eye@0.0.1/woowz.bloodeye.procedures.C4RedstoneOnProcedure.lambda$execute$0(C4RedstoneOnProcedure.java:14)
+	at TRANSFORMER/blood_eye@0.0.1/woowz.bloodeye.procedures.C4RedstoneOnProcedure$$Lambda$9031/0x0000000801d58430.run(Unknown Source)
+	at TRANSFORMER/blood_eye@0.0.1/woowz.bloodeye.BloodEyeMod.lambda$tick$2(BloodEyeMod.java:88)
+	at TRANSFORMER/blood_eye@0.0.1/woowz.bloodeye.BloodEyeMod$$Lambda$7831/0x0000000801b37408.accept(Unknown Source)
+	at java.base@17.0.5/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at TRANSFORMER/blood_eye@0.0.1/woowz.bloodeye.BloodEyeMod.tick(BloodEyeMod.java:88)
+	at TRANSFORMER/blood_eye@0.0.1/woowz.bloodeye.__BloodEyeMod_tick_ServerTickEvent.invoke(.dynamic)
+	at MC-BOOTSTRAP/net.minecraftforge.eventbus/net.minecraftforge.eventbus.ASMEventHandler.invoke(ASMEventHandler.java:73)
+	at MC-BOOTSTRAP/net.minecraftforge.eventbus/net.minecraftforge.eventbus.EventBus$$Lambda$4526/0x000000080167f780.invoke(Unknown Source)
+	at MC-BOOTSTRAP/net.minecraftforge.eventbus/net.minecraftforge.eventbus.EventBus.post(EventBus.java:315)
+	at MC-BOOTSTRAP/net.minecraftforge.eventbus/net.minecraftforge.eventbus.EventBus.post(EventBus.java:296)
+	at TRANSFORMER/forge@43.2.0/net.minecraftforge.event.ForgeEventFactory.onPostServerTick(ForgeEventFactory.java:840)
+	at TRANSFORMER/minecraft@1.19.2/net.minecraft.server.MinecraftServer.tickServer(MinecraftServer.java:843)
+	at TRANSFORMER/minecraft@1.19.2/net.minecraft.client.server.IntegratedServer.tickServer(IntegratedServer.java:84)
+	at TRANSFORMER/minecraft@1.19.2/net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:654)
+	at TRANSFORMER/minecraft@1.19.2/net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:244)
+	at TRANSFORMER/minecraft@1.19.2/net.minecraft.server.MinecraftServer$$Lambda$7411/0x0000000801a93968.run(Unknown Source)
+	at java.base@17.0.5/java.lang.Thread.run(Thread.java:833)
+Stacktrace:
+	at net.minecraft.util.ThreadingDetector.makeThreadingException(ThreadingDetector.java:79) ~[forge-1.19.2-43.2.0_mapped_official_1.19.2-recomp.jar:?] {re:classloading}
+	at net.minecraft.util.ThreadingDetector.checkAndUnlock(ThreadingDetector.java:63) ~[forge-1.19.2-43.2.0_mapped_official_1.19.2-recomp.jar:?] {re:classloading}
+	at net.minecraft.world.level.chunk.PalettedContainer.release(PalettedContainer.java:42) ~[forge-1.19.2-43.2.0_mapped_official_1.19.2-recomp.jar:?] {re:classloading}
+	at net.minecraft.world.level.chunk.PalettedContainer.getAndSet(PalettedContainer.java:108) ~[forge-1.19.2-43.2.0_mapped_official_1.19.2-recomp.jar:?] {re:classloading}
+	at net.minecraft.world.level.chunk.LevelChunkSection.setBlockState(LevelChunkSection.java:69) ~[forge-1.19.2-43.2.0_mapped_official_1.19.2-recomp.jar:?] {re:classloading}
+	at net.minecraft.world.level.chunk.LevelChunkSection.setBlockState(LevelChunkSection.java:63) ~[forge-1.19.2-43.2.0_mapped_official_1.19.2-recomp.jar:?] {re:classloading}
+	at net.minecraft.world.level.chunk.LevelChunk.setBlockState(LevelChunk.java:224) ~[forge-1.19.2-43.2.0_mapped_official_1.19.2-recomp.jar:?] {re:classloading}
+	at net.minecraft.world.level.Level.setBlock(Level.java:211) ~[forge-1.19.2-43.2.0_mapped_official_1.19.2-recomp.jar:?] {re:classloading,pl:accesstransformer:B}
+	at net.minecraft.client.multiplayer.ClientLevel.setBlock(ClientLevel.java:165) ~[forge-1.19.2-43.2.0_mapped_official_1.19.2-recomp.jar:?] {re:classloading,pl:runtimedistcleaner:A}
+	at net.minecraft.world.level.Level.setBlock(Level.java:188) ~[forge-1.19.2-43.2.0_mapped_official_1.19.2-recomp.jar:?] {re:classloading,pl:accesstransformer:B}
+	at net.minecraftforge.common.extensions.IForgeBlock.onBlockExploded(IForgeBlock.java:697) ~[forge-1.19.2-43.2.0_mapped_official_1.19.2-recomp.jar:?] {re:classloading}
+	at net.minecraftforge.common.extensions.IForgeBlockState.onBlockExploded(IForgeBlockState.java:621) ~[forge-1.19.2-43.2.0_mapped_official_1.19.2-recomp.jar:?] {re:classloading}
+	at net.minecraft.world.level.Explosion.finalizeExplosion(Explosion.java:265) ~[forge-1.19.2-43.2.0_mapped_official_1.19.2-recomp.jar:?] {re:classloading}
+	at net.minecraft.client.multiplayer.ClientPacketListener.handleExplosion(ClientPacketListener.java:967) ~[forge-1.19.2-43.2.0_mapped_official_1.19.2-recomp.jar:?] {re:classloading,pl:accesstransformer:B,pl:runtimedistcleaner:A}
+	at net.minecraft.network.protocol.game.ClientboundExplodePacket.handle(ClientboundExplodePacket.java:81) ~[forge-1.19.2-43.2.0_mapped_official_1.19.2-recomp.jar:?] {re:classloading}
+	at net.minecraft.network.protocol.game.ClientboundExplodePacket.handle(ClientboundExplodePacket.java:12) ~[forge-1.19.2-43.2.0_mapped_official_1.19.2-recomp.jar:?] {re:classloading}
+	at net.minecraft.network.protocol.PacketUtils.lambda$ensureRunningOnSameThread$0(PacketUtils.java:22) ~[forge-1.19.2-43.2.0_mapped_official_1.19.2-recomp.jar:?] {re:classloading}
+	at net.minecraft.util.thread.BlockableEventLoop.doRunTask(BlockableEventLoop.java:143) ~[forge-1.19.2-43.2.0_mapped_official_1.19.2-recomp.jar:?] {re:classloading,pl:accesstransformer:B}
+	at net.minecraft.util.thread.ReentrantBlockableEventLoop.doRunTask(ReentrantBlockableEventLoop.java:22) ~[forge-1.19.2-43.2.0_mapped_official_1.19.2-recomp.jar:?] {re:classloading}
+	at net.minecraft.util.thread.BlockableEventLoop.pollTask(BlockableEventLoop.java:116) ~[forge-1.19.2-43.2.0_mapped_official_1.19.2-recomp.jar:?] {re:classloading,pl:accesstransformer:B}
+	at net.minecraft.util.thread.BlockableEventLoop.runAllTasks(BlockableEventLoop.java:104) ~[forge-1.19.2-43.2.0_mapped_official_1.19.2-recomp.jar:?] {re:classloading,pl:accesstransformer:B}
+	at net.minecraft.client.Minecraft.runTick(Minecraft.java:1072) ~[forge-1.19.2-43.2.0_mapped_official_1.19.2-recomp.jar:?] {re:classloading,pl:accesstransformer:B,pl:runtimedistcleaner:A}
+	at net.minecraft.client.Minecraft.run(Minecraft.java:700) ~[forge-1.19.2-43.2.0_mapped_official_1.19.2-recomp.jar:?] {re:classloading,pl:accesstransformer:B,pl:runtimedistcleaner:A}
+	at net.minecraft.client.main.Main.run(Main.java:212) ~[forge-1.19.2-43.2.0_mapped_official_1.19.2-recomp.jar:?] {re:classloading,pl:runtimedistcleaner:A}
+	at net.minecraft.client.main.Main.main(Main.java:51) ~[forge-1.19.2-43.2.0_mapped_official_1.19.2-recomp.jar:?] {re:classloading,pl:runtimedistcleaner:A}
+	at jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:?] {}
+	at jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[?:?] {}
+	at jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:?] {}
+	at java.lang.reflect.Method.invoke(Method.java:568) ~[?:?] {}
+	at net.minecraftforge.fml.loading.targets.ForgeClientUserdevLaunchHandler.lambda$launchService$0(ForgeClientUserdevLaunchHandler.java:25) ~[fmlloader-1.19.2-43.2.0.jar:?] {}
+	at cpw.mods.modlauncher.LaunchServiceHandlerDecorator.launch(LaunchServiceHandlerDecorator.java:30) ~[modlauncher-10.0.8.jar:?] {}
+	at cpw.mods.modlauncher.LaunchServiceHandler.launch(LaunchServiceHandler.java:53) ~[modlauncher-10.0.8.jar:?] {}
+	at cpw.mods.modlauncher.LaunchServiceHandler.launch(LaunchServiceHandler.java:71) ~[modlauncher-10.0.8.jar:?] {}
+	at cpw.mods.modlauncher.Launcher.run(Launcher.java:106) ~[modlauncher-10.0.8.jar:?] {}
+	at cpw.mods.modlauncher.Launcher.main(Launcher.java:77) ~[modlauncher-10.0.8.jar:?] {}
+	at cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:26) ~[modlauncher-10.0.8.jar:?] {}
+	at cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:23) ~[modlauncher-10.0.8.jar:?] {}
+	at cpw.mods.bootstraplauncher.BootstrapLauncher.main(BootstrapLauncher.java:141) ~[bootstraplauncher-1.1.2.jar:?] {}
+
+
+-- System Details --
+Details:
+	Minecraft Version: 1.19.2
+	Minecraft Version ID: 1.19.2
+	Operating System: Windows 10 (amd64) version 10.0
+	Java Version: 17.0.5, Eclipse Adoptium
+	Java VM Version: OpenJDK 64-Bit Server VM (mixed mode, sharing), Eclipse Adoptium
+	Memory: 547240904 bytes (521 MiB) / 1816133632 bytes (1732 MiB) up to 2147483648 bytes (2048 MiB)
+	CPUs: 8
+	Processor Vendor: AuthenticAMD
+	Processor Name: AMD FX(tm)-8300 Eight-Core Processor           
+	Identifier: AuthenticAMD Family 21 Model 2 Stepping 0
+	Microarchitecture: Piledriver
+	Frequency (GHz): 3.32
+	Number of physical packages: 1
+	Number of physical CPUs: 4
+	Number of logical CPUs: 8
+	Graphics card #0 name: NVIDIA GeForce GTX 1050
+	Graphics card #0 vendor: NVIDIA (0x10de)
+	Graphics card #0 VRAM (MB): 3072.00
+	Graphics card #0 deviceId: 0x1c83
+	Graphics card #0 versionInfo: DriverVersion=31.0.15.1694
+	Memory slot #0 capacity (MB): 4096.00
+	Memory slot #0 clockSpeed (GHz): 1.33
+	Memory slot #0 type: Unknown
+	Memory slot #1 capacity (MB): 4096.00
+	Memory slot #1 clockSpeed (GHz): 1.33
+	Memory slot #1 type: Unknown
+	Virtual memory max (MB): 22013.53
+	Virtual memory used (MB): 16067.09
+	Swap memory total (MB): 13824.00
+	Swap memory used (MB): 1771.07
+	JVM Flags: 1 total; -XX:HeapDumpPath=MojangTricksIntelDriversForPerformance_javaw.exe_minecraft.exe.heapdump
+	Server Running: true
+	Player Count: 1 / 8; [ServerPlayer['Dev'/70, l='ServerLevel[Test World 2]', x=-60336.50, y=72.17, z=100488.28]]
+	Data Packs: vanilla, mod:blood_eye, mod:forge
+	World Generation: Experimental
+	Type: Integrated Server (map_client.txt)
+	Is Modded: Definitely; Client brand changed to 'forge'; Server brand changed to 'forge'
+	Launched Version: MOD_DEV
+	ModLauncher: 10.0.8+10.0.8+main.0ef7e830
+	ModLauncher launch target: forgeclientuserdev
+	ModLauncher naming: mcp
+	ModLauncher services: 
+		mixin-0.8.5.jar mixin PLUGINSERVICE 
+		eventbus-6.0.3.jar eventbus PLUGINSERVICE 
+		fmlloader-1.19.2-43.2.0.jar slf4jfixer PLUGINSERVICE 
+		fmlloader-1.19.2-43.2.0.jar object_holder_definalize PLUGINSERVICE 
+		fmlloader-1.19.2-43.2.0.jar runtime_enum_extender PLUGINSERVICE 
+		fmlloader-1.19.2-43.2.0.jar capability_token_subclass PLUGINSERVICE 
+		accesstransformers-8.0.4.jar accesstransformer PLUGINSERVICE 
+		fmlloader-1.19.2-43.2.0.jar runtimedistcleaner PLUGINSERVICE 
+		modlauncher-10.0.8.jar mixin TRANSFORMATIONSERVICE 
+		modlauncher-10.0.8.jar fml TRANSFORMATIONSERVICE 
+	FML Language Providers: 
+		minecraft@1.0
+		lowcodefml@null
+		javafml@null
+	Mod List: 
+		main                                              |Blood Eye                     |blood_eye                     |0.0.1               |DONE      |Manifest: NOSIGNATURE
+		forge-1.19.2-43.2.0_mapped_official_1.19.2-recomp.|Minecraft                     |minecraft                     |1.19.2              |DONE      |Manifest: a1:d4:5e:04:4f:d3:d6:e0:7b:37:97:cf:77:b0:de:ad:4a:47:ce:8c:96:49:5f:0a:cf:8c:ae:b2:6d:4b:8a:3f
+		                                                  |Forge                         |forge                         |43.2.0              |DONE      |Manifest: NOSIGNATURE
+	Crash Report UUID: 3839e2a6-8db7-4ca7-b025-a84bc7901ec0
+	FML: 43.2
+	Forge: net.minecraftforge:43.2.0

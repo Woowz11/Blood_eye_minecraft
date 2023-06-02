@@ -7,7 +7,7 @@
     "east": "blood_eye:blocks/c4",
     "south": "blood_eye:blocks/c4",
     "west": "blood_eye:blocks/c4",
-    "particle": "blood_eye:blocks/c4_bottom"
+    "particle": "blood_eye:blocks/c4"
   },
   "render_type": "solid"
 }
