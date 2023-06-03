@@ -100,9 +100,6 @@
     "luminance": 0,
     "unbreakable": false,
     "breakHarvestLevel": 2,
-    "placingCondition": {
-      "name": "BottomFull"
-    },
     "isBonemealable": false,
     "hasInventory": false,
     "guiBoundTo": "<NONE>",

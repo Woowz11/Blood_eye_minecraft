@@ -1,0 +1,46 @@
+{
+  "_fv": 39,
+  "_type": "rangeditem",
+  "definition": {
+    "renderType": 0,
+    "texture": "pirate_bomb",
+    "customModelName": "Normal",
+    "name": "Cannonball Bomb",
+    "specialInfo": [],
+    "creativeTab": {
+      "value": "COMBAT"
+    },
+    "stackSize": 4,
+    "ammoItem": {
+      "value": "CUSTOM:PirateBomb"
+    },
+    "shootConstantly": false,
+    "usageCount": 0,
+    "actionSound": {
+      "value": "entity.arrow.shoot"
+    },
+    "hasGlow": false,
+    "animation": "spear",
+    "enableMeleeDamage": false,
+    "damageVsEntity": 0.0,
+    "bulletPower": 0.5,
+    "bulletDamage": 0.0,
+    "bulletKnockback": 0,
+    "bulletParticles": false,
+    "bulletIgnitesFire": false,
+    "bulletItemTexture": {
+      "value": "CUSTOM:PirateBomb"
+    },
+    "bulletModel": "Default",
+    "customBulletModelTexture": "debug.png",
+    "onBulletHitsBlock": {
+      "name": "PirateBombProjectileHitsBlock"
+    },
+    "onBulletHitsEntity": {
+      "name": "Piratebombprocedure"
+    },
+    "onBulletFlyingTick": {
+      "name": "DynamitebombWhileProjectileFlyingTick"
+    }
+  }
+}

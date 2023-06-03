@@ -6,10 +6,13 @@ package woowz.bloodeye.init;
 
 import woowz.bloodeye.item.ScrambledeggItem;
 import woowz.bloodeye.item.QuartzplateItem;
+import woowz.bloodeye.item.PirateBombItem;
 import woowz.bloodeye.item.DynamitebombItem;
 import woowz.bloodeye.item.CopperNuggetItem;
 import woowz.bloodeye.item.ChickenfishsauceItem;
 import woowz.bloodeye.item.CaramelItem;
+import woowz.bloodeye.item.CaramelGoldAppleItem;
+import woowz.bloodeye.item.CaramelEnchantedGoldenAppleItem;
 import woowz.bloodeye.item.CaramelAplleItem;
 import woowz.bloodeye.BloodEyeMod;
 
@@ -59,6 +62,7 @@ public class BloodEyeModItems {
 	public static final RegistryObject<Item> MOSSY_BRICKS_WALL = block(BloodEyeModBlocks.MOSSY_BRICKS_WALL, CreativeModeTab.TAB_DECORATIONS);
 	public static final RegistryObject<Item> OBSIDIAN_BRICKS_WALL = block(BloodEyeModBlocks.OBSIDIAN_BRICKS_WALL, CreativeModeTab.TAB_DECORATIONS);
 	public static final RegistryObject<Item> SANDSTONE_BRICKS_WALL = block(BloodEyeModBlocks.SANDSTONE_BRICKS_WALL, CreativeModeTab.TAB_DECORATIONS);
+	public static final RegistryObject<Item> LEANING_STICK = block(BloodEyeModBlocks.LEANING_STICK, null);
 	public static final RegistryObject<Item> C4 = block(BloodEyeModBlocks.C4, CreativeModeTab.TAB_REDSTONE);
 	public static final RegistryObject<Item> STONE_DOOR = doubleBlock(BloodEyeModBlocks.STONE_DOOR, CreativeModeTab.TAB_REDSTONE);
 	public static final RegistryObject<Item> GOLD_DOOR = doubleBlock(BloodEyeModBlocks.GOLD_DOOR, CreativeModeTab.TAB_REDSTONE);
@@ -67,11 +71,13 @@ public class BloodEyeModItems {
 	public static final RegistryObject<Item> SCRAMBLED_EGG = REGISTRY.register("scrambled_egg", () -> new ScrambledeggItem());
 	public static final RegistryObject<Item> CARAMEL = REGISTRY.register("caramel", () -> new CaramelItem());
 	public static final RegistryObject<Item> CARAMEL_APPLE = REGISTRY.register("caramel_apple", () -> new CaramelAplleItem());
+	public static final RegistryObject<Item> CARAMEL_GOLDEN_APPLE = REGISTRY.register("caramel_golden_apple", () -> new CaramelGoldAppleItem());
+	public static final RegistryObject<Item> CARAMEL_ENCHANTED_GOLDEN_APPLE = REGISTRY.register("caramel_enchanted_golden_apple", () -> new CaramelEnchantedGoldenAppleItem());
 	public static final RegistryObject<Item> DISH_CHICKEN_IN_FISH_SAUCE = REGISTRY.register("dish_chicken_in_fish_sauce", () -> new ChickenfishsauceItem());
 	public static final RegistryObject<Item> COPPER_NUGGET = REGISTRY.register("copper_nugget", () -> new CopperNuggetItem());
 	public static final RegistryObject<Item> PLATE = REGISTRY.register("plate", () -> new QuartzplateItem());
 	public static final RegistryObject<Item> DYNAMITE_BOMB = REGISTRY.register("dynamite_bomb", () -> new DynamitebombItem());
-	public static final RegistryObject<Item> LEANING_STICK = block(BloodEyeModBlocks.LEANING_STICK, CreativeModeTab.TAB_DECORATIONS);
+	public static final RegistryObject<Item> CANNONBALL_BOMB = REGISTRY.register("cannonball_bomb", () -> new PirateBombItem());
 
 	private static RegistryObject<Item> block(RegistryObject<Block> block, CreativeModeTab tab) {
 		return REGISTRY.register(block.getId().getPath(), () -> new BlockItem(block.get(), new Item.Properties().tab(tab)));

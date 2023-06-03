@@ -112,7 +112,7 @@ public class BloodEyeModTrades {
 				new ItemStack(Items.SKELETON_SKULL), 2, 5, 0.05f));
 		event.getGenericTrades().add(new BasicItemListing(new ItemStack(Items.EMERALD),
 
-				new ItemStack(Items.PLAYER_HEAD), 2, 5, 0.05f));
+				new ItemStack(BloodEyeModItems.DYNAMITE_BOMB.get(), 8), 2, 5, 0.05f));
 		event.getGenericTrades().add(new BasicItemListing(new ItemStack(Items.EMERALD),
 
 				new ItemStack(Items.CREEPER_HEAD), 2, 5, 0.05f));

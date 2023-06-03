@@ -13,8 +13,7 @@
             "state": {
               "Name": "blood_eye:leaning_stick",
               "Properties": {
-                "waterlogged": "false",
-                "facing": "north"
+                "waterlogged": "false"
               }
             }
           }

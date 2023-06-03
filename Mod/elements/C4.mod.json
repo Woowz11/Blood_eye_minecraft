@@ -44,7 +44,7 @@
     },
     "destroyTool": "Not specified",
     "customDrop": {
-      "value": ""
+      "value": "CUSTOM:C4"
     },
     "dropAmount": 1,
     "useLootTableForDrops": false,
@@ -117,6 +117,9 @@
     "isFluidTank": false,
     "fluidCapacity": 8000,
     "fluidRestrictions": [],
+    "onDestroyedByPlayer": {
+      "name": "C4BlockDestroyedByPlayer"
+    },
     "onDestroyedByExplosion": {
       "name": "C4RedstoneOn"
     },

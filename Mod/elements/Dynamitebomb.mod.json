@@ -23,7 +23,7 @@
     "animation": "spear",
     "enableMeleeDamage": false,
     "damageVsEntity": 0.0,
-    "bulletPower": 2.0,
+    "bulletPower": 0.75,
     "bulletDamage": 0.0,
     "bulletKnockback": 0,
     "bulletParticles": false,
@@ -34,10 +34,10 @@
     "bulletModel": "Default",
     "customBulletModelTexture": "debug.png",
     "onBulletHitsBlock": {
-      "name": "DynamitebombProjectileHitsBlock"
+      "name": "Dynomiteprocedure"
     },
     "onBulletHitsEntity": {
-      "name": "DynamitebombProjectileHitsBlock"
+      "name": "Dynomateprocedure2"
     },
     "onBulletFlyingTick": {
       "name": "DynamitebombWhileProjectileFlyingTick"

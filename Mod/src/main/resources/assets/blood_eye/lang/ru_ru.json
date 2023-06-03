@@ -6,14 +6,16 @@
   "block.blood_eye.oak_table": "Дубовый стол",
   "block.blood_eye.jungle_chair": "Стул из тропического дерева",
   "block.blood_eye.mangrove_chair": "Мангровый стул",
+  "item.blood_eye.cannonball_bomb": "Ядровая бомба",
   "item.blood_eye.scrambled_egg": "Яичница",
   "item.blood_eye.dish_chicken_in_fish_sauce": "Курица в рыбном соусе",
   "block.blood_eye.sandstone_bricks_wall": "Ограда из песчанных кирпичей",
+  "item.blood_eye.caramel_golden_apple": "Карамелизированное золотое яблоко",
   "block.blood_eye.gold_bars": "Золотая решётка",
   "block.blood_eye.obsidian_bricks_stairs": "Ступеньки из обсидиановых кирпичей",
   "block.blood_eye.stone_door": "Каменная дверь",
   "item.blood_eye.debug_entity_spawn_egg": "Яйцо призыва откладочной сущности",
-  "item.blood_eye.copper_nugget": "Медный самородок",
+  "item.blood_eye.copper_nugget": "Кусочек меди",
   "item.blood_eye.caramel": "Карамель",
   "block.blood_eye.birch_chair": "Берёзовый стул",
   "block.blood_eye.crimson_table": "Багровый стол",
@@ -29,6 +31,7 @@
   "block.blood_eye.gold_door": "Золотая дверь",
   "block.blood_eye.crimson_chair": "Багровый стул",
   "block.blood_eye.sandstone_bricks": "Песчанные кирпичи",
+  "item.blood_eye.caramel_enchanted_golden_apple": "Карамелизированное зачарованное золотое яблоко",
   "block.blood_eye.obsidian_bricks": "Обсидиановые кирпичи",
   "block.blood_eye.gold_trapdoor": "Золотой люк",
   "block.blood_eye.sandstone_bricks_stairs": "Ступеньки из песчанных кирпичей",
@@ -47,5 +50,5 @@
   "block.blood_eye.jungle_table": "Стол из тропического дерева",
   "entity.blood_eye.debug_entity": "Откладочная Сущность",
   "block.blood_eye.mossy_bricks": "Замшелые кирпичи",
-  "block.blood_eye.leaning_stick": "Leaning Stick"
+  "block.blood_eye.leaning_stick": "Лежачая палка"
 }

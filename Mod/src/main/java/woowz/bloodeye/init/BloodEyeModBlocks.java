@@ -92,12 +92,12 @@ public class BloodEyeModBlocks {
 	public static final RegistryObject<Block> MOSSY_BRICKS_WALL = REGISTRY.register("mossy_bricks_wall", () -> new MossyBricksWallBlock());
 	public static final RegistryObject<Block> OBSIDIAN_BRICKS_WALL = REGISTRY.register("obsidian_bricks_wall", () -> new ObsidianbrickswallBlock());
 	public static final RegistryObject<Block> SANDSTONE_BRICKS_WALL = REGISTRY.register("sandstone_bricks_wall", () -> new SandstonebrickswallBlock());
+	public static final RegistryObject<Block> LEANING_STICK = REGISTRY.register("leaning_stick", () -> new LaystickBlock());
 	public static final RegistryObject<Block> C4 = REGISTRY.register("c4", () -> new C4Block());
 	public static final RegistryObject<Block> STONE_DOOR = REGISTRY.register("stone_door", () -> new StonedoorBlock());
 	public static final RegistryObject<Block> GOLD_DOOR = REGISTRY.register("gold_door", () -> new GoldDoorBlock());
 	public static final RegistryObject<Block> GOLD_TRAPDOOR = REGISTRY.register("gold_trapdoor", () -> new GoldTrapdoorBlock());
 	public static final RegistryObject<Block> SANDSTONE_PRESSURE_PLATE = REGISTRY.register("sandstone_pressure_plate", () -> new SandstonePressPlateBlock());
-	public static final RegistryObject<Block> LEANING_STICK = REGISTRY.register("leaning_stick", () -> new LaystickBlock());
 
 	@Mod.EventBusSubscriber(bus = Mod.EventBusSubscriber.Bus.MOD, value = Dist.CLIENT)
 	public static class ClientSideHandler {

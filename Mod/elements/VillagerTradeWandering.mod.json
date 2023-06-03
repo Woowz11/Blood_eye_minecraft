@@ -576,9 +576,9 @@
             },
             "countPrice2": 1,
             "offer": {
-              "value": "Items.SKULL#2"
+              "value": "CUSTOM:Dynamitebomb"
             },
-            "countOffer": 1,
+            "countOffer": 8,
             "level": 1,
             "maxTrades": 2,
             "xp": 5,

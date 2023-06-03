@@ -1,8 +1,9 @@
 
 package woowz.bloodeye.entity;
 
+import woowz.bloodeye.procedures.DynomiteprocedureProcedure;
+import woowz.bloodeye.procedures.Dynomateprocedure2Procedure;
 import woowz.bloodeye.procedures.DynamitebombWhileProjectileFlyingTickProcedure;
-import woowz.bloodeye.procedures.DynamitebombProjectileHitsBlockProcedure;
 import woowz.bloodeye.init.BloodEyeModItems;
 import woowz.bloodeye.init.BloodEyeModEntities;
 
@@ -68,13 +69,13 @@ public class DynamitebombEntity extends AbstractArrow implements ItemSupplier {
 	@Override
 	public void onHitEntity(EntityHitResult entityHitResult) {
 		super.onHitEntity(entityHitResult);
-		DynamitebombProjectileHitsBlockProcedure.execute(this.level, this.getX(), this.getY(), this.getZ());
+		Dynomateprocedure2Procedure.execute(this.level, this.getX(), this.getY(), this.getZ(), entityHitResult.getEntity());
 	}
 
 	@Override
 	public void onHitBlock(BlockHitResult blockHitResult) {
 		super.onHitBlock(blockHitResult);
-		DynamitebombProjectileHitsBlockProcedure.execute(this.level, blockHitResult.getBlockPos().getX(), blockHitResult.getBlockPos().getY(), blockHitResult.getBlockPos().getZ());
+		DynomiteprocedureProcedure.execute(this.level, blockHitResult.getBlockPos().getX(), blockHitResult.getBlockPos().getY(), blockHitResult.getBlockPos().getZ());
 	}
 
 	@Override
@@ -102,7 +103,7 @@ public class DynamitebombEntity extends AbstractArrow implements ItemSupplier {
 		double dx = target.getX() - entity.getX();
 		double dy = target.getY() + target.getEyeHeight() - 1.1;
 		double dz = target.getZ() - entity.getZ();
-		entityarrow.shoot(dx, dy - entityarrow.getY() + Math.hypot(dx, dz) * 0.2F, dz, 2f * 2, 12.0F);
+		entityarrow.shoot(dx, dy - entityarrow.getY() + Math.hypot(dx, dz) * 0.2F, dz, 0.75f * 2, 12.0F);
 		entityarrow.setSilent(true);
 		entityarrow.setBaseDamage(0);
 		entityarrow.setKnockback(0);

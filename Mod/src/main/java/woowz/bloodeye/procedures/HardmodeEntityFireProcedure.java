@@ -6,6 +6,7 @@ import net.minecraftforge.eventbus.api.Event;
 import net.minecraftforge.event.entity.living.LivingHurtEvent;
 
 import net.minecraft.world.level.LevelAccessor;
+import net.minecraft.world.level.GameRules;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.Difficulty;
 
@@ -28,9 +29,11 @@ public class HardmodeEntityFireProcedure {
 		if (entity == null)
 			return;
 		if (world.getDifficulty() == Difficulty.HARD) {
-			if (entity.isOnFire()) {
-				if (Math.random() > 0.85) {
-					PlaceFireProcedure.execute(world, x, y, z);
+			if (world.getLevelData().getGameRules().getBoolean(GameRules.RULE_MOBGRIEFING)) {
+				if (entity.isOnFire()) {
+					if (Math.random() > 0.85) {
+						PlaceFireProcedure.execute(world, x, y, z);
+					}
 				}
 			}
 		}

@@ -57,7 +57,7 @@ public class DynamitebombItem extends Item {
 					}
 				}
 				if (entity.getAbilities().instabuild || stack != ItemStack.EMPTY) {
-					DynamitebombEntity entityarrow = DynamitebombEntity.shoot(world, entity, world.getRandom(), 2f, 0, 0);
+					DynamitebombEntity entityarrow = DynamitebombEntity.shoot(world, entity, world.getRandom(), 0.75f, 0, 0);
 					itemstack.hurtAndBreak(1, entity, e -> e.broadcastBreakEvent(entity.getUsedItemHand()));
 					if (entity.getAbilities().instabuild) {
 						entityarrow.pickup = AbstractArrow.Pickup.CREATIVE_ONLY;
