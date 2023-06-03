@@ -1,0 +1,11 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "forest",
+    "dark_forest",
+    "birch_forest",
+    "flower_forest"
+  ],
+  "features": "blood_eye:layingstick",
+  "step": "top_layer_modification"
+}

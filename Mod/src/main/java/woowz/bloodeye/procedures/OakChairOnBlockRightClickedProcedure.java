@@ -2,7 +2,6 @@ package woowz.bloodeye.procedures;
 
 import woowz.bloodeye.init.BloodEyeModEntities;
 import woowz.bloodeye.entity.DebugEntityEntity;
-import woowz.bloodeye.BloodEyeMod;
 
 import net.minecraft.world.phys.Vec3;
 import net.minecraft.world.phys.AABB;
@@ -13,7 +12,6 @@ import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.entity.MobSpawnType;
 import net.minecraft.world.entity.Mob;
-import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.core.Direction;
@@ -81,25 +79,6 @@ public class OakChairOnBlockRightClickedProcedure {
 							return Comparator.comparingDouble(_entcnd -> _entcnd.distanceToSqr(_x, _y, _z));
 						}
 					}.compareDistOf((x + 0.5), (y + 0.5), (z + 0.5))).findFirst().orElse(null)));
-					BloodEyeMod.queueServerWork(10, () -> {
-						{
-							Entity _ent = entity;
-							_ent.setYRot(((Entity) world.getEntitiesOfClass(DebugEntityEntity.class, AABB.ofSize(new Vec3((x + 0.5), (y + 0.5), (z + 0.5)), 1, 1, 1), e -> true).stream().sorted(new Object() {
-								Comparator<Entity> compareDistOf(double _x, double _y, double _z) {
-									return Comparator.comparingDouble(_entcnd -> _entcnd.distanceToSqr(_x, _y, _z));
-								}
-							}.compareDistOf((x + 0.5), (y + 0.5), (z + 0.5))).findFirst().orElse(null)).getYRot());
-							_ent.setXRot(entity.getXRot());
-							_ent.setYBodyRot(_ent.getYRot());
-							_ent.setYHeadRot(_ent.getYRot());
-							_ent.yRotO = _ent.getYRot();
-							_ent.xRotO = _ent.getXRot();
-							if (_ent instanceof LivingEntity _entity) {
-								_entity.yBodyRotO = _entity.getYRot();
-								_entity.yHeadRotO = _entity.getYRot();
-							}
-						}
-					});
 				}
 			}
 		}

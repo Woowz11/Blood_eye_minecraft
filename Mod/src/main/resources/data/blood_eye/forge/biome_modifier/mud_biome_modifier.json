@@ -5,5 +5,5 @@
     "swamp"
   ],
   "features": "blood_eye:mud",
-  "step": "raw_generation"
+  "step": "lakes"
 }

@@ -1,0 +1,9 @@
+{
+  "parent": "blood_eye:custom/lay_item",
+  "textures": {
+    "all": "blood_eye:blocks/stick_",
+    "particle": "blood_eye:blocks/null",
+    "0": "blood_eye:blocks/stick_"
+  },
+  "render_type": "cutout"
+}

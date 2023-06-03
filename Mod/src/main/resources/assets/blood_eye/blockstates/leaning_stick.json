@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "blood_eye:block/leaning_stick"
+    },
+    "facing=east": {
+      "model": "blood_eye:block/leaning_stick",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "blood_eye:block/leaning_stick",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "blood_eye:block/leaning_stick",
+      "y": 270
+    }
+  }
+}

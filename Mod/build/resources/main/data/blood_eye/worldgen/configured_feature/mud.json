@@ -2,7 +2,10 @@
   "type": "blood_eye:mud",
   "config": {
     "target": {
-      "Name": "minecraft:mud"
+      "Name": "minecraft:grass_block",
+      "Properties": {
+        "snowy": "false"
+      }
     },
     "state": {
       "Name": "minecraft:mud"
