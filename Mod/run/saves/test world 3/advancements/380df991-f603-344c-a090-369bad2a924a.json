@@ -702,9 +702,11 @@
       "minecraft:beach": "2023-06-03 12:52:52 +0300",
       "minecraft:river": "2023-06-03 12:54:41 +0300",
       "minecraft:snowy_plains": "2023-06-03 12:31:35 +0300",
+      "minecraft:stony_shore": "2023-06-03 16:56:45 +0300",
       "minecraft:cold_ocean": "2023-06-03 13:04:30 +0300",
       "minecraft:forest": "2023-06-03 12:52:37 +0300",
       "minecraft:frozen_ocean": "2023-06-03 12:35:31 +0300",
+      "minecraft:ocean": "2023-06-03 16:58:43 +0300",
       "minecraft:snowy_beach": "2023-06-03 12:34:47 +0300",
       "minecraft:plains": "2023-06-03 12:47:44 +0300"
     },
@@ -1064,15 +1066,15 @@
     },
     "done": true
   },
-  "minecraft:recipes/food/cooked_mutton": {
-    "criteria": {
-      "has_mutton": "2023-06-03 16:18:41 +0300"
-    },
-    "done": true
-  },
   "minecraft:recipes/building_blocks/mossy_cobblestone_stairs": {
     "criteria": {
       "has_mossy_cobblestone": "2023-06-03 16:17:05 +0300"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cooked_mutton": {
+    "criteria": {
+      "has_mutton": "2023-06-03 16:18:41 +0300"
     },
     "done": true
   },

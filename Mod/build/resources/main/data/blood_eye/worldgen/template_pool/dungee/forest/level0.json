@@ -3,7 +3,7 @@
   "fallback": "minecraft:empty",
   "elements": [
     {
-      "weight": 50,
+      "weight": 100,
       "element": {
         "element_type": "minecraft:single_pool_element",
         "projection": "rigid",
@@ -12,7 +12,7 @@
       }
     },
     {
-      "weight": 5,
+      "weight": 60,
       "element": {
         "element_type": "minecraft:single_pool_element",
         "projection": "rigid",
@@ -21,7 +21,7 @@
       }
       },
     {
-      "weight": 50,
+      "weight": 100,
       "element": {
         "element_type": "minecraft:single_pool_element",
         "projection": "rigid",
@@ -30,7 +30,7 @@
       }
       },
     {
-      "weight": 30,
+      "weight": 80,
       "element": {
         "element_type": "minecraft:single_pool_element",
         "projection": "rigid",
@@ -39,13 +39,67 @@
       }
       },
     {
-      "weight": 5,
+      "weight": 60,
       "element": {
         "element_type": "minecraft:single_pool_element",
         "projection": "rigid",
         "location": "blood_eye:dungee_forest_level0_hall4",
         "processors": "minecraft:empty"
       }
-    }
+      },
+    {
+      "weight": 80,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "blood_eye:dungee_forest_level0_hall5",
+        "processors": "minecraft:empty"
+      }
+      },
+    {
+      "weight": 70,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "blood_eye:dungee_forest_level0_hall6",
+        "processors": "minecraft:empty"
+      }
+      },
+    {
+      "weight": 60,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "blood_eye:dungee_forest_level0_hall7",
+        "processors": "minecraft:empty"
+      }
+      },
+    {
+      "weight": 60,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "blood_eye:dungee_forest_level0_hall8",
+        "processors": "minecraft:empty"
+      }
+      },
+    {
+      "weight": 60,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "blood_eye:dungee_forest_level0_room2",
+        "processors": "minecraft:empty"
+      }
+      },
+    {
+      "weight": 50,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "blood_eye:dungee_forest_level0_room3",
+        "processors": "minecraft:empty"
+      }
+      }
   ]
 }

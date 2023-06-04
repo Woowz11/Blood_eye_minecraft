@@ -5509,6 +5509,38 @@
           }
         ]
       }
+    },
+    {
+      "name": "Getdebugstick",
+      "type": "command",
+      "sortid": 364,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "getdebugstick",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/command/GetdebugstickCommand.java"
+        ]
+      }
+    },
+    {
+      "name": "GetDebugstickprocedure",
+      "type": "procedure",
+      "sortid": 365,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "get_debugstickprocedure",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/procedures/GetDebugstickprocedureProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      }
     }
   ],
   "variable_elements": [

@@ -4466,37 +4466,6 @@
       }
     },
     {
-      "name": "DynamitebombProjectileHitsBlock",
-      "type": "procedure",
-      "sortid": 323,
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "dynamitebomb_projectile_hits_block",
-      "metadata": {
-        "files": [
-          "src/main/java/woowz/bloodeye/procedures/DynamitebombProjectileHitsBlockProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "x",
-            "type": "number"
-          },
-          {
-            "name": "y",
-            "type": "number"
-          },
-          {
-            "name": "z",
-            "type": "number"
-          },
-          {
-            "name": "world",
-            "type": "world"
-          }
-        ]
-      }
-    },
-    {
       "name": "CRAFT139",
       "type": "recipe",
       "sortid": 324,
@@ -5374,6 +5343,10 @@
         ],
         "dependencies": [
           {
+            "name": "sourceentity",
+            "type": "entity"
+          },
+          {
             "name": "x",
             "type": "number"
           },
@@ -5418,6 +5391,10 @@
         ],
         "dependencies": [
           {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
             "name": "x",
             "type": "number"
           },
@@ -5433,6 +5410,115 @@
             "name": "world",
             "type": "world"
           }
+        ]
+      }
+    },
+    {
+      "name": "PirateBombProjectileHitsBlock",
+      "type": "procedure",
+      "sortid": 361,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "pirate_bomb_projectile_hits_block",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/procedures/PirateBombProjectileHitsBlockProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Dynomiteprocedure",
+      "type": "procedure",
+      "sortid": 362,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "dynomiteprocedure",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/procedures/DynomiteprocedureProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Dynomateprocedure2",
+      "type": "procedure",
+      "sortid": 363,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "dynomateprocedure_2",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/procedures/Dynomateprocedure2Procedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "sourceentity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Getdebugstick",
+      "type": "command",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "getdebugstick",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/command/GetdebugstickCommand.java"
         ]
       }
     }
@@ -5482,7 +5568,7 @@
       "block.blood_eye.obsidian_bricks_stairs": "Ступеньки из обсидиановых кирпичей",
       "block.blood_eye.stone_door": "Каменная дверь",
       "item.blood_eye.debug_entity_spawn_egg": "Яйцо призыва откладочной сущности",
-      "item.blood_eye.copper_nugget": "Медный самородок",
+      "item.blood_eye.copper_nugget": "Кусочек меди",
       "item.blood_eye.caramel": "Карамель",
       "block.blood_eye.birch_chair": "Берёзовый стул",
       "block.blood_eye.crimson_table": "Багровый стол",
