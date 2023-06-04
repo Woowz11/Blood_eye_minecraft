@@ -1,14 +1,4 @@
 {
-  "c4_activate": {
-    "category": "block",
-    "subtitle": "subtitles.c4_activate",
-    "sounds": [
-      {
-        "name": "blood_eye:c4",
-        "stream": false
-      }
-    ]
-  },
   "null": {
     "category": "neutral",
     "sounds": [
@@ -58,6 +48,16 @@
       },
       {
         "name": "blood_eye:pickup_7",
+        "stream": false
+      }
+    ]
+  },
+  "c4_activate": {
+    "category": "block",
+    "subtitle": "subtitles.c4_activate",
+    "sounds": [
+      {
+        "name": "blood_eye:c4",
         "stream": false
       }
     ]

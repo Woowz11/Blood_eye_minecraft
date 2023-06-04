@@ -10,7 +10,7 @@
     "scale": 1.0,
     "speedFactor": 1.0,
     "gravity": 0.0,
-    "maxAge": 80,
+    "maxAge": 120,
     "maxAgeDiff": 20,
     "angularVelocity": 0.0,
     "angularAcceleration": 0.0,

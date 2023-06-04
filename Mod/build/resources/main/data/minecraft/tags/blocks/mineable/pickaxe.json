@@ -18,6 +18,13 @@
     "blood_eye:stone_door",
     "blood_eye:gold_door",
     "blood_eye:gold_trapdoor",
-    "blood_eye:sandstone_pressure_plate"
+    "blood_eye:sandstone_pressure_plate",
+    "blood_eye:iron_bricks",
+    "blood_eye:gold_bricks",
+    "blood_eye:emeralds_bricks",
+    "blood_eye:diamods_bricks",
+    "blood_eye:redstone_bricks",
+    "blood_eye:netherite_bricks",
+    "blood_eye:lapis_bricks"
   ]
 }

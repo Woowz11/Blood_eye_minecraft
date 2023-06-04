@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "012"
+  ],
+  "key": {
+    "0": {
+      "item": "blood_eye:flour"
+    },
+    "1": {
+      "item": "blood_eye:flour"
+    },
+    "2": {
+      "item": "blood_eye:flour"
+    }
+  },
+  "result": {
+    "item": "minecraft:bread",
+    "count": 1
+  }
+}

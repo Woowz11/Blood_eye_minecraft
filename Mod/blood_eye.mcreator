@@ -5704,15 +5704,463 @@
       }
     },
     {
-      "name": "Fcraft48",
-      "type": "recipe",
-      "sortid": 373,
+      "name": "Infoweatherprocedure",
+      "type": "procedure",
+      "sortid": 374,
       "compiles": true,
       "locked_code": false,
-      "registry_name": "fcraft_48",
+      "registry_name": "infoweatherprocedure",
       "metadata": {
         "files": [
-          "src/main/resources/data/blood_eye/recipes/fcraft_48.json"
+          "src/main/java/woowz/bloodeye/procedures/InfoweatherprocedureProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Infoweather",
+      "type": "command",
+      "sortid": 375,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "infoweather",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/command/InfoweatherCommand.java"
+        ]
+      }
+    },
+    {
+      "name": "Flour",
+      "type": "item",
+      "sortid": 376,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "flour",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/item/FlourItem.java",
+          "src/main/resources/assets/blood_eye/models/item/flour.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft163",
+      "type": "recipe",
+      "sortid": 377,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_163",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_163.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft164",
+      "type": "recipe",
+      "sortid": 378,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_164",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/minecraft/recipes/bread.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft165",
+      "type": "recipe",
+      "sortid": 379,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_165",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/minecraft/recipes/cake.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft167",
+      "type": "recipe",
+      "sortid": 381,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_167",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/minecraft/recipes/pumpking_pie.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft166",
+      "type": "recipe",
+      "sortid": 382,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_166",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/minecraft/recipes/cookie.json"
+        ]
+      }
+    },
+    {
+      "name": "IronBricks",
+      "type": "block",
+      "sortid": 383,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "iron_bricks",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/blood_eye/models/item/iron_bricks.json",
+          "src/main/java/woowz/bloodeye/block/IronBricksBlock.java",
+          "src/main/resources/assets/blood_eye/models/block/iron_bricks.json",
+          "src/main/resources/assets/blood_eye/blockstates/iron_bricks.json"
+        ]
+      }
+    },
+    {
+      "name": "GoldBricks",
+      "type": "block",
+      "sortid": 384,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "gold_bricks",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/blood_eye/models/item/gold_bricks.json",
+          "src/main/resources/assets/blood_eye/blockstates/gold_bricks.json",
+          "src/main/java/woowz/bloodeye/block/GoldBricksBlock.java",
+          "src/main/resources/assets/blood_eye/models/block/gold_bricks.json"
+        ]
+      }
+    },
+    {
+      "name": "EmeraldsBricks",
+      "type": "block",
+      "sortid": 385,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "emeralds_bricks",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/blood_eye/blockstates/emeralds_bricks.json",
+          "src/main/resources/assets/blood_eye/models/item/emeralds_bricks.json",
+          "src/main/java/woowz/bloodeye/block/EmeraldsBricksBlock.java",
+          "src/main/resources/assets/blood_eye/models/block/emeralds_bricks.json"
+        ]
+      }
+    },
+    {
+      "name": "DiamodsBricks",
+      "type": "block",
+      "sortid": 386,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "diamods_bricks",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/blood_eye/models/item/diamods_bricks.json",
+          "src/main/resources/assets/blood_eye/blockstates/diamods_bricks.json",
+          "src/main/java/woowz/bloodeye/block/DiamodsBricksBlock.java",
+          "src/main/resources/assets/blood_eye/models/block/diamods_bricks.json"
+        ]
+      }
+    },
+    {
+      "name": "RedstoneBricks",
+      "type": "block",
+      "sortid": 387,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "redstone_bricks",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/blood_eye/models/block/redstone_bricks.json",
+          "src/main/resources/assets/blood_eye/blockstates/redstone_bricks.json",
+          "src/main/java/woowz/bloodeye/block/RedstoneBricksBlock.java",
+          "src/main/resources/assets/blood_eye/models/item/redstone_bricks.json"
+        ]
+      }
+    },
+    {
+      "name": "NetherriteBricks",
+      "type": "block",
+      "sortid": 388,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "netherite_bricks",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/blood_eye/models/block/netherite_bricks.json",
+          "src/main/java/woowz/bloodeye/block/NetherriteBricksBlock.java",
+          "src/main/resources/assets/blood_eye/models/item/netherite_bricks.json",
+          "src/main/resources/assets/blood_eye/blockstates/netherite_bricks.json"
+        ]
+      }
+    },
+    {
+      "name": "LapisBricks",
+      "type": "block",
+      "sortid": 389,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "lapis_bricks",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/blood_eye/models/item/lapis_bricks.json",
+          "src/main/resources/assets/blood_eye/models/block/lapis_bricks.json",
+          "src/main/java/woowz/bloodeye/block/LapisBricksBlock.java",
+          "src/main/resources/assets/blood_eye/blockstates/lapis_bricks.json"
+        ]
+      }
+    },
+    {
+      "name": "Sccraft11",
+      "type": "recipe",
+      "sortid": 390,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sccraft_11",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/sccraft_11.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft168",
+      "type": "recipe",
+      "sortid": 391,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_168",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_168.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft169",
+      "type": "recipe",
+      "sortid": 392,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_169",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_169.json"
+        ]
+      }
+    },
+    {
+      "name": "Scraft12",
+      "type": "recipe",
+      "sortid": 393,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "scraft_12",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/scraft_12.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft170",
+      "type": "recipe",
+      "sortid": 394,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_170",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_170.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft171",
+      "type": "recipe",
+      "sortid": 395,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_171",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_171.json"
+        ]
+      }
+    },
+    {
+      "name": "Sccraft13",
+      "type": "recipe",
+      "sortid": 396,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sccraft_13",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/sccraft_13.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft172",
+      "type": "recipe",
+      "sortid": 397,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_172",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_172.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft173",
+      "type": "recipe",
+      "sortid": 398,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_173",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_173.json"
+        ]
+      }
+    },
+    {
+      "name": "Sccraft14",
+      "type": "recipe",
+      "sortid": 399,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sccraft_14",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/sccraft_14.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft174",
+      "type": "recipe",
+      "sortid": 400,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_174",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_174.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft175",
+      "type": "recipe",
+      "sortid": 401,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_175",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_175.json"
+        ]
+      }
+    },
+    {
+      "name": "Sccraft15",
+      "type": "recipe",
+      "sortid": 402,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sccraft_15",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/sccraft_15.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft176",
+      "type": "recipe",
+      "sortid": 403,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_176",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_176.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft177",
+      "type": "recipe",
+      "sortid": 404,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_177",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_177.json"
+        ]
+      }
+    },
+    {
+      "name": "Sccraft16",
+      "type": "recipe",
+      "sortid": 405,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sccraft_16",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/sccraft_16.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft178",
+      "type": "recipe",
+      "sortid": 406,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_178",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_178.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft179",
+      "type": "recipe",
+      "sortid": 407,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_179",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_179.json"
         ]
       }
     }
@@ -5792,15 +6240,19 @@
       "block.blood_eye.dripstone_block_wet": "Влажный капельниковый блок",
       "block.blood_eye.mossy_bricks_wall": "Ограда из замшелых кирпичей",
       "item.blood_eye.caramel_apple": "Карамелизированное яблоко",
+      "block.blood_eye.iron_bricks": "Железные кирпичи",
       "block.blood_eye.oak_table": "Дубовый стол",
       "block.blood_eye.jungle_chair": "Стул из тропического дерева",
       "block.blood_eye.mangrove_chair": "Мангровый стул",
       "item.blood_eye.cannonball_bomb": "Ядровая бомба",
+      "block.blood_eye.redstone_bricks": "Кирпичи из красного камня",
       "item.blood_eye.scrambled_egg": "Яичница",
       "item.blood_eye.dish_chicken_in_fish_sauce": "Курица в рыбном соусе",
       "block.blood_eye.sandstone_bricks_wall": "Ограда из песчанных кирпичей",
       "item.blood_eye.caramel_golden_apple": "Карамелизированное золотое яблоко",
       "block.blood_eye.gold_bars": "Золотая решётка",
+      "block.blood_eye.gold_bricks": "Золотые кирпичи",
+      "block.blood_eye.netherite_bricks": "Незеритовые кирпичи",
       "block.blood_eye.obsidian_bricks_stairs": "Ступеньки из обсидиановых кирпичей",
       "block.blood_eye.stone_door": "Каменная дверь",
       "item.blood_eye.debug_entity_spawn_egg": "Яйцо призыва откладочной сущности",
@@ -5811,6 +6263,7 @@
       "block.blood_eye.crimson_table": "Багровый стол",
       "block.blood_eye.sandstone_bricks_slab": "Плита из песчанных кирпичей",
       "block.blood_eye.birch_table": "Берёзовый стол",
+      "block.blood_eye.emeralds_bricks": "Изумрудные кирпичи",
       "block.blood_eye.nether_bush": "Куст нижнего мира",
       "block.blood_eye.mossy_bricks_slab": "Плита из замшелых кирпичей",
       "block.blood_eye.warped_chair": "Искажённый стул",
@@ -5821,10 +6274,12 @@
       "block.blood_eye.acacia_chair": "Акациевый стул",
       "block.blood_eye.gold_door": "Золотая дверь",
       "block.blood_eye.crimson_chair": "Багровый стул",
+      "block.blood_eye.lapis_bricks": "Лазуритовые кирпичи",
       "block.blood_eye.sandstone_bricks": "Песчанные кирпичи",
       "item.blood_eye.caramel_enchanted_golden_apple": "Карамелизированное зачарованное золотое яблоко",
       "block.blood_eye.obsidian_bricks": "Обсидиановые кирпичи",
       "block.blood_eye.gold_trapdoor": "Золотой люк",
+      "item.blood_eye.flour": "Мука",
       "block.blood_eye.sandstone_bricks_stairs": "Ступеньки из песчанных кирпичей",
       "block.blood_eye.sandstone_pressure_plate": "Нажимная плита из песчанника",
       "block.blood_eye.obsidian_bricks_slab": "Плита из обсидиановых кирпичей",
@@ -5837,6 +6292,7 @@
       "item.blood_eye.plate": "Тарелка",
       "block.blood_eye.poison_ivy": "Ядовитый плющ",
       "block.blood_eye.mangrove_table": "Мангровый стол",
+      "block.blood_eye.diamods_bricks": "Алмазные кирпичи",
       "item.blood_eye.dynamite_bomb": "Динамитная шашка",
       "block.blood_eye.acacia_table": "Акациевый стол",
       "block.blood_eye.jungle_table": "Стол из тропического дерева",
@@ -5853,15 +6309,19 @@
       "block.blood_eye.dripstone_block_wet": "Wet Dripstone Block",
       "block.blood_eye.mossy_bricks_wall": "Mossy Bricks Wall",
       "item.blood_eye.caramel_apple": "Caramel Apple",
+      "block.blood_eye.iron_bricks": "Iron Bricks",
       "block.blood_eye.oak_table": "Oak Table",
       "block.blood_eye.jungle_chair": "Jungle Chair",
       "block.blood_eye.mangrove_chair": "Mangrove Chair",
       "item.blood_eye.cannonball_bomb": "Cannonball Bomb",
+      "block.blood_eye.redstone_bricks": "Redstone Bricks",
       "item.blood_eye.scrambled_egg": "Scrambled Egg",
       "item.blood_eye.dish_chicken_in_fish_sauce": "Chicken in Fish Sauce",
       "block.blood_eye.sandstone_bricks_wall": "Sandstone Bricks Wall",
       "item.blood_eye.caramel_golden_apple": "Caramel Golden Apple",
       "block.blood_eye.gold_bars": "Gold Bars",
+      "block.blood_eye.gold_bricks": "Gold Bricks",
+      "block.blood_eye.netherite_bricks": "Netherite Bricks",
       "block.blood_eye.obsidian_bricks_stairs": "Obsidian Bricks Stairs",
       "block.blood_eye.stone_door": "Stone Door",
       "item.blood_eye.debug_entity_spawn_egg": "Debug Entity Spawn Egg",
@@ -5872,6 +6332,7 @@
       "block.blood_eye.crimson_table": "Crimson Table",
       "block.blood_eye.sandstone_bricks_slab": "Sandstone Bricks Slab",
       "block.blood_eye.birch_table": "Birch Table",
+      "block.blood_eye.emeralds_bricks": "Emerald\u0027s Bricks",
       "block.blood_eye.nether_bush": "Nether Bush",
       "block.blood_eye.mossy_bricks_slab": "Mossy Bricks Slab",
       "block.blood_eye.warped_chair": "Warped Chair",
@@ -5882,10 +6343,12 @@
       "block.blood_eye.acacia_chair": "Acacia Chair",
       "block.blood_eye.gold_door": "Gold Door",
       "block.blood_eye.crimson_chair": "Crimson Chair",
+      "block.blood_eye.lapis_bricks": "Lapis Lazuli Bricks",
       "block.blood_eye.sandstone_bricks": "Sandstone Bricks",
       "item.blood_eye.caramel_enchanted_golden_apple": "Caramel Enchanted Golden Apple",
       "block.blood_eye.obsidian_bricks": "Obsidian Bricks",
       "block.blood_eye.gold_trapdoor": "Gold Trapdoor",
+      "item.blood_eye.flour": "Flour",
       "block.blood_eye.sandstone_bricks_stairs": "Sandstone Bricks Stairs",
       "block.blood_eye.sandstone_pressure_plate": "Sandstone Pressure Plate",
       "block.blood_eye.obsidian_bricks_slab": "Obsidian Bricks Slab",
@@ -5898,6 +6361,7 @@
       "item.blood_eye.plate": "Plate",
       "block.blood_eye.poison_ivy": "Poison Ivy",
       "block.blood_eye.mangrove_table": "Mangrove Table",
+      "block.blood_eye.diamods_bricks": "Diamod\u0027s Bricks",
       "item.blood_eye.dynamite_bomb": "Dynamite Bomb",
       "block.blood_eye.acacia_table": "Acacia Table",
       "block.blood_eye.jungle_table": "Jungle Table",

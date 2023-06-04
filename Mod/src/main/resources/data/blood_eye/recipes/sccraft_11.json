@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 2,
+  "ingredient": {
+    "item": "minecraft:lapis_block"
+  },
+  "result": "blood_eye:lapis_bricks"
+}

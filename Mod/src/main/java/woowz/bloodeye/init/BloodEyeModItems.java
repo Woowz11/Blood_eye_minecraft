@@ -8,6 +8,7 @@ import woowz.bloodeye.item.ScrambledeggsinpotatoItem;
 import woowz.bloodeye.item.ScrambledeggItem;
 import woowz.bloodeye.item.QuartzplateItem;
 import woowz.bloodeye.item.PirateBombItem;
+import woowz.bloodeye.item.FlourItem;
 import woowz.bloodeye.item.DynamitebombItem;
 import woowz.bloodeye.item.CopperNuggetItem;
 import woowz.bloodeye.item.ChickenfishsauceItem;
@@ -84,6 +85,14 @@ public class BloodEyeModItems {
 	public static final RegistryObject<Item> BAKED_POTATO_SCRAMBLED_EGG = REGISTRY.register("baked_potato_scrambled_egg", () -> new ScrambledeggsinpotatoItem());
 	public static final RegistryObject<Item> CHEESE = REGISTRY.register("cheese", () -> new CheeseItem());
 	public static final RegistryObject<Item> BANANA = REGISTRY.register("banana", () -> new BananaItem());
+	public static final RegistryObject<Item> FLOUR = REGISTRY.register("flour", () -> new FlourItem());
+	public static final RegistryObject<Item> IRON_BRICKS = block(BloodEyeModBlocks.IRON_BRICKS, CreativeModeTab.TAB_BUILDING_BLOCKS);
+	public static final RegistryObject<Item> GOLD_BRICKS = block(BloodEyeModBlocks.GOLD_BRICKS, CreativeModeTab.TAB_BUILDING_BLOCKS);
+	public static final RegistryObject<Item> EMERALDS_BRICKS = block(BloodEyeModBlocks.EMERALDS_BRICKS, CreativeModeTab.TAB_BUILDING_BLOCKS);
+	public static final RegistryObject<Item> DIAMODS_BRICKS = block(BloodEyeModBlocks.DIAMODS_BRICKS, CreativeModeTab.TAB_BUILDING_BLOCKS);
+	public static final RegistryObject<Item> REDSTONE_BRICKS = block(BloodEyeModBlocks.REDSTONE_BRICKS, CreativeModeTab.TAB_BUILDING_BLOCKS);
+	public static final RegistryObject<Item> NETHERITE_BRICKS = block(BloodEyeModBlocks.NETHERITE_BRICKS, CreativeModeTab.TAB_BUILDING_BLOCKS);
+	public static final RegistryObject<Item> LAPIS_BRICKS = block(BloodEyeModBlocks.LAPIS_BRICKS, CreativeModeTab.TAB_BUILDING_BLOCKS);
 
 	private static RegistryObject<Item> block(RegistryObject<Block> block, CreativeModeTab tab) {
 		return REGISTRY.register(block.getId().getPath(), () -> new BlockItem(block.get(), new Item.Properties().tab(tab)));

@@ -38,7 +38,7 @@ public class DesertWeatherProcedure {
 						|| world.canSeeSkyFromBelowWater(new BlockPos(x - 1, y, z - 1)) || world.canSeeSkyFromBelowWater(new BlockPos(x - 1, y, z - 2)) || world.canSeeSkyFromBelowWater(new BlockPos(x - 2, y, z + 2))
 						|| world.canSeeSkyFromBelowWater(new BlockPos(x - 2, y, z + 1)) || world.canSeeSkyFromBelowWater(new BlockPos(x - 2, y, z)) || world.canSeeSkyFromBelowWater(new BlockPos(x - 2, y, z - 1))
 						|| world.canSeeSkyFromBelowWater(new BlockPos(x - 2, y, z - 2))) {
-					for (int index0 = 0; index0 < (int) (24); index0++) {
+					for (int index0 = 0; index0 < (int) (48); index0++) {
 						world.addParticle((SimpleParticleType) (BloodEyeModParticleTypes.SAND.get()), (x + GetRandomWithMinusProcedure.execute() * 5), (y + GetRandomWithMinusProcedure.execute() * 5), (z + GetRandomWithMinusProcedure.execute() * 5),
 								GetRandomWithMinusProcedure.execute(), GetRandomWithMinusProcedure.execute(), GetRandomWithMinusProcedure.execute());
 					}

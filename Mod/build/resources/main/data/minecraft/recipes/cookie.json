@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "blood_eye:flour"
+    },
+    {
+      "item": "blood_eye:flour"
+    },
+    {
+      "item": "minecraft:cocoa_beans"
+    }
+  ],
+  "result": {
+    "item": "minecraft:cookie",
+    "count": 8
+  }
+}

@@ -14,6 +14,7 @@ import woowz.bloodeye.block.SandstonebricksstairsBlock;
 import woowz.bloodeye.block.SandstonePressPlateBlock;
 import woowz.bloodeye.block.SandstoneBricksslabBlock;
 import woowz.bloodeye.block.SandstoneBricksBlock;
+import woowz.bloodeye.block.RedstoneBricksBlock;
 import woowz.bloodeye.block.PoisonIvyBlock;
 import woowz.bloodeye.block.ObsidianbrickswallBlock;
 import woowz.bloodeye.block.ObsidianbricksstairsBlock;
@@ -21,6 +22,7 @@ import woowz.bloodeye.block.ObsidianbricksslabBlock;
 import woowz.bloodeye.block.ObsidianbricksBlock;
 import woowz.bloodeye.block.OaktableBlock;
 import woowz.bloodeye.block.OakChairBlock;
+import woowz.bloodeye.block.NetherriteBricksBlock;
 import woowz.bloodeye.block.NetherbushBlock;
 import woowz.bloodeye.block.MossybricksBlock;
 import woowz.bloodeye.block.MossyBricksWallBlock;
@@ -29,12 +31,17 @@ import woowz.bloodeye.block.MossyBricksSlabBlock;
 import woowz.bloodeye.block.MangroveTableBlock;
 import woowz.bloodeye.block.MangroveChairBlock;
 import woowz.bloodeye.block.LaystickBlock;
+import woowz.bloodeye.block.LapisBricksBlock;
 import woowz.bloodeye.block.JungleTableBlock;
 import woowz.bloodeye.block.JungleChairBlock;
+import woowz.bloodeye.block.IronBricksBlock;
 import woowz.bloodeye.block.GoldbarsBlock;
 import woowz.bloodeye.block.GoldTrapdoorBlock;
 import woowz.bloodeye.block.GoldDoorBlock;
+import woowz.bloodeye.block.GoldBricksBlock;
+import woowz.bloodeye.block.EmeraldsBricksBlock;
 import woowz.bloodeye.block.DripstonewetBlock;
+import woowz.bloodeye.block.DiamodsBricksBlock;
 import woowz.bloodeye.block.DarkOakTableBlock;
 import woowz.bloodeye.block.DarkOakChairBlock;
 import woowz.bloodeye.block.CrimsonTableBlock;
@@ -98,6 +105,13 @@ public class BloodEyeModBlocks {
 	public static final RegistryObject<Block> GOLD_DOOR = REGISTRY.register("gold_door", () -> new GoldDoorBlock());
 	public static final RegistryObject<Block> GOLD_TRAPDOOR = REGISTRY.register("gold_trapdoor", () -> new GoldTrapdoorBlock());
 	public static final RegistryObject<Block> SANDSTONE_PRESSURE_PLATE = REGISTRY.register("sandstone_pressure_plate", () -> new SandstonePressPlateBlock());
+	public static final RegistryObject<Block> IRON_BRICKS = REGISTRY.register("iron_bricks", () -> new IronBricksBlock());
+	public static final RegistryObject<Block> GOLD_BRICKS = REGISTRY.register("gold_bricks", () -> new GoldBricksBlock());
+	public static final RegistryObject<Block> EMERALDS_BRICKS = REGISTRY.register("emeralds_bricks", () -> new EmeraldsBricksBlock());
+	public static final RegistryObject<Block> DIAMODS_BRICKS = REGISTRY.register("diamods_bricks", () -> new DiamodsBricksBlock());
+	public static final RegistryObject<Block> REDSTONE_BRICKS = REGISTRY.register("redstone_bricks", () -> new RedstoneBricksBlock());
+	public static final RegistryObject<Block> NETHERITE_BRICKS = REGISTRY.register("netherite_bricks", () -> new NetherriteBricksBlock());
+	public static final RegistryObject<Block> LAPIS_BRICKS = REGISTRY.register("lapis_bricks", () -> new LapisBricksBlock());
 
 	@Mod.EventBusSubscriber(bus = Mod.EventBusSubscriber.Bus.MOD, value = Dist.CLIENT)
 	public static class ClientSideHandler {

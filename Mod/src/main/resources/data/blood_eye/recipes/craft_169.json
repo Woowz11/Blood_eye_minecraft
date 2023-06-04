@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "blood_eye:lapis_bricks"
+    },
+    {
+      "item": "blood_eye:lapis_bricks"
+    }
+  ],
+  "result": {
+    "item": "minecraft:lapis_block",
+    "count": 1
+  }
+}
