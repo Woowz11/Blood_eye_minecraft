@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "blood_eye:dungee_forest",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 325784923,
+    "spacing": 20,
+    "separation": 8
+  }
+}

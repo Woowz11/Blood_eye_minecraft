@@ -6,11 +6,11 @@ import net.minecraft.world.level.Explosion;
 import net.minecraft.world.entity.Entity;
 
 public class PiratebombprocedureProcedure {
-	public static void execute(LevelAccessor world, double x, double y, double z, Entity entity) {
-		if (entity == null)
+	public static void execute(LevelAccessor world, double x, double y, double z, Entity immediatesourceentity) {
+		if (immediatesourceentity == null)
 			return;
-		if (!entity.level.isClientSide())
-			entity.discard();
+		if (!immediatesourceentity.level.isClientSide())
+			immediatesourceentity.discard();
 		if (world instanceof Level _level && !_level.isClientSide())
 			_level.explode(null, x, y, z, 4, Explosion.BlockInteraction.BREAK);
 	}

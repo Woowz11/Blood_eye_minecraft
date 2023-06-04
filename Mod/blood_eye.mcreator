@@ -5343,7 +5343,7 @@
         ],
         "dependencies": [
           {
-            "name": "entity",
+            "name": "immediatesourceentity",
             "type": "entity"
           },
           {
@@ -5488,7 +5488,7 @@
         ],
         "dependencies": [
           {
-            "name": "entity",
+            "name": "immediatesourceentity",
             "type": "entity"
           },
           {
@@ -5538,6 +5538,50 @@
           {
             "name": "entity",
             "type": "entity"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Sand",
+      "type": "particle",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sand",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/client/particle/SandParticle.java",
+          "src/main/resources/assets/blood_eye/particles/sand.json"
+        ]
+      }
+    },
+    {
+      "name": "DesertWeather",
+      "type": "procedure",
+      "sortid": 366,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "desert_weather",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/procedures/DesertWeatherProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
           }
         ]
       }

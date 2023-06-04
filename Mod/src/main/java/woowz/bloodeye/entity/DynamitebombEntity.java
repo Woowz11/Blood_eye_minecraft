@@ -69,7 +69,7 @@ public class DynamitebombEntity extends AbstractArrow implements ItemSupplier {
 	@Override
 	public void onHitEntity(EntityHitResult entityHitResult) {
 		super.onHitEntity(entityHitResult);
-		Dynomateprocedure2Procedure.execute(this.level, this.getX(), this.getY(), this.getZ(), entityHitResult.getEntity());
+		Dynomateprocedure2Procedure.execute(this.level, this.getX(), this.getY(), this.getZ(), this);
 	}
 
 	@Override

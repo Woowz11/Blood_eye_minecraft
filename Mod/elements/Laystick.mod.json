@@ -65,7 +65,7 @@
     },
     "colorOnMap": "AIR",
     "creativePickItem": {
-      "value": ""
+      "value": "Items.STICK"
     },
     "offsetType": "XZ",
     "aiPathNodeType": "DEFAULT",

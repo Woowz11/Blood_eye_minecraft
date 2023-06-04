@@ -13,6 +13,7 @@
  */
 package woowz.bloodeye;
 
+import woowz.bloodeye.init.BloodEyeModParticleTypes;
 import woowz.bloodeye.init.BloodEyeModItems;
 import woowz.bloodeye.init.BloodEyeModFeatures;
 import woowz.bloodeye.init.BloodEyeModEntities;
@@ -58,6 +59,8 @@ public class BloodEyeMod {
 		BloodEyeModEntities.REGISTRY.register(bus);
 
 		BloodEyeModFeatures.REGISTRY.register(bus);
+
+		BloodEyeModParticleTypes.REGISTRY.register(bus);
 
 	}
 
