@@ -8,7 +8,7 @@ import net.minecraft.world.food.FoodProperties;
 
 public class ScrambledeggItem extends Item {
 	public ScrambledeggItem() {
-		super(new Item.Properties().tab(CreativeModeTab.TAB_FOOD).stacksTo(64).rarity(Rarity.COMMON).food((new FoodProperties.Builder()).nutrition(3).saturationMod(6f)
+		super(new Item.Properties().tab(CreativeModeTab.TAB_FOOD).stacksTo(64).rarity(Rarity.COMMON).food((new FoodProperties.Builder()).nutrition(2).saturationMod(2.4f)
 
 				.build()));
 	}

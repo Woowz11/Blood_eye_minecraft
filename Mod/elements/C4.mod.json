@@ -44,7 +44,7 @@
     },
     "destroyTool": "Not specified",
     "customDrop": {
-      "value": "CUSTOM:C4"
+      "value": "Blocks.AIR"
     },
     "dropAmount": 1,
     "useLootTableForDrops": false,
@@ -121,7 +121,7 @@
       "name": "C4BlockDestroyedByPlayer"
     },
     "onDestroyedByExplosion": {
-      "name": "C4RedstoneOn"
+      "name": "C4destroybyexplosion"
     },
     "onRedstoneOn": {
       "name": "C4RedstoneOn"

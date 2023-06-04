@@ -77,24 +77,24 @@
     "jumpFactor": 1.0,
     "reactionToPushing": "NORMAL",
     "isNotColidable": true,
-    "isCustomSoundType": false,
+    "isCustomSoundType": true,
     "soundOnStep": {
       "value": "WOOD"
     },
     "breakSound": {
-      "value": ""
+      "value": "CUSTOM:pickup"
     },
     "fallSound": {
-      "value": ""
+      "value": "CUSTOM:null"
     },
     "hitSound": {
-      "value": ""
+      "value": "CUSTOM:null"
     },
     "placeSound": {
-      "value": ""
+      "value": "CUSTOM:pickup"
     },
     "stepSound": {
-      "value": ""
+      "value": "CUSTOM:null"
     },
     "luminance": 0,
     "unbreakable": false,

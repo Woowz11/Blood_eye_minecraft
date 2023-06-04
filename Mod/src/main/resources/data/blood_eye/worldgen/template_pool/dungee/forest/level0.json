@@ -57,15 +57,6 @@
       }
       },
     {
-      "weight": 70,
-      "element": {
-        "element_type": "minecraft:single_pool_element",
-        "projection": "rigid",
-        "location": "blood_eye:dungee_forest_level0_hall6",
-        "processors": "minecraft:empty"
-      }
-      },
-    {
       "weight": 60,
       "element": {
         "element_type": "minecraft:single_pool_element",

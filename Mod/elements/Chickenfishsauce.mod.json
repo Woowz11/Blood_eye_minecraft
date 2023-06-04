@@ -30,8 +30,8 @@
     "inventorySize": 9,
     "inventoryStackSize": 64,
     "isFood": true,
-    "nutritionalValue": 6,
-    "saturation": 4.0,
+    "nutritionalValue": 7,
+    "saturation": 3.5,
     "eatResultItem": {
       "value": "CUSTOM:Quartzplate"
     },

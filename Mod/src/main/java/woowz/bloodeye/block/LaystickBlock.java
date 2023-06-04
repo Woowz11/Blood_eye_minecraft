@@ -4,6 +4,8 @@ package woowz.bloodeye.block;
 import woowz.bloodeye.procedures.LaystickBlockAddedProcedure;
 import woowz.bloodeye.procedures.BottomFullProcedure;
 
+import net.minecraftforge.common.util.ForgeSoundType;
+
 import net.minecraft.world.phys.shapes.VoxelShape;
 import net.minecraft.world.phys.shapes.Shapes;
 import net.minecraft.world.phys.shapes.CollisionContext;
@@ -19,7 +21,6 @@ import net.minecraft.world.level.block.state.properties.BlockStateProperties;
 import net.minecraft.world.level.block.state.StateDefinition;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.BlockBehaviour;
-import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.SimpleWaterloggedBlock;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.Block;
@@ -31,6 +32,8 @@ import net.minecraft.world.item.context.BlockPlaceContext;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.entity.player.Player;
+import net.minecraft.sounds.SoundEvent;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.core.Direction;
 import net.minecraft.core.BlockPos;
 
@@ -41,7 +44,10 @@ public class LaystickBlock extends Block implements SimpleWaterloggedBlock {
 	public static final BooleanProperty WATERLOGGED = BlockStateProperties.WATERLOGGED;
 
 	public LaystickBlock() {
-		super(BlockBehaviour.Properties.of(Material.WOOD, MaterialColor.NONE).sound(SoundType.WOOD).instabreak().noCollission().noOcclusion().isRedstoneConductor((bs, br, bp) -> false).dynamicShape().offsetType(Block.OffsetType.XZ));
+		super(BlockBehaviour.Properties.of(Material.WOOD, MaterialColor.NONE)
+				.sound(new ForgeSoundType(1.0f, 1.0f, () -> new SoundEvent(new ResourceLocation("blood_eye:pickup")), () -> new SoundEvent(new ResourceLocation("blood_eye:null")), () -> new SoundEvent(new ResourceLocation("blood_eye:pickup")),
+						() -> new SoundEvent(new ResourceLocation("blood_eye:null")), () -> new SoundEvent(new ResourceLocation("blood_eye:null"))))
+				.instabreak().noCollission().noOcclusion().isRedstoneConductor((bs, br, bp) -> false).dynamicShape().offsetType(Block.OffsetType.XZ));
 		this.registerDefaultState(this.stateDefinition.any().setValue(WATERLOGGED, false));
 	}
 

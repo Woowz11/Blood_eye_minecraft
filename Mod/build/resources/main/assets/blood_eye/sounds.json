@@ -1,0 +1,65 @@
+{
+  "c4_activate": {
+    "category": "block",
+    "subtitle": "subtitles.c4_activate",
+    "sounds": [
+      {
+        "name": "blood_eye:c4",
+        "stream": false
+      }
+    ]
+  },
+  "null": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "blood_eye:null",
+        "stream": false
+      }
+    ]
+  },
+  "dynomite_drop": {
+    "category": "player",
+    "subtitle": "subtitles.dynomite_drop",
+    "sounds": [
+      {
+        "name": "blood_eye:dynomite_drop",
+        "stream": false
+      }
+    ]
+  },
+  "pickup": {
+    "category": "block",
+    "subtitle": "subtitles.pickup",
+    "sounds": [
+      {
+        "name": "blood_eye:pickup_1",
+        "stream": false
+      },
+      {
+        "name": "blood_eye:pickup_2",
+        "stream": false
+      },
+      {
+        "name": "blood_eye:pickup_3",
+        "stream": false
+      },
+      {
+        "name": "blood_eye:pickup_4",
+        "stream": false
+      },
+      {
+        "name": "blood_eye:pickup_5",
+        "stream": false
+      },
+      {
+        "name": "blood_eye:pickup_6",
+        "stream": false
+      },
+      {
+        "name": "blood_eye:pickup_7",
+        "stream": false
+      }
+    ]
+  }
+}

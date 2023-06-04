@@ -1,7 +1,7 @@
 
 package woowz.bloodeye.item.extension;
 
-import woowz.bloodeye.procedures.C4RedstoneOnProcedure;
+import woowz.bloodeye.procedures.C4ExplosionwithsoundProcedure;
 import woowz.bloodeye.init.BloodEyeModBlocks;
 
 import net.minecraftforge.fml.event.lifecycle.FMLCommonSetupEvent;
@@ -28,7 +28,7 @@ public class C4extensionItemExtension {
 				int y = blockSource.getPos().getY();
 				int z = blockSource.getPos().getZ();
 				boolean success = this.isSuccess();
-				C4RedstoneOnProcedure.execute(world, x, y, z);
+				C4ExplosionwithsoundProcedure.execute(world, x, y, z);
 				itemstack.shrink(1);
 				return itemstack;
 			}

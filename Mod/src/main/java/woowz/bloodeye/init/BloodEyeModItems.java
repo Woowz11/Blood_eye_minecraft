@@ -4,16 +4,19 @@
  */
 package woowz.bloodeye.init;
 
+import woowz.bloodeye.item.ScrambledeggsinpotatoItem;
 import woowz.bloodeye.item.ScrambledeggItem;
 import woowz.bloodeye.item.QuartzplateItem;
 import woowz.bloodeye.item.PirateBombItem;
 import woowz.bloodeye.item.DynamitebombItem;
 import woowz.bloodeye.item.CopperNuggetItem;
 import woowz.bloodeye.item.ChickenfishsauceItem;
+import woowz.bloodeye.item.CheeseItem;
 import woowz.bloodeye.item.CaramelItem;
 import woowz.bloodeye.item.CaramelGoldAppleItem;
 import woowz.bloodeye.item.CaramelEnchantedGoldenAppleItem;
 import woowz.bloodeye.item.CaramelAplleItem;
+import woowz.bloodeye.item.BananaItem;
 import woowz.bloodeye.BloodEyeMod;
 
 import net.minecraftforge.registries.RegistryObject;
@@ -78,6 +81,9 @@ public class BloodEyeModItems {
 	public static final RegistryObject<Item> PLATE = REGISTRY.register("plate", () -> new QuartzplateItem());
 	public static final RegistryObject<Item> DYNAMITE_BOMB = REGISTRY.register("dynamite_bomb", () -> new DynamitebombItem());
 	public static final RegistryObject<Item> CANNONBALL_BOMB = REGISTRY.register("cannonball_bomb", () -> new PirateBombItem());
+	public static final RegistryObject<Item> BAKED_POTATO_SCRAMBLED_EGG = REGISTRY.register("baked_potato_scrambled_egg", () -> new ScrambledeggsinpotatoItem());
+	public static final RegistryObject<Item> CHEESE = REGISTRY.register("cheese", () -> new CheeseItem());
+	public static final RegistryObject<Item> BANANA = REGISTRY.register("banana", () -> new BananaItem());
 
 	private static RegistryObject<Item> block(RegistryObject<Block> block, CreativeModeTab tab) {
 		return REGISTRY.register(block.getId().getPath(), () -> new BlockItem(block.get(), new Item.Properties().tab(tab)));

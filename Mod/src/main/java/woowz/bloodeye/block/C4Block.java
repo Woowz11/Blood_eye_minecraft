@@ -1,9 +1,9 @@
 
 package woowz.bloodeye.block;
 
+import woowz.bloodeye.procedures.C4destroybyexplosionProcedure;
 import woowz.bloodeye.procedures.C4RedstoneOnProcedure;
 import woowz.bloodeye.procedures.C4BlockDestroyedByPlayerProcedure;
-import woowz.bloodeye.init.BloodEyeModBlocks;
 
 import net.minecraft.world.level.storage.loot.LootContext;
 import net.minecraft.world.level.material.MaterialColor;
@@ -12,6 +12,7 @@ import net.minecraft.world.level.material.FluidState;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.Explosion;
@@ -38,7 +39,7 @@ public class C4Block extends Block {
 		List<ItemStack> dropsOriginal = super.getDrops(state, builder);
 		if (!dropsOriginal.isEmpty())
 			return dropsOriginal;
-		return Collections.singletonList(new ItemStack(BloodEyeModBlocks.C4.get()));
+		return Collections.singletonList(new ItemStack(Blocks.AIR));
 	}
 
 	@Override
@@ -59,6 +60,6 @@ public class C4Block extends Block {
 	@Override
 	public void wasExploded(Level world, BlockPos pos, Explosion e) {
 		super.wasExploded(world, pos, e);
-		C4RedstoneOnProcedure.execute(world, pos.getX(), pos.getY(), pos.getZ());
+		C4destroybyexplosionProcedure.execute(world, pos.getX(), pos.getY(), pos.getZ());
 	}
 }

@@ -2,9 +2,9 @@
   "_fv": 39,
   "_type": "rangeditem",
   "definition": {
-    "renderType": 1,
+    "renderType": 0,
     "texture": "dinomyte",
-    "customModelName": "item:default",
+    "customModelName": "Normal",
     "name": "Dynamite Bomb",
     "specialInfo": [],
     "creativeTab": {
@@ -17,7 +17,7 @@
     "shootConstantly": false,
     "usageCount": 0,
     "actionSound": {
-      "value": "entity.arrow.shoot"
+      "value": "CUSTOM:dynomite_drop"
     },
     "hasGlow": false,
     "animation": "spear",

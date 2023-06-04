@@ -13,6 +13,7 @@
  */
 package woowz.bloodeye;
 
+import woowz.bloodeye.init.BloodEyeModSounds;
 import woowz.bloodeye.init.BloodEyeModParticleTypes;
 import woowz.bloodeye.init.BloodEyeModItems;
 import woowz.bloodeye.init.BloodEyeModFeatures;
@@ -53,7 +54,7 @@ public class BloodEyeMod {
 		MinecraftForge.EVENT_BUS.register(this);
 
 		IEventBus bus = FMLJavaModLoadingContext.get().getModEventBus();
-
+		BloodEyeModSounds.REGISTRY.register(bus);
 		BloodEyeModBlocks.REGISTRY.register(bus);
 		BloodEyeModItems.REGISTRY.register(bus);
 		BloodEyeModEntities.REGISTRY.register(bus);

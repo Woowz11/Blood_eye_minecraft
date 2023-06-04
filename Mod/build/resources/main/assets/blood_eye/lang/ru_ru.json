@@ -1,5 +1,8 @@
 {
   "block.blood_eye.spruce_chair": "Еловый стул",
+  "item.blood_eye.baked_potato_scrambled_egg": "Scrambled Eggs in Potato",
+  "subtitles.c4_activate": "c4 Activation",
+  "subtitles.dynomite_drop": "Throw Dynamite",
   "block.blood_eye.dripstone_block_wet": "Влажный капельниковый блок",
   "block.blood_eye.mossy_bricks_wall": "Ограда из замшелых кирпичей",
   "item.blood_eye.caramel_apple": "Карамелизированное яблоко",
@@ -18,6 +21,7 @@
   "item.blood_eye.copper_nugget": "Кусочек меди",
   "item.blood_eye.caramel": "Карамель",
   "block.blood_eye.birch_chair": "Берёзовый стул",
+  "subtitles.null": "",
   "block.blood_eye.crimson_table": "Багровый стол",
   "block.blood_eye.sandstone_bricks_slab": "Плита из песчанных кирпичей",
   "block.blood_eye.birch_table": "Берёзовый стол",
@@ -27,6 +31,7 @@
   "block.blood_eye.dark_oak_chair": "Стул из тёмного дуба",
   "block.blood_eye.obsidian_bricks_wall": "Ограда из обсидиановых кирпичей",
   "block.blood_eye.c4": "С4",
+  "subtitles.pickup": "Interaction with the Item",
   "block.blood_eye.acacia_chair": "Акациевый стул",
   "block.blood_eye.gold_door": "Золотая дверь",
   "block.blood_eye.crimson_chair": "Багровый стул",
@@ -41,6 +46,7 @@
   "block.blood_eye.oak_chair": "Дубовый стул",
   "block.blood_eye.spruce_table": "Еловый стол",
   "block.blood_eye.warped_table": "Искажённый стол",
+  "item.blood_eye.cheese": "Cheese",
   "block.blood_eye.dark_oak_table": "Стол из тёмного дуба",
   "item.blood_eye.plate": "Тарелка",
   "block.blood_eye.poison_ivy": "Ядовитый плющ",
@@ -49,6 +55,7 @@
   "block.blood_eye.acacia_table": "Акациевый стол",
   "block.blood_eye.jungle_table": "Стол из тропического дерева",
   "entity.blood_eye.debug_entity": "Откладочная Сущность",
+  "item.blood_eye.banana": "Banana",
   "block.blood_eye.mossy_bricks": "Замшелые кирпичи",
   "block.blood_eye.leaning_stick": "Лежачая палка"
 }

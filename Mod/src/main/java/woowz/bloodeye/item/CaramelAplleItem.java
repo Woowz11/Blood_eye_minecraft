@@ -8,7 +8,7 @@ import net.minecraft.world.food.FoodProperties;
 
 public class CaramelAplleItem extends Item {
 	public CaramelAplleItem() {
-		super(new Item.Properties().tab(CreativeModeTab.TAB_FOOD).stacksTo(64).rarity(Rarity.COMMON).food((new FoodProperties.Builder()).nutrition(6).saturationMod(4f)
+		super(new Item.Properties().tab(CreativeModeTab.TAB_FOOD).stacksTo(64).rarity(Rarity.COMMON).food((new FoodProperties.Builder()).nutrition(6).saturationMod(2.4f)
 
 				.build()));
 	}

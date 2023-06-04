@@ -16,7 +16,7 @@ import net.minecraft.world.entity.LivingEntity;
 
 public class CaramelEnchantedGoldenAppleItem extends Item {
 	public CaramelEnchantedGoldenAppleItem() {
-		super(new Item.Properties().tab(CreativeModeTab.TAB_FOOD).stacksTo(64).rarity(Rarity.COMMON).food((new FoodProperties.Builder()).nutrition(6).saturationMod(4f)
+		super(new Item.Properties().tab(CreativeModeTab.TAB_FOOD).stacksTo(64).rarity(Rarity.COMMON).food((new FoodProperties.Builder()).nutrition(6).saturationMod(2.4f)
 
 				.build()));
 	}
