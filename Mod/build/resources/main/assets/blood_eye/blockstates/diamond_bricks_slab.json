@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "blood_eye:block/diamond_bricks_slab"
+    },
+    "type=top": {
+      "model": "blood_eye:block/diamond_bricks_slab_top"
+    },
+    "type=double": {
+      "model": "blood_eye:block/diamond_bricks_slab_full"
+    }
+  }
+}

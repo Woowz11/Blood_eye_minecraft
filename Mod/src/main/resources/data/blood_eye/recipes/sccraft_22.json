@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 2,
+  "ingredient": {
+    "item": "blood_eye:emerald_bricks"
+  },
+  "result": "blood_eye:emerald_bricks_slab"
+}

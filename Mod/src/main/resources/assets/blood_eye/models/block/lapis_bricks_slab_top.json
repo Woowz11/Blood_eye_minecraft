@@ -1,0 +1,9 @@
+{
+  "parent": "block/slab_top",
+  "textures": {
+    "bottom": "blood_eye:blocks/lapis_block_bricks",
+    "top": "blood_eye:blocks/lapis_block_bricks",
+    "side": "blood_eye:blocks/lapis_block_bricks"
+  },
+  "render_type": "solid"
+}

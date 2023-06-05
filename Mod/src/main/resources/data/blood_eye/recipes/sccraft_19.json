@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 1,
+  "ingredient": {
+    "item": "blood_eye:gold_bricks"
+  },
+  "result": "blood_eye:gold_bricks_stairs"
+}

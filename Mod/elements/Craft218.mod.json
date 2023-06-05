@@ -1,0 +1,46 @@
+{
+  "_fv": 39,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "recipeRetstackSize": 8,
+    "group": "",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      {
+        "value": "CUSTOM:LapisBricks"
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": "CUSTOM:LapisBricks"
+      },
+      {
+        "value": "CUSTOM:LapisBricks"
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": "CUSTOM:LapisBricks"
+      },
+      {
+        "value": "CUSTOM:LapisBricks"
+      },
+      {
+        "value": "CUSTOM:LapisBricks"
+      }
+    ],
+    "recipeReturnStack": {
+      "value": "CUSTOM:LapisBricksStairs"
+    },
+    "name": "craft_218",
+    "namespace": "mod"
+  }
+}

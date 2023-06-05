@@ -1,0 +1,9 @@
+{
+  "parent": "block/outer_stairs",
+  "textures": {
+    "bottom": "blood_eye:blocks/netherite_block_bricks",
+    "top": "blood_eye:blocks/netherite_block_bricks",
+    "side": "blood_eye:blocks/netherite_block_bricks"
+  },
+  "render_type": "solid"
+}

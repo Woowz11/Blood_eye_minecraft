@@ -27,20 +27,22 @@ public class DesertWeatherProcedure {
 	}
 
 	private static void execute(@Nullable Event event, LevelAccessor world, double x, double y, double z) {
-		if (world.getBiome(new BlockPos(x, y, z)).value().getBaseTemperature() * 100f >= 200) {
-			if (world.isClientSide()) {
-				if (world.canSeeSkyFromBelowWater(new BlockPos(x + 2, y, z + 2)) || world.canSeeSkyFromBelowWater(new BlockPos(x + 2, y, z + 1)) || world.canSeeSkyFromBelowWater(new BlockPos(x + 2, y, z))
-						|| world.canSeeSkyFromBelowWater(new BlockPos(x + 2, y, z - 1)) || world.canSeeSkyFromBelowWater(new BlockPos(x + 2, y, z - 2)) || world.canSeeSkyFromBelowWater(new BlockPos(x + 1, y, z + 2))
-						|| world.canSeeSkyFromBelowWater(new BlockPos(x + 1, y, z + 1)) || world.canSeeSkyFromBelowWater(new BlockPos(x + 1, y, z)) || world.canSeeSkyFromBelowWater(new BlockPos(x + 1, y, z - 1))
-						|| world.canSeeSkyFromBelowWater(new BlockPos(x + 1, y, z - 2)) || world.canSeeSkyFromBelowWater(new BlockPos(x, y, z + 2)) || world.canSeeSkyFromBelowWater(new BlockPos(x, y, z + 1))
-						|| world.canSeeSkyFromBelowWater(new BlockPos(x, y, z)) || world.canSeeSkyFromBelowWater(new BlockPos(x, y, z - 1)) || world.canSeeSkyFromBelowWater(new BlockPos(x, y, z - 2))
-						|| world.canSeeSkyFromBelowWater(new BlockPos(x - 1, y, z + 2)) || world.canSeeSkyFromBelowWater(new BlockPos(x - 1, y, z + 1)) || world.canSeeSkyFromBelowWater(new BlockPos(x - 1, y, z))
-						|| world.canSeeSkyFromBelowWater(new BlockPos(x - 1, y, z - 1)) || world.canSeeSkyFromBelowWater(new BlockPos(x - 1, y, z - 2)) || world.canSeeSkyFromBelowWater(new BlockPos(x - 2, y, z + 2))
-						|| world.canSeeSkyFromBelowWater(new BlockPos(x - 2, y, z + 1)) || world.canSeeSkyFromBelowWater(new BlockPos(x - 2, y, z)) || world.canSeeSkyFromBelowWater(new BlockPos(x - 2, y, z - 1))
-						|| world.canSeeSkyFromBelowWater(new BlockPos(x - 2, y, z - 2))) {
-					for (int index0 = 0; index0 < (int) (48); index0++) {
-						world.addParticle((SimpleParticleType) (BloodEyeModParticleTypes.SAND.get()), (x + GetRandomWithMinusProcedure.execute() * 5), (y + GetRandomWithMinusProcedure.execute() * 5), (z + GetRandomWithMinusProcedure.execute() * 5),
-								GetRandomWithMinusProcedure.execute(), GetRandomWithMinusProcedure.execute(), GetRandomWithMinusProcedure.execute());
+		if (world.getLevelData().isRaining()) {
+			if (world.getBiome(new BlockPos(x, y, z)).value().getBaseTemperature() * 100f >= 200) {
+				if (world.isClientSide()) {
+					if (world.canSeeSkyFromBelowWater(new BlockPos(x + 2, y, z + 2)) || world.canSeeSkyFromBelowWater(new BlockPos(x + 2, y, z + 1)) || world.canSeeSkyFromBelowWater(new BlockPos(x + 2, y, z))
+							|| world.canSeeSkyFromBelowWater(new BlockPos(x + 2, y, z - 1)) || world.canSeeSkyFromBelowWater(new BlockPos(x + 2, y, z - 2)) || world.canSeeSkyFromBelowWater(new BlockPos(x + 1, y, z + 2))
+							|| world.canSeeSkyFromBelowWater(new BlockPos(x + 1, y, z + 1)) || world.canSeeSkyFromBelowWater(new BlockPos(x + 1, y, z)) || world.canSeeSkyFromBelowWater(new BlockPos(x + 1, y, z - 1))
+							|| world.canSeeSkyFromBelowWater(new BlockPos(x + 1, y, z - 2)) || world.canSeeSkyFromBelowWater(new BlockPos(x, y, z + 2)) || world.canSeeSkyFromBelowWater(new BlockPos(x, y, z + 1))
+							|| world.canSeeSkyFromBelowWater(new BlockPos(x, y, z)) || world.canSeeSkyFromBelowWater(new BlockPos(x, y, z - 1)) || world.canSeeSkyFromBelowWater(new BlockPos(x, y, z - 2))
+							|| world.canSeeSkyFromBelowWater(new BlockPos(x - 1, y, z + 2)) || world.canSeeSkyFromBelowWater(new BlockPos(x - 1, y, z + 1)) || world.canSeeSkyFromBelowWater(new BlockPos(x - 1, y, z))
+							|| world.canSeeSkyFromBelowWater(new BlockPos(x - 1, y, z - 1)) || world.canSeeSkyFromBelowWater(new BlockPos(x - 1, y, z - 2)) || world.canSeeSkyFromBelowWater(new BlockPos(x - 2, y, z + 2))
+							|| world.canSeeSkyFromBelowWater(new BlockPos(x - 2, y, z + 1)) || world.canSeeSkyFromBelowWater(new BlockPos(x - 2, y, z)) || world.canSeeSkyFromBelowWater(new BlockPos(x - 2, y, z - 1))
+							|| world.canSeeSkyFromBelowWater(new BlockPos(x - 2, y, z - 2))) {
+						for (int index0 = 0; index0 < (int) (48); index0++) {
+							world.addParticle((SimpleParticleType) (BloodEyeModParticleTypes.SAND.get()), (x + GetRandomWithMinusProcedure.execute() * 5), (y + GetRandomWithMinusProcedure.execute() * 5),
+									(z + GetRandomWithMinusProcedure.execute() * 5), GetRandomWithMinusProcedure.execute(), GetRandomWithMinusProcedure.execute(), GetRandomWithMinusProcedure.execute());
+						}
 					}
 				}
 			}

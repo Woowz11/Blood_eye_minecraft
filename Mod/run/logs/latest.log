@@ -1,216 +1,137 @@
-[04Jun2023 23:01:25.537] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeclientuserdev, --version, MOD_DEV, --assetIndex, 1.19, --assetsDir, C:\Users\woowz11\.mcreator\gradle\caches\forge_gradle\assets, --gameDir, ., --fml.forgeVersion, 43.2.0, --fml.mcVersion, 1.19.2, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20220805.130853]
-[04Jun2023 23:01:25.545] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher 10.0.8+10.0.8+main.0ef7e830 starting: java version 17.0.5 by Eclipse Adoptium; OS Windows 10 arch amd64 version 10.0
-[04Jun2023 23:01:25.853] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.5 Source=union:/C:/Users/woowz11/.mcreator/gradle/caches/modules-2/files-2.1/org.spongepowered/mixin/0.8.5/9d1c0c3a304ae6697ecd477218fa61b850bf57fc/mixin-0.8.5.jar%23126!/ Service=ModLauncher Env=CLIENT
-[04Jun2023 23:01:26.528] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\woowz11\.mcreator\gradle\caches\modules-2\files-2.1\net.minecraftforge\javafmllanguage\1.19.2-43.2.0\5713dfd49576886a7ffc353f14f067ad42369592\javafmllanguage-1.19.2-43.2.0.jar is missing mods.toml file
-[04Jun2023 23:01:26.535] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\woowz11\.mcreator\gradle\caches\modules-2\files-2.1\net.minecraftforge\lowcodelanguage\1.19.2-43.2.0\51c88985dd125457fb8b6c2c58a4f3b9349a6b57\lowcodelanguage-1.19.2-43.2.0.jar is missing mods.toml file
-[04Jun2023 23:01:26.543] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\woowz11\.mcreator\gradle\caches\modules-2\files-2.1\net.minecraftforge\mclanguage\1.19.2-43.2.0\f4fa83ef8129c7f7cc5847fbafb07f7ae86c1bb\mclanguage-1.19.2-43.2.0.jar is missing mods.toml file
-[04Jun2023 23:01:26.550] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\woowz11\.mcreator\gradle\caches\modules-2\files-2.1\net.minecraftforge\fmlcore\1.19.2-43.2.0\d4dcb5b809b7f035ac22b058941cf81f84451545\fmlcore-1.19.2-43.2.0.jar is missing mods.toml file
-[04Jun2023 23:01:26.705] [main/INFO] [net.minecraftforge.fml.loading.moddiscovery.JarInJarDependencyLocator/]: No dependencies to load found. Skipping!
-[04Jun2023 23:01:29.174] [main/INFO] [cpw.mods.modlauncher.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgeclientuserdev' with arguments [--version, MOD_DEV, --gameDir, ., --assetsDir, C:\Users\woowz11\.mcreator\gradle\caches\forge_gradle\assets, --assetIndex, 1.19]
-[04Jun2023 23:01:36.320] [pool-3-thread-1/INFO] [net.minecraft.util.datafix.DataFixers/]: Building unoptimized datafixer
-[04Jun2023 23:01:39.187] [Render thread/WARN] [net.minecraft.server.packs.VanillaPackResources/]: Assets URL 'union:/C:/Users/woowz11/.mcreator/gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.19.2-43.2.0_mapped_official_1.19.2/forge-1.19.2-43.2.0_mapped_official_1.19.2-recomp.jar%23188!/assets/.mcassetsroot' uses unexpected schema
-[04Jun2023 23:01:39.188] [Render thread/WARN] [net.minecraft.server.packs.VanillaPackResources/]: Assets URL 'union:/C:/Users/woowz11/.mcreator/gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.19.2-43.2.0_mapped_official_1.19.2/forge-1.19.2-43.2.0_mapped_official_1.19.2-recomp.jar%23188!/data/.mcassetsroot' uses unexpected schema
-[04Jun2023 23:01:39.209] [Render thread/INFO] [com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService/]: Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', servicesHost='https://api.minecraftservices.com', name='PROD'
-[04Jun2023 23:01:39.216] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Setting user: Dev
-[04Jun2023 23:01:39.401] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Backend library: LWJGL version 3.3.1 build 7
-[04Jun2023 23:01:40.866] [modloading-worker-0/INFO] [net.minecraftforge.common.ForgeMod/FORGEMOD]: Forge mod loading, version 43.2.0, for MC 1.19.2 with MCP 20220805.130853
-[04Jun2023 23:01:40.869] [modloading-worker-0/INFO] [net.minecraftforge.common.MinecraftForge/FORGE]: MinecraftForge v43.2.0 Initialized
-[04Jun2023 23:01:42.378] [Render thread/INFO] [net.minecraftforge.gametest.ForgeGameTestHooks/]: Enabled Gametest Namespaces: []
-[04Jun2023 23:01:42.777] [Render thread/INFO] [net.minecraft.server.packs.resources.ReloadableResourceManager/]: Reloading ResourceManager: Default, Mod Resources
-[04Jun2023 23:01:43.637] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [forge] Starting version check at https://files.minecraftforge.net/net/minecraftforge/forge/promotions_slim.json
-[04Jun2023 23:01:44.586] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [forge] Found status: UP_TO_DATE Current: 43.2.0 Target: null
-[04Jun2023 23:01:58.015] [Worker-Main-6/WARN] [net.minecraft.client.renderer.texture.TextureAtlas/]: Texture blood_eye:blocks/null with size 2x2 limits mip level from 2 to 1
-[04Jun2023 23:02:02.248] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: minecraft:item.goat_horn.play
-[04Jun2023 23:02:02.249] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: minecraft:entity.goat.screaming.horn_break
-[04Jun2023 23:02:02.401] [Render thread/INFO] [com.mojang.blaze3d.audio.Library/]: OpenAL initialized on device OpenAL Soft on Динамики (High Definition Audio Device)
-[04Jun2023 23:02:02.403] [Render thread/INFO] [net.minecraft.client.sounds.SoundEngine/SOUNDS]: Sound engine started
-[04Jun2023 23:02:02.689] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 1024x512x2 minecraft:textures/atlas/blocks.png-atlas
-[04Jun2023 23:02:02.701] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x128x2 minecraft:textures/atlas/signs.png-atlas
-[04Jun2023 23:02:02.702] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x512x2 minecraft:textures/atlas/banner_patterns.png-atlas
-[04Jun2023 23:02:02.703] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x512x2 minecraft:textures/atlas/shield_patterns.png-atlas
-[04Jun2023 23:02:02.704] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x256x2 minecraft:textures/atlas/chest.png-atlas
-[04Jun2023 23:02:02.706] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x2 minecraft:textures/atlas/beds.png-atlas
-[04Jun2023 23:02:02.706] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x2 minecraft:textures/atlas/shulker_boxes.png-atlas
-[04Jun2023 23:02:04.050] [Render thread/WARN] [net.minecraft.client.renderer.ShaderInstance/]: Shader rendertype_entity_translucent_emissive could not find sampler named Sampler2 in the specified shader program.
-[04Jun2023 23:02:04.473] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x256x0 minecraft:textures/atlas/particles.png-atlas
-[04Jun2023 23:02:04.474] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x256x0 minecraft:textures/atlas/paintings.png-atlas
-[04Jun2023 23:02:04.475] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 128x128x0 minecraft:textures/atlas/mob_effects.png-atlas
-[04Jun2023 23:02:05.323] [Realms Notification Availability checker #1/INFO] [com.mojang.realmsclient.client.RealmsClient/]: Could not authorize you against Realms server: Invalid session id
-[04Jun2023 23:02:36.192] [Render thread/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Loaded 7 recipes
-[04Jun2023 23:02:38.094] [Render thread/INFO] [net.minecraft.advancements.AdvancementList/]: Loaded 1179 advancements
-[04Jun2023 23:02:39.324] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Starting integrated minecraft server version 1.19.2
-[04Jun2023 23:02:39.325] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Generating keypair
-[04Jun2023 23:02:39.970] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Preparing start region for dimension minecraft:overworld
-[04Jun2023 23:02:45.715] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 0%
-[04Jun2023 23:02:45.719] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 0%
-[04Jun2023 23:02:45.719] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 0%
-[04Jun2023 23:02:45.783] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 0%
-[04Jun2023 23:02:45.783] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 0%
-[04Jun2023 23:02:45.783] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 0%
-[04Jun2023 23:02:45.783] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 0%
-[04Jun2023 23:02:45.784] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 0%
-[04Jun2023 23:02:45.784] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 0%
-[04Jun2023 23:02:45.784] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 0%
-[04Jun2023 23:02:45.784] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 0%
-[04Jun2023 23:02:45.784] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 0%
-[04Jun2023 23:02:46.039] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 0%
-[04Jun2023 23:02:46.495] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 0%
-[04Jun2023 23:02:47.034] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 0%
-[04Jun2023 23:02:47.628] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 0%
-[04Jun2023 23:02:48.329] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 1%
-[04Jun2023 23:02:49.042] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 1%
-[04Jun2023 23:02:49.091] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 1%
-[04Jun2023 23:02:49.895] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 1%
-[04Jun2023 23:02:50.034] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 1%
-[04Jun2023 23:02:50.807] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 1%
-[04Jun2023 23:02:52.139] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 1%
-[04Jun2023 23:02:52.139] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 1%
-[04Jun2023 23:02:52.139] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 1%
-[04Jun2023 23:02:53.007] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 1%
-[04Jun2023 23:02:53.007] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 1%
-[04Jun2023 23:02:53.900] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 2%
-[04Jun2023 23:02:54.301] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 2%
-[04Jun2023 23:02:54.864] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 2%
-[04Jun2023 23:02:55.540] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 2%
-[04Jun2023 23:02:55.540] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 2%
-[04Jun2023 23:02:56.001] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 2%
-[04Jun2023 23:02:56.511] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 2%
-[04Jun2023 23:02:57.152] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 2%
-[04Jun2023 23:02:57.509] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 2%
-[04Jun2023 23:02:58.024] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 2%
-[04Jun2023 23:02:58.798] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 3%
-[04Jun2023 23:02:59.220] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 3%
-[04Jun2023 23:02:59.536] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 4%
-[04Jun2023 23:03:00.133] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 5%
-[04Jun2023 23:03:00.483] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 7%
-[04Jun2023 23:03:01.024] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 9%
-[04Jun2023 23:03:01.513] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 16%
-[04Jun2023 23:03:02.014] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 31%
-[04Jun2023 23:03:02.534] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 51%
-[04Jun2023 23:03:03.025] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 88%
-[04Jun2023 23:03:03.134] [Server thread/INFO] [net.minecraftforge.server.permission.PermissionAPI/]: Successfully initialized permission handler forge:default_handler
-[04Jun2023 23:03:03.151] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Time elapsed: 23169 ms
-[04Jun2023 23:03:03.600] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Changing view distance to 5, from 10
-[04Jun2023 23:03:03.609] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Changing simulation distance to 12, from 0
-[04Jun2023 23:03:03.926] [Render thread/WARN] [io.netty.util.internal.SystemPropertyUtil/]: Unable to parse the boolean system property 'java.net.preferIPv6Addresses':system - using the default value: false
-[04Jun2023 23:03:04.843] [Netty Local Client IO #0/INFO] [net.minecraftforge.network.NetworkHooks/]: Connected to a modded server.
-[04Jun2023 23:03:04.987] [Server thread/INFO] [net.minecraftforge.common.AdvancementLoadFix/]: Using new advancement loading for net.minecraft.server.PlayerAdvancements@27a56c86
-[04Jun2023 23:03:05.024] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: Dev[local:E:0fb48c87] logged in with entity id 69 at (-3882.0290745148136, 63.0, 38543.7993929331)
-[04Jun2023 23:03:05.204] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Dev присоединился к игре
-[04Jun2023 23:03:07.297] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2411ms or 48 ticks behind
-[04Jun2023 23:03:07.460] [Render thread/INFO] [net.minecraft.advancements.AdvancementList/]: Loaded 93 advancements
-[04Jun2023 23:03:19.818] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: Установлено время: 0]
-[04Jun2023 23:03:19.827] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Установлено время: 0
-[04Jun2023 23:03:32.548] [Render thread/INFO] [net.minecraft.advancements.AdvancementList/]: Loaded 110 advancements
-[04Jun2023 23:03:49.832] [Render thread/INFO] [net.minecraft.advancements.AdvancementList/]: Loaded 111 advancements
-[04Jun2023 23:03:52.154] [Render thread/INFO] [net.minecraft.advancements.AdvancementList/]: Loaded 112 advancements
-[04Jun2023 23:04:22.437] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Saving and pausing game...
-[04Jun2023 23:04:22.459] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Новый мир]'/minecraft:overworld
-[04Jun2023 23:04:22.491] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Новый мир]'/minecraft:the_nether
-[04Jun2023 23:04:22.493] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Новый мир]'/minecraft:the_end
-[04Jun2023 23:12:02.563] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: Выдано 1 [Лежачая палка] игроку Dev]
-[04Jun2023 23:12:02.566] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Выдано 1 [Лежачая палка] игроку Dev
-[04Jun2023 23:12:12.787] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Saving and pausing game...
-[04Jun2023 23:12:12.835] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Новый мир]'/minecraft:overworld
-[04Jun2023 23:12:12.850] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Новый мир]'/minecraft:the_nether
-[04Jun2023 23:12:12.905] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Новый мир]'/minecraft:the_end
-[04Jun2023 23:13:02.645] [Render thread/INFO] [net.minecraft.advancements.AdvancementList/]: Loaded 113 advancements
-[04Jun2023 23:13:08.161] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: Установлена ясная погода]
-[04Jun2023 23:13:08.162] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Установлена ясная погода
-[04Jun2023 23:13:15.014] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 3178ms or 63 ticks behind
-[04Jun2023 23:13:15.015] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Ближайшее строение типа minecraft:desert находится по координатам [-2128, 72, 40343] (в 2444 блоках отсюда)
-[04Jun2023 23:13:26.624] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: Dev телепортирован в точку -2127.500000, 72.000000, 40343.500000]
-[04Jun2023 23:13:26.625] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Dev телепортирован в точку -2127.500000, 72.000000, 40343.500000
-[04Jun2023 23:13:27.533] [Render thread/INFO] [net.minecraft.advancements.AdvancementList/]: Loaded 113 advancements
-[04Jun2023 23:14:06.036] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Saving and pausing game...
-[04Jun2023 23:14:06.056] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Новый мир]'/minecraft:overworld
-[04Jun2023 23:14:06.072] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Новый мир]'/minecraft:the_nether
-[04Jun2023 23:14:06.074] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Новый мир]'/minecraft:the_end
-[04Jun2023 23:15:11.911] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: Установлена грозовая погода]
-[04Jun2023 23:15:11.912] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Установлена грозовая погода
-[04Jun2023 23:15:31.137] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Saving and pausing game...
-[04Jun2023 23:15:31.171] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Новый мир]'/minecraft:overworld
-[04Jun2023 23:15:31.183] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Новый мир]'/minecraft:the_nether
-[04Jun2023 23:15:31.185] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Новый мир]'/minecraft:the_end
-[04Jun2023 23:16:15.386] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Saving and pausing game...
-[04Jun2023 23:16:15.403] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Новый мир]'/minecraft:overworld
-[04Jun2023 23:16:15.414] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Новый мир]'/minecraft:the_nether
-[04Jun2023 23:16:15.415] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Новый мир]'/minecraft:the_end
-[04Jun2023 23:20:50.637] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Saving and pausing game...
-[04Jun2023 23:20:50.703] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Новый мир]'/minecraft:overworld
-[04Jun2023 23:20:50.715] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Новый мир]'/minecraft:the_nether
-[04Jun2023 23:20:50.717] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Новый мир]'/minecraft:the_end
-[04Jun2023 23:21:10.738] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Ближайшее строение типа minecraft:village_desert находится по координатам [-2144, ~, 40432] (в 140 блоках отсюда)
-[04Jun2023 23:21:12.409] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: Dev телепортирован в точку -2143.500000, 79.000000, 40432.500000]
-[04Jun2023 23:21:12.410] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Dev телепортирован в точку -2143.500000, 79.000000, 40432.500000
-[04Jun2023 23:21:40.537] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Saving and pausing game...
-[04Jun2023 23:21:40.565] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Новый мир]'/minecraft:overworld
-[04Jun2023 23:21:40.576] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Новый мир]'/minecraft:the_nether
-[04Jun2023 23:21:40.578] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Новый мир]'/minecraft:the_end
-[04Jun2023 23:23:42.136] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Saving and pausing game...
-[04Jun2023 23:23:42.153] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Новый мир]'/minecraft:overworld
-[04Jun2023 23:23:42.162] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Новый мир]'/minecraft:the_nether
-[04Jun2023 23:23:42.164] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Новый мир]'/minecraft:the_end
-[04Jun2023 23:24:09.196] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/SOUNDS]: Unable to play empty soundEvent: minecraft:entity.puffer_fish.ambient
-[04Jun2023 23:24:21.036] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Saving and pausing game...
-[04Jun2023 23:24:21.052] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Новый мир]'/minecraft:overworld
-[04Jun2023 23:24:21.062] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Новый мир]'/minecraft:the_nether
-[04Jun2023 23:24:21.064] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Новый мир]'/minecraft:the_end
-[04Jun2023 23:24:39.137] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Saving and pausing game...
-[04Jun2023 23:24:39.175] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Новый мир]'/minecraft:overworld
-[04Jun2023 23:24:39.185] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Новый мир]'/minecraft:the_nether
-[04Jun2023 23:24:39.187] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Новый мир]'/minecraft:the_end
-[04Jun2023 23:24:58.036] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Saving and pausing game...
-[04Jun2023 23:24:58.111] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Новый мир]'/minecraft:overworld
-[04Jun2023 23:24:58.121] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Новый мир]'/minecraft:the_nether
-[04Jun2023 23:24:58.122] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Новый мир]'/minecraft:the_end
-[04Jun2023 23:25:33.050] [Render thread/INFO] [net.minecraft.advancements.AdvancementList/]: Loaded 119 advancements
-[04Jun2023 23:25:45.538] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Saving and pausing game...
-[04Jun2023 23:25:45.554] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Новый мир]'/minecraft:overworld
-[04Jun2023 23:25:45.564] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Новый мир]'/minecraft:the_nether
-[04Jun2023 23:25:45.566] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Новый мир]'/minecraft:the_end
-[04Jun2023 23:27:27.367] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Отладка]: Хитбоксы: вкл.
-[04Jun2023 23:27:28.083] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Отладка]: Хитбоксы: выкл.
-[04Jun2023 23:27:28.472] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: Ваш режим игры изменён на Режим наблюдателя]
-[04Jun2023 23:27:28.485] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Ваш режим игры изменён на Режим наблюдателя
-[04Jun2023 23:27:33.297] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: Ваш режим игры изменён на Творческий режим]
-[04Jun2023 23:27:33.297] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Ваш режим игры изменён на Творческий режим
-[04Jun2023 23:28:08.004] [Render thread/INFO] [net.minecraft.advancements.AdvancementList/]: Loaded 135 advancements
-[04Jun2023 23:28:08.167] [Render thread/INFO] [net.minecraft.advancements.AdvancementList/]: Loaded 153 advancements
-[04Jun2023 23:28:22.862] [Render thread/INFO] [net.minecraft.advancements.AdvancementList/]: Loaded 154 advancements
-[04Jun2023 23:28:31.298] [Render thread/INFO] [net.minecraft.advancements.AdvancementList/]: Loaded 157 advancements
-[04Jun2023 23:28:34.611] [Render thread/INFO] [net.minecraft.advancements.AdvancementList/]: Loaded 158 advancements
-[04Jun2023 23:28:34.799] [Render thread/INFO] [net.minecraft.advancements.AdvancementList/]: Loaded 162 advancements
-[04Jun2023 23:28:38.009] [Server thread/INFO] [net.minecraft.world.entity.npc.Villager/]: Villager Villager['Крестьянин'/1749, l='ServerLevel[Новый мир]', x=-2162.61, y=59.00, z=40401.88] died, message: 'Крестьянин был взорван Кадавр'
-[04Jun2023 23:28:38.016] [Render thread/INFO] [net.minecraft.world.entity.npc.Villager/]: Villager Villager['Крестьянин'/1749, l='ClientLevel', x=-2162.72, y=59.00, z=40401.37] died, message: 'Крестьянин умер'
-[04Jun2023 23:28:41.953] [Server thread/INFO] [net.minecraft.world.entity.npc.Villager/]: Villager Villager['Фермер'/1090, l='ServerLevel[Новый мир]', x=-2172.12, y=63.00, z=40401.73] died, message: 'Фермер был взорван Dev'
-[04Jun2023 23:28:42.003] [Render thread/INFO] [net.minecraft.world.entity.npc.Villager/]: Villager Villager['Фермер'/1090, l='ClientLevel', x=-2172.01, y=63.00, z=40401.96] died, message: 'Фермер умер'
-[04Jun2023 23:28:52.653] [Server thread/INFO] [net.minecraft.world.entity.npc.Villager/]: Villager Villager['Фермер'/1750, l='ServerLevel[Новый мир]', x=-2172.50, y=63.00, z=40423.38] died, message: 'Фермер был взорван Кадавр'
-[04Jun2023 23:28:52.658] [Render thread/INFO] [net.minecraft.world.entity.npc.Villager/]: Villager Villager['Фермер'/1750, l='ClientLevel', x=-2172.55, y=63.00, z=40424.28] died, message: 'Фермер умер'
-[04Jun2023 23:28:56.847] [Render thread/INFO] [net.minecraft.advancements.AdvancementList/]: Loaded 162 advancements
-[04Jun2023 23:29:10.847] [Render thread/INFO] [net.minecraft.advancements.AdvancementList/]: Loaded 162 advancements
-[04Jun2023 23:29:12.801] [Render thread/INFO] [net.minecraft.advancements.AdvancementList/]: Loaded 164 advancements
-[04Jun2023 23:29:19.631] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: Установлено время: 0]
-[04Jun2023 23:29:19.632] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Установлено время: 0
-[04Jun2023 23:29:25.678] [Server thread/INFO] [net.minecraft.world.entity.npc.Villager/]: Villager Villager['Фермер'/2253, l='ServerLevel[Новый мир]', x=-2181.45, y=68.25, z=40416.26] died, message: 'Фермер был пронзён Утопленник'
-[04Jun2023 23:29:38.003] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/SOUNDS]: Unable to play empty soundEvent: minecraft:entity.salmon.ambient
-[04Jun2023 23:29:41.248] [Server thread/INFO] [net.minecraft.world.entity.npc.Villager/]: Villager Villager['Фермер'/2144, l='ServerLevel[Новый мир]', x=-2172.35, y=67.00, z=40438.87] died, message: 'Фермер был пронзён Утопленник'
-[04Jun2023 23:29:41.253] [Render thread/INFO] [net.minecraft.world.entity.npc.Villager/]: Villager Villager['Фермер'/2144, l='ClientLevel', x=-2172.42, y=67.25, z=40438.74] died, message: 'Фермер умер'
-[04Jun2023 23:29:50.591] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Saving and pausing game...
-[04Jun2023 23:29:50.671] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Новый мир]'/minecraft:overworld
-[04Jun2023 23:29:50.684] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Новый мир]'/minecraft:the_nether
-[04Jun2023 23:29:50.687] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Новый мир]'/minecraft:the_end
-[04Jun2023 23:29:52.854] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Stopping!
-[04Jun2023 23:29:53.378] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Dev lost connection: Отключение
-[04Jun2023 23:29:53.378] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Dev покинул игру
-[04Jun2023 23:29:53.418] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Stopping singleplayer server as player logged out
-[04Jun2023 23:29:53.452] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Stopping server
-[04Jun2023 23:29:53.454] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving players
-[04Jun2023 23:29:53.454] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving worlds
-[04Jun2023 23:29:55.939] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Новый мир]'/minecraft:overworld
-[04Jun2023 23:30:01.361] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Новый мир]'/minecraft:the_nether
-[04Jun2023 23:30:01.363] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Новый мир]'/minecraft:the_end
-[04Jun2023 23:30:01.395] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (Новый мир (1)): All chunks are saved
-[04Jun2023 23:30:01.395] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
-[04Jun2023 23:30:01.395] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
-[04Jun2023 23:30:01.395] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage: All dimensions are saved
+[05Jun2023 00:40:03.055] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeclientuserdev, --version, MOD_DEV, --assetIndex, 1.19, --assetsDir, C:\Users\woowz11\.mcreator\gradle\caches\forge_gradle\assets, --gameDir, ., --fml.forgeVersion, 43.2.0, --fml.mcVersion, 1.19.2, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20220805.130853]
+[05Jun2023 00:40:03.082] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher 10.0.8+10.0.8+main.0ef7e830 starting: java version 17.0.5 by Eclipse Adoptium; OS Windows 10 arch amd64 version 10.0
+[05Jun2023 00:40:03.481] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.5 Source=union:/C:/Users/woowz11/.mcreator/gradle/caches/modules-2/files-2.1/org.spongepowered/mixin/0.8.5/9d1c0c3a304ae6697ecd477218fa61b850bf57fc/mixin-0.8.5.jar%23126!/ Service=ModLauncher Env=CLIENT
+[05Jun2023 00:40:04.339] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\woowz11\.mcreator\gradle\caches\modules-2\files-2.1\net.minecraftforge\javafmllanguage\1.19.2-43.2.0\5713dfd49576886a7ffc353f14f067ad42369592\javafmllanguage-1.19.2-43.2.0.jar is missing mods.toml file
+[05Jun2023 00:40:04.346] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\woowz11\.mcreator\gradle\caches\modules-2\files-2.1\net.minecraftforge\lowcodelanguage\1.19.2-43.2.0\51c88985dd125457fb8b6c2c58a4f3b9349a6b57\lowcodelanguage-1.19.2-43.2.0.jar is missing mods.toml file
+[05Jun2023 00:40:04.353] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\woowz11\.mcreator\gradle\caches\modules-2\files-2.1\net.minecraftforge\mclanguage\1.19.2-43.2.0\f4fa83ef8129c7f7cc5847fbafb07f7ae86c1bb\mclanguage-1.19.2-43.2.0.jar is missing mods.toml file
+[05Jun2023 00:40:04.360] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\woowz11\.mcreator\gradle\caches\modules-2\files-2.1\net.minecraftforge\fmlcore\1.19.2-43.2.0\d4dcb5b809b7f035ac22b058941cf81f84451545\fmlcore-1.19.2-43.2.0.jar is missing mods.toml file
+[05Jun2023 00:40:04.602] [main/INFO] [net.minecraftforge.fml.loading.moddiscovery.JarInJarDependencyLocator/]: No dependencies to load found. Skipping!
+[05Jun2023 00:40:06.944] [main/INFO] [cpw.mods.modlauncher.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgeclientuserdev' with arguments [--version, MOD_DEV, --gameDir, ., --assetsDir, C:\Users\woowz11\.mcreator\gradle\caches\forge_gradle\assets, --assetIndex, 1.19]
+[05Jun2023 00:40:26.863] [pool-3-thread-1/INFO] [net.minecraft.util.datafix.DataFixers/]: Building unoptimized datafixer
+[05Jun2023 00:40:29.510] [Render thread/WARN] [net.minecraft.server.packs.VanillaPackResources/]: Assets URL 'union:/C:/Users/woowz11/.mcreator/gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.19.2-43.2.0_mapped_official_1.19.2/forge-1.19.2-43.2.0_mapped_official_1.19.2-recomp.jar%23188!/assets/.mcassetsroot' uses unexpected schema
+[05Jun2023 00:40:29.510] [Render thread/WARN] [net.minecraft.server.packs.VanillaPackResources/]: Assets URL 'union:/C:/Users/woowz11/.mcreator/gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.19.2-43.2.0_mapped_official_1.19.2/forge-1.19.2-43.2.0_mapped_official_1.19.2-recomp.jar%23188!/data/.mcassetsroot' uses unexpected schema
+[05Jun2023 00:40:29.534] [Render thread/INFO] [com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService/]: Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', servicesHost='https://api.minecraftservices.com', name='PROD'
+[05Jun2023 00:40:29.540] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Setting user: Dev
+[05Jun2023 00:40:29.757] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Backend library: LWJGL version 3.3.1 build 7
+[05Jun2023 00:40:33.882] [modloading-worker-0/INFO] [net.minecraftforge.common.ForgeMod/FORGEMOD]: Forge mod loading, version 43.2.0, for MC 1.19.2 with MCP 20220805.130853
+[05Jun2023 00:40:33.884] [modloading-worker-0/INFO] [net.minecraftforge.common.MinecraftForge/FORGE]: MinecraftForge v43.2.0 Initialized
+[05Jun2023 00:40:35.395] [Render thread/INFO] [net.minecraftforge.gametest.ForgeGameTestHooks/]: Enabled Gametest Namespaces: []
+[05Jun2023 00:40:35.918] [Render thread/INFO] [net.minecraft.server.packs.resources.ReloadableResourceManager/]: Reloading ResourceManager: Default, Mod Resources
+[05Jun2023 00:40:37.015] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [forge] Starting version check at https://files.minecraftforge.net/net/minecraftforge/forge/promotions_slim.json
+[05Jun2023 00:40:38.254] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [forge] Found status: UP_TO_DATE Current: 43.2.0 Target: null
+[05Jun2023 00:40:51.611] [Worker-Main-2/WARN] [net.minecraft.client.renderer.texture.TextureAtlas/]: Texture blood_eye:blocks/null with size 2x2 limits mip level from 2 to 1
+[05Jun2023 00:40:56.213] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: minecraft:item.goat_horn.play
+[05Jun2023 00:40:56.213] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: minecraft:entity.goat.screaming.horn_break
+[05Jun2023 00:40:56.638] [Render thread/INFO] [com.mojang.blaze3d.audio.Library/]: OpenAL initialized on device OpenAL Soft on Динамики (High Definition Audio Device)
+[05Jun2023 00:40:56.639] [Render thread/INFO] [net.minecraft.client.sounds.SoundEngine/SOUNDS]: Sound engine started
+[05Jun2023 00:40:56.985] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 1024x512x2 minecraft:textures/atlas/blocks.png-atlas
+[05Jun2023 00:40:57.002] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x128x2 minecraft:textures/atlas/signs.png-atlas
+[05Jun2023 00:40:57.003] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x512x2 minecraft:textures/atlas/banner_patterns.png-atlas
+[05Jun2023 00:40:57.004] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x512x2 minecraft:textures/atlas/shield_patterns.png-atlas
+[05Jun2023 00:40:57.031] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x256x2 minecraft:textures/atlas/chest.png-atlas
+[05Jun2023 00:40:57.032] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x2 minecraft:textures/atlas/beds.png-atlas
+[05Jun2023 00:40:57.033] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x2 minecraft:textures/atlas/shulker_boxes.png-atlas
+[05Jun2023 00:40:58.608] [Render thread/WARN] [net.minecraft.client.renderer.ShaderInstance/]: Shader rendertype_entity_translucent_emissive could not find sampler named Sampler2 in the specified shader program.
+[05Jun2023 00:40:59.028] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x256x0 minecraft:textures/atlas/particles.png-atlas
+[05Jun2023 00:40:59.031] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x256x0 minecraft:textures/atlas/paintings.png-atlas
+[05Jun2023 00:40:59.031] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 128x128x0 minecraft:textures/atlas/mob_effects.png-atlas
+[05Jun2023 00:40:59.763] [Realms Notification Availability checker #1/INFO] [com.mojang.realmsclient.client.RealmsClient/]: Could not authorize you against Realms server: Invalid session id
+[05Jun2023 00:41:20.682] [Render thread/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Loaded 7 recipes
+[05Jun2023 00:41:22.615] [Render thread/INFO] [net.minecraft.advancements.AdvancementList/]: Loaded 1179 advancements
+[05Jun2023 00:41:23.879] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Starting integrated minecraft server version 1.19.2
+[05Jun2023 00:41:23.880] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Generating keypair
+[05Jun2023 00:41:24.580] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Preparing start region for dimension minecraft:overworld
+[05Jun2023 00:41:41.783] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 0%
+[05Jun2023 00:41:41.784] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 0%
+[05Jun2023 00:41:41.784] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 0%
+[05Jun2023 00:41:41.784] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 0%
+[05Jun2023 00:41:41.785] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 0%
+[05Jun2023 00:41:41.888] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 0%
+[05Jun2023 00:41:41.947] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 0%
+[05Jun2023 00:41:41.947] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 0%
+[05Jun2023 00:41:41.947] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 0%
+[05Jun2023 00:41:41.947] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 0%
+[05Jun2023 00:41:41.948] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 0%
+[05Jun2023 00:41:41.948] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 0%
+[05Jun2023 00:41:42.008] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 0%
+[05Jun2023 00:41:42.008] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 0%
+[05Jun2023 00:41:42.008] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 0%
+[05Jun2023 00:41:42.008] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 0%
+[05Jun2023 00:41:42.009] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 0%
+[05Jun2023 00:41:42.009] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 0%
+[05Jun2023 00:41:42.009] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 0%
+[05Jun2023 00:41:42.009] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 0%
+[05Jun2023 00:41:42.009] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 0%
+[05Jun2023 00:41:42.009] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 0%
+[05Jun2023 00:41:42.010] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 0%
+[05Jun2023 00:41:42.010] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 0%
+[05Jun2023 00:41:42.010] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 0%
+[05Jun2023 00:41:42.011] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 0%
+[05Jun2023 00:41:42.011] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 0%
+[05Jun2023 00:41:42.011] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 0%
+[05Jun2023 00:41:42.011] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 0%
+[05Jun2023 00:41:42.011] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 0%
+[05Jun2023 00:41:42.011] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 0%
+[05Jun2023 00:41:42.012] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 0%
+[05Jun2023 00:41:42.012] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 0%
+[05Jun2023 00:41:42.012] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 0%
+[05Jun2023 00:41:42.012] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 0%
+[05Jun2023 00:41:42.130] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 0%
+[05Jun2023 00:41:42.601] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 4%
+[05Jun2023 00:41:43.151] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 42%
+[05Jun2023 00:41:43.724] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Подготовка области возрождения: 88%
+[05Jun2023 00:41:43.826] [Server thread/INFO] [net.minecraftforge.server.permission.PermissionAPI/]: Successfully initialized permission handler forge:default_handler
+[05Jun2023 00:41:43.846] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Time elapsed: 19250 ms
+[05Jun2023 00:41:44.257] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Changing view distance to 5, from 10
+[05Jun2023 00:41:44.262] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Changing simulation distance to 12, from 0
+[05Jun2023 00:41:44.656] [Render thread/WARN] [io.netty.util.internal.SystemPropertyUtil/]: Unable to parse the boolean system property 'java.net.preferIPv6Addresses':system - using the default value: false
+[05Jun2023 00:41:46.413] [Netty Local Client IO #0/INFO] [net.minecraftforge.network.NetworkHooks/]: Connected to a modded server.
+[05Jun2023 00:41:46.590] [Server thread/INFO] [net.minecraftforge.common.AdvancementLoadFix/]: Using new advancement loading for net.minecraft.server.PlayerAdvancements@5b08e32a
+[05Jun2023 00:41:46.641] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: Dev[local:E:aae4fc7a] logged in with entity id 69 at (-2196.098261885866, 71.73489495651349, 40436.54114336181)
+[05Jun2023 00:41:46.843] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Dev присоединился к игре
+[05Jun2023 00:41:54.937] [Render thread/INFO] [net.minecraft.advancements.AdvancementList/]: Loaded 164 advancements
+[05Jun2023 00:41:57.912] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 11435ms or 228 ticks behind
+[05Jun2023 00:42:17.684] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: Установлена ясная погода]
+[05Jun2023 00:42:17.694] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Установлена ясная погода
+[05Jun2023 00:42:19.906] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Info: (Raining = false ) (Thundering = false )
+[05Jun2023 00:42:21.560] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Info: (Raining = false ) (Thundering = false )
+[05Jun2023 00:42:24.691] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: Установлена дождливая погода]
+[05Jun2023 00:42:24.693] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Установлена дождливая погода
+[05Jun2023 00:42:26.055] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Info: (Raining = true ) (Thundering = false )
+[05Jun2023 00:42:32.453] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: Установлена грозовая погода]
+[05Jun2023 00:42:32.454] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Установлена грозовая погода
+[05Jun2023 00:42:33.894] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Info: (Raining = true ) (Thundering = true )
+[05Jun2023 00:42:41.090] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Dev: Установлена ясная погода]
+[05Jun2023 00:42:41.092] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Установлена ясная погода
+[05Jun2023 00:42:45.546] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/SOUNDS]: Unable to play empty soundEvent: minecraft:entity.tropical_fish.ambient
+[05Jun2023 00:42:51.665] [Server thread/INFO] [net.minecraft.world.entity.npc.Villager/]: Villager Villager['Деревенщина'/207, l='ServerLevel[Новый мир]', x=-2148.78, y=60.04, z=40413.30] died, message: 'Деревенщина утонул'
+[05Jun2023 00:42:51.697] [Render thread/INFO] [net.minecraft.world.entity.npc.Villager/]: Villager Villager['Деревенщина'/207, l='ClientLevel', x=-2148.79, y=60.03, z=40413.30] died, message: 'Деревенщина умер'
+[05Jun2023 00:43:37.778] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Saving and pausing game...
+[05Jun2023 00:43:37.890] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Новый мир]'/minecraft:overworld
+[05Jun2023 00:43:38.079] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Новый мир]'/minecraft:the_end
+[05Jun2023 00:43:38.081] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Новый мир]'/minecraft:the_nether
+[05Jun2023 00:44:20.944] [Render thread/INFO] [net.minecraft.advancements.AdvancementList/]: Loaded 166 advancements
+[05Jun2023 00:44:23.133] [Render thread/INFO] [net.minecraft.advancements.AdvancementList/]: Loaded 166 advancements
+[05Jun2023 00:44:52.084] [Render thread/INFO] [net.minecraft.advancements.AdvancementList/]: Loaded 168 advancements
+[05Jun2023 00:46:00.143] [Render thread/INFO] [net.minecraft.advancements.AdvancementList/]: Loaded 175 advancements
+[05Jun2023 00:47:29.237] [Render thread/INFO] [net.minecraft.advancements.AdvancementList/]: Loaded 176 advancements
+[05Jun2023 00:48:03.236] [Render thread/INFO] [net.minecraft.advancements.AdvancementList/]: Loaded 186 advancements
+[05Jun2023 00:48:09.084] [Render thread/INFO] [net.minecraft.advancements.AdvancementList/]: Loaded 192 advancements
+[05Jun2023 00:48:35.379] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Saving and pausing game...
+[05Jun2023 00:48:35.400] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Новый мир]'/minecraft:overworld
+[05Jun2023 00:48:35.413] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Новый мир]'/minecraft:the_end
+[05Jun2023 00:48:35.415] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Новый мир]'/minecraft:the_nether
+[05Jun2023 00:49:15.272] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Stopping!
+[05Jun2023 00:49:15.394] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Dev lost connection: Отключение
+[05Jun2023 00:49:15.395] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Dev покинул игру
+[05Jun2023 00:49:15.415] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Stopping singleplayer server as player logged out
+[05Jun2023 00:49:15.436] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Stopping server
+[05Jun2023 00:49:15.437] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving players
+[05Jun2023 00:49:15.437] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving worlds
+[05Jun2023 00:49:17.699] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Новый мир]'/minecraft:overworld
+[05Jun2023 00:49:21.328] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Новый мир]'/minecraft:the_end
+[05Jun2023 00:49:21.330] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Новый мир]'/minecraft:the_nether
+[05Jun2023 00:49:21.362] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (Новый мир (1)): All chunks are saved
+[05Jun2023 00:49:21.363] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[05Jun2023 00:49:21.363] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[05Jun2023 00:49:21.363] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage: All dimensions are saved

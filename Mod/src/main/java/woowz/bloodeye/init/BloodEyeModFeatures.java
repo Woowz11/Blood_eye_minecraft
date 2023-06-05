@@ -7,6 +7,7 @@ package woowz.bloodeye.init;
 import woowz.bloodeye.world.features.plants.PoisonIvyFeature;
 import woowz.bloodeye.world.features.plants.NetherbushFeature;
 import woowz.bloodeye.world.features.ores.DripstonewetFeature;
+import woowz.bloodeye.world.features.ores.DirtBonesFeature;
 import woowz.bloodeye.world.features.RockFeature;
 import woowz.bloodeye.world.features.Rock3Feature;
 import woowz.bloodeye.world.features.Rock2Feature;
@@ -32,4 +33,5 @@ public class BloodEyeModFeatures {
 	public static final RegistryObject<Feature<?>> ROCK_3 = REGISTRY.register("rock_3", Rock3Feature::new);
 	public static final RegistryObject<Feature<?>> MUD = REGISTRY.register("mud", MudFeature::new);
 	public static final RegistryObject<Feature<?>> LAYINGSTICK = REGISTRY.register("layingstick", LayingstickFeature::new);
+	public static final RegistryObject<Feature<?>> DIRT_BONES = REGISTRY.register("dirt_bones", DirtBonesFeature::feature);
 }

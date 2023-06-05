@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 2,
+  "ingredient": {
+    "item": "blood_eye:diamond_bricks"
+  },
+  "result": "blood_eye:diamond_bricks_slab"
+}
