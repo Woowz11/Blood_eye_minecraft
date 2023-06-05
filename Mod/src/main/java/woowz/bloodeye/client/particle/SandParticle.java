@@ -37,7 +37,7 @@ public class SandParticle extends TextureSheetParticle {
 		this.spriteSet = spriteSet;
 		this.setSize(0.1f, 0.1f);
 
-		this.lifetime = (int) Math.max(1, 120 + (this.random.nextInt(40) - 20));
+		this.lifetime = 600;
 		this.gravity = 0f;
 		this.hasPhysics = true;
 		this.xd = vx * 1;

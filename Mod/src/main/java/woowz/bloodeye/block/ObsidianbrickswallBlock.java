@@ -20,7 +20,7 @@ import java.util.Collections;
 
 public class ObsidianbrickswallBlock extends WallBlock {
 	public ObsidianbrickswallBlock() {
-		super(BlockBehaviour.Properties.of(Material.STONE, MaterialColor.PODZOL).sound(SoundType.STONE).strength(35f, 1200f).requiresCorrectToolForDrops().dynamicShape());
+		super(BlockBehaviour.Properties.of(Material.STONE, MaterialColor.COLOR_BLACK).sound(SoundType.STONE).strength(35f, 1200f).requiresCorrectToolForDrops().dynamicShape());
 	}
 
 	@Override

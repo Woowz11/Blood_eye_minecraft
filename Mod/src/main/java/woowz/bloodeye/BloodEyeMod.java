@@ -18,6 +18,7 @@ import woowz.bloodeye.init.BloodEyeModParticleTypes;
 import woowz.bloodeye.init.BloodEyeModItems;
 import woowz.bloodeye.init.BloodEyeModFeatures;
 import woowz.bloodeye.init.BloodEyeModEntities;
+import woowz.bloodeye.init.BloodEyeModEnchantments;
 import woowz.bloodeye.init.BloodEyeModBlocks;
 
 import org.apache.logging.log4j.Logger;
@@ -61,6 +62,7 @@ public class BloodEyeMod {
 
 		BloodEyeModFeatures.REGISTRY.register(bus);
 
+		BloodEyeModEnchantments.REGISTRY.register(bus);
 		BloodEyeModParticleTypes.REGISTRY.register(bus);
 
 	}

@@ -3,8 +3,8 @@
   "_type": "recipe",
   "definition": {
     "recipeType": "Smelting",
-    "xpReward": 0.35,
-    "cookingTime": 200,
+    "xpReward": 0.0,
+    "cookingTime": 600,
     "recipeRetstackSize": 1,
     "group": "",
     "recipeShapeless": false,

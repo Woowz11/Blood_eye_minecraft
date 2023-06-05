@@ -21,7 +21,7 @@ import java.util.Collections;
 
 public class ObsidianbricksstairsBlock extends StairBlock {
 	public ObsidianbricksstairsBlock() {
-		super(() -> Blocks.AIR.defaultBlockState(), BlockBehaviour.Properties.of(Material.STONE, MaterialColor.PODZOL).sound(SoundType.STONE).strength(35f, 1200f).requiresCorrectToolForDrops().dynamicShape());
+		super(() -> Blocks.AIR.defaultBlockState(), BlockBehaviour.Properties.of(Material.STONE, MaterialColor.COLOR_BLACK).sound(SoundType.STONE).strength(35f, 1200f).requiresCorrectToolForDrops().dynamicShape());
 	}
 
 	@Override

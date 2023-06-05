@@ -61,6 +61,7 @@ import woowz.bloodeye.block.DarkOakTableBlock;
 import woowz.bloodeye.block.DarkOakChairBlock;
 import woowz.bloodeye.block.CrimsonTableBlock;
 import woowz.bloodeye.block.CrimsonChairBlock;
+import woowz.bloodeye.block.ClayBricksBlockBlock;
 import woowz.bloodeye.block.C4Block;
 import woowz.bloodeye.block.BirchTableBlock;
 import woowz.bloodeye.block.BirchChairBlock;
@@ -142,6 +143,7 @@ public class BloodEyeModBlocks {
 	public static final RegistryObject<Block> NETHERITE_BRICKS_SLAB = REGISTRY.register("netherite_bricks_slab", () -> new NetheriteBricksSlabBlock());
 	public static final RegistryObject<Block> LAPIS_BRICKS_STAIRS = REGISTRY.register("lapis_bricks_stairs", () -> new LapisBricksStairsBlock());
 	public static final RegistryObject<Block> LAPIS_BRICKS_SLAB = REGISTRY.register("lapis_bricks_slab", () -> new LapisBricksSlabBlock());
+	public static final RegistryObject<Block> CLAY_BRICKS = REGISTRY.register("clay_bricks", () -> new ClayBricksBlockBlock());
 
 	@Mod.EventBusSubscriber(bus = Mod.EventBusSubscriber.Bus.MOD, value = Dist.CLIENT)
 	public static class ClientSideHandler {

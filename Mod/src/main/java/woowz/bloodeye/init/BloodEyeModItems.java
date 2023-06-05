@@ -16,6 +16,8 @@ import woowz.bloodeye.item.CopperPickaxeItem;
 import woowz.bloodeye.item.CopperNuggetItem;
 import woowz.bloodeye.item.CopperHoeItem;
 import woowz.bloodeye.item.CopperAxeItem;
+import woowz.bloodeye.item.ClayBricksItem;
+import woowz.bloodeye.item.ChocolateItem;
 import woowz.bloodeye.item.ChickenfishsauceItem;
 import woowz.bloodeye.item.CheeseItem;
 import woowz.bloodeye.item.CaramelItem;
@@ -118,6 +120,9 @@ public class BloodEyeModItems {
 	public static final RegistryObject<Item> NETHERITE_BRICKS_SLAB = block(BloodEyeModBlocks.NETHERITE_BRICKS_SLAB, CreativeModeTab.TAB_BUILDING_BLOCKS);
 	public static final RegistryObject<Item> LAPIS_BRICKS_STAIRS = block(BloodEyeModBlocks.LAPIS_BRICKS_STAIRS, CreativeModeTab.TAB_BUILDING_BLOCKS);
 	public static final RegistryObject<Item> LAPIS_BRICKS_SLAB = block(BloodEyeModBlocks.LAPIS_BRICKS_SLAB, CreativeModeTab.TAB_BUILDING_BLOCKS);
+	public static final RegistryObject<Item> CLAY_BRICK = REGISTRY.register("clay_brick", () -> new ClayBricksItem());
+	public static final RegistryObject<Item> CLAY_BRICKS = block(BloodEyeModBlocks.CLAY_BRICKS, CreativeModeTab.TAB_BUILDING_BLOCKS);
+	public static final RegistryObject<Item> CHOCOLATE = REGISTRY.register("chocolate", () -> new ChocolateItem());
 
 	private static RegistryObject<Item> block(RegistryObject<Block> block, CreativeModeTab tab) {
 		return REGISTRY.register(block.getId().getPath(), () -> new BlockItem(block.get(), new Item.Properties().tab(tab)));

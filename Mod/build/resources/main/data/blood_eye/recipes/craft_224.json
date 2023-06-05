@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "01",
+    "23"
+  ],
+  "key": {
+    "0": {
+      "item": "blood_eye:clay_brick"
+    },
+    "1": {
+      "item": "blood_eye:clay_brick"
+    },
+    "2": {
+      "item": "blood_eye:clay_brick"
+    },
+    "3": {
+      "item": "blood_eye:clay_brick"
+    }
+  },
+  "result": {
+    "item": "blood_eye:clay_bricks",
+    "count": 1
+  }
+}

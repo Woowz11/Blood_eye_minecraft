@@ -1,10 +1,15 @@
 {
   "type": "forge:add_features",
   "biomes": [
+    "savanna_plateau",
     "forest",
     "dark_forest",
+    "sparse_jungle",
+    "savanna",
+    "windswept_savanna",
     "birch_forest",
-    "flower_forest"
+    "flower_forest",
+    "jungle"
   ],
   "features": "blood_eye:layingstick",
   "step": "top_layer_modification"

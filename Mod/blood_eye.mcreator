@@ -6171,20 +6171,6 @@
       "path": "~/legent_1"
     },
     {
-      "name": "Craft167",
-      "type": "recipe",
-      "sortid": 381,
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "craft_167",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/minecraft/recipes/pumpking_pie.json"
-        ]
-      },
-      "path": "~/legent_1"
-    },
-    {
       "name": "Craft166",
       "type": "recipe",
       "sortid": 382,
@@ -6729,34 +6715,6 @@
       "metadata": {
         "files": [
           "src/main/resources/data/blood_eye/recipes/craft_184.json"
-        ]
-      },
-      "path": "~/legent_1"
-    },
-    {
-      "name": "Poisonivyloot",
-      "type": "loottable",
-      "sortid": 424,
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "poisonivyloot",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/blood_eye/loot_tables/blocks/poison_ivy.json"
-        ]
-      },
-      "path": "~/legent_1"
-    },
-    {
-      "name": "Netherbushloot",
-      "type": "loottable",
-      "sortid": 426,
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "netherbushloot",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/blood_eye/loot_tables/blocks/nether_bush.json"
         ]
       },
       "path": "~/legent_1"
@@ -7725,6 +7683,343 @@
           "src/main/resources/data/blood_eye/recipes/cfcraft_1.json"
         ]
       }
+    },
+    {
+      "name": "PoisonIvyPlantDestroyedByPlayer",
+      "type": "procedure",
+      "sortid": 492,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "poison_ivy_plant_destroyed_by_player",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/procedures/PoisonIvyPlantDestroyedByPlayerProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "blockstate",
+            "type": "blockstate"
+          },
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      },
+      "path": "~/legent_1"
+    },
+    {
+      "name": "Craft167",
+      "type": "recipe",
+      "sortid": 493,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_167",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/minecraft/recipes/pumpkin_pie.json"
+        ]
+      },
+      "path": "~/legent_1"
+    },
+    {
+      "name": "Craft220",
+      "type": "recipe",
+      "sortid": 494,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_220",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_220.json"
+        ]
+      },
+      "path": "~/legent_1"
+    },
+    {
+      "name": "Craft221",
+      "type": "recipe",
+      "sortid": 495,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_221",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_221.json"
+        ]
+      },
+      "path": "~/legent_1"
+    },
+    {
+      "name": "Sccraft31",
+      "type": "recipe",
+      "sortid": 496,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sccraft_31",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/sccraft_31.json"
+        ]
+      },
+      "path": "~/legent_1"
+    },
+    {
+      "name": "ClayBricks",
+      "type": "item",
+      "sortid": 497,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "clay_brick",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/item/ClayBricksItem.java",
+          "src/main/resources/assets/blood_eye/models/item/clay_brick.json"
+        ]
+      }
+    },
+    {
+      "name": "Fcraft48",
+      "type": "recipe",
+      "sortid": 498,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fcraft_48",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/minecraft/recipes/brick.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft222",
+      "type": "recipe",
+      "sortid": 499,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_222",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_222.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft223",
+      "type": "recipe",
+      "sortid": 500,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_223",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_223.json"
+        ]
+      }
+    },
+    {
+      "name": "ClayBricksBlock",
+      "type": "block",
+      "sortid": 501,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "clay_bricks",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/blood_eye/blockstates/clay_bricks.json",
+          "src/main/java/woowz/bloodeye/block/ClayBricksBlockBlock.java",
+          "src/main/resources/assets/blood_eye/models/item/clay_bricks.json",
+          "src/main/resources/assets/blood_eye/models/block/clay_bricks.json"
+        ]
+      }
+    },
+    {
+      "name": "Fcraft49",
+      "type": "recipe",
+      "sortid": 502,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fcraft_49",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/fcraft_49.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft224",
+      "type": "recipe",
+      "sortid": 503,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_224",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_224.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft225",
+      "type": "recipe",
+      "sortid": 504,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_225",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_225.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft226",
+      "type": "recipe",
+      "sortid": 505,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_226",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_226.json"
+        ]
+      }
+    },
+    {
+      "name": "Sccraft32",
+      "type": "recipe",
+      "sortid": 506,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sccraft_32",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/sccraft_32.json"
+        ]
+      }
+    },
+    {
+      "name": "CurseExplosion",
+      "type": "enchantment",
+      "sortid": 509,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "explosivity",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/enchantment/CurseExplosionEnchantment.java"
+        ]
+      }
+    },
+    {
+      "name": "ExplosivityProcedure",
+      "type": "procedure",
+      "sortid": 507,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "explosivity_procedure",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/procedures/ExplosivityProcedureProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "itemstack",
+            "type": "itemstack"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "CurseFragility",
+      "type": "enchantment",
+      "sortid": 508,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fragility",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/enchantment/CurseFragilityEnchantment.java"
+        ]
+      }
+    },
+    {
+      "name": "FragilityProcedure",
+      "type": "procedure",
+      "sortid": 510,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fragility_procedure",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/procedures/FragilityProcedureProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "itemstack",
+            "type": "itemstack"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Chocolate",
+      "type": "item",
+      "sortid": 511,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "chocolate",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/blood_eye/models/item/chocolate.json",
+          "src/main/java/woowz/bloodeye/item/ChocolateItem.java"
+        ]
+      }
+    },
+    {
+      "name": "Craft227",
+      "type": "recipe",
+      "sortid": 512,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_227",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_227.json"
+        ]
+      }
     }
   ],
   "variable_elements": [
@@ -7796,8 +8091,10 @@
   "language_map": {
     "ru_ru": {
       "block.blood_eye.spruce_chair": "Еловый стул",
-      "block.blood_eye.iron_bricks_slab": "Iron Bricks",
+      "block.blood_eye.iron_bricks_slab": "Плита из железных кирпичей",
+      "enchantment.blood_eye.explosivity": "Взрывучесть",
       "item.blood_eye.baked_potato_scrambled_egg": "Яичница в картошке",
+      "item.blood_eye.chocolate": "Chocolate",
       "subtitles.c4_activate": "Активация C4",
       "subtitles.dynomite_drop": "Бросок динамита",
       "block.blood_eye.dripstone_block_wet": "Влажный капельниковый блок",
@@ -7805,10 +8102,10 @@
       "item.blood_eye.caramel_apple": "Карамелизированное яблоко",
       "block.blood_eye.iron_bricks": "Железные кирпичи",
       "block.blood_eye.oak_table": "Дубовый стол",
-      "block.blood_eye.gold_bricks_slab": "Gold Bricks",
+      "block.blood_eye.gold_bricks_slab": "Плита из золотых кирпичей",
       "block.blood_eye.jungle_chair": "Стул из тропического дерева",
       "block.blood_eye.mangrove_chair": "Мангровый стул",
-      "block.blood_eye.diamond_bricks_slab": "Diamod\u0027s Bricks Slab",
+      "block.blood_eye.diamond_bricks_slab": "Плита из алмазных кирпичей",
       "item.blood_eye.cannonball_bomb": "Ядровая бомба",
       "block.blood_eye.redstone_bricks": "Кирпичи из красного камня",
       "item.blood_eye.scrambled_egg": "Яичница",
@@ -7820,73 +8117,78 @@
       "block.blood_eye.netherite_bricks": "Незеритовые кирпичи",
       "block.blood_eye.obsidian_bricks_stairs": "Ступеньки из обсидиановых кирпичей",
       "block.blood_eye.stone_door": "Каменная дверь",
+      "block.blood_eye.clay_bricks": "Глинянные кирпичи",
       "item.blood_eye.debug_entity_spawn_egg": "Яйцо призыва откладочной сущности",
       "item.blood_eye.copper_nugget": "Кусочек меди",
       "item.blood_eye.caramel": "Карамель",
-      "block.blood_eye.lapis_bricks_stairs": "Lapis Lazuli Bricks",
+      "block.blood_eye.lapis_bricks_stairs": "Ступеньки из лазуритового блока",
       "block.blood_eye.birch_chair": "Берёзовый стул",
       "subtitles.null": "",
       "block.blood_eye.crimson_table": "Багровый стол",
       "block.blood_eye.sandstone_bricks_slab": "Плита из песчанных кирпичей",
       "block.blood_eye.birch_table": "Берёзовый стол",
-      "item.blood_eye.copper_hoe": "Copper Hoe",
+      "item.blood_eye.copper_hoe": "Медная мотыга",
       "block.blood_eye.nether_bush": "Куст нижнего мира",
-      "block.blood_eye.emerald_bricks": "Emerald\u0027s Bricks",
+      "block.blood_eye.emerald_bricks": "Изумрудные кирпичи",
       "block.blood_eye.mossy_bricks_slab": "Плита из замшелых кирпичей",
-      "item.blood_eye.copper_sword": "Copper Sword",
+      "item.blood_eye.copper_sword": "Медный меч",
       "block.blood_eye.warped_chair": "Искажённый стул",
       "block.blood_eye.dark_oak_chair": "Стул из тёмного дуба",
-      "block.blood_eye.netherite_bricks_stairs": "Netherite Bricks",
-      "block.blood_eye.netherite_bricks_slab": "Netherite Bricks",
+      "block.blood_eye.netherite_bricks_stairs": "Ступеньки из незеритового блока",
+      "block.blood_eye.netherite_bricks_slab": "Плита из незеритового блока",
       "block.blood_eye.obsidian_bricks_wall": "Ограда из обсидиановых кирпичей",
-      "item.blood_eye.copper_axe": "Copper Axe",
+      "item.blood_eye.copper_axe": "Медный топор",
+      "item.blood_eye.clay_brick": "Глиняный кирпич",
       "block.blood_eye.c4": "С4",
       "subtitles.pickup": "Взаимодействие с предметом",
       "block.blood_eye.acacia_chair": "Акациевый стул",
       "block.blood_eye.gold_door": "Золотая дверь",
-      "item.blood_eye.copper_pickaxe": "Copper Pickaxe",
+      "item.blood_eye.copper_pickaxe": "Медная кирка",
       "block.blood_eye.crimson_chair": "Багровый стул",
       "block.blood_eye.lapis_bricks": "Лазуритовые кирпичи",
       "block.blood_eye.sandstone_bricks": "Песчанные кирпичи",
       "item.blood_eye.caramel_enchanted_golden_apple": "Карамелизированное зачарованное золотое яблоко",
       "block.blood_eye.obsidian_bricks": "Обсидиановые кирпичи",
       "block.blood_eye.gold_trapdoor": "Золотой люк",
-      "block.blood_eye.gold_bricks_stairs": "Gold Bricks",
+      "block.blood_eye.gold_bricks_stairs": "Ступеньки из золотых кирпичей",
       "item.blood_eye.flour": "Мука",
       "block.blood_eye.sandstone_bricks_stairs": "Ступеньки из песчанных кирпичей",
-      "block.blood_eye.emerald_bricks_slab": "Emerald\u0027s Bricks Slab",
+      "block.blood_eye.emerald_bricks_slab": "Плита из изумрудных кирпичей",
       "block.blood_eye.sandstone_pressure_plate": "Нажимная плита из песчанника",
       "block.blood_eye.obsidian_bricks_slab": "Плита из обсидиановых кирпичей",
-      "block.blood_eye.lapis_bricks_slab": "Lapis Lazuli Bricks",
-      "block.blood_eye.diamond_bricks_stairs": "Diamod\u0027s Bricks Stairs",
+      "block.blood_eye.lapis_bricks_slab": "Плита из лазуритового блока",
+      "block.blood_eye.diamond_bricks_stairs": "Ступеньки из алмазных кирпичей",
       "block.blood_eye.dirt_bones": "Земля с костями",
-      "block.blood_eye.emerald_bricks_stairs": "Emerald\u0027s Bricks Stairs",
+      "block.blood_eye.emerald_bricks_stairs": "Ступеньки из изумрудных кирпичей",
       "block.blood_eye.mossy_bricks_stairs": "Ступеньки из замшелых кирпичей",
       "block.blood_eye.oak_chair": "Дубовый стул",
       "block.blood_eye.spruce_table": "Еловый стол",
       "block.blood_eye.warped_table": "Искажённый стол",
-      "item.blood_eye.copper_shovel": "Copper Shovel",
+      "item.blood_eye.copper_shovel": "Медная лопата",
       "item.blood_eye.cheese": "Сыр",
       "block.blood_eye.dark_oak_table": "Стол из тёмного дуба",
-      "block.blood_eye.redstone_bricks_slab": "Redstone Bricks",
-      "block.blood_eye.redstone_bricks_stairs": "Redstone Bricks",
-      "block.blood_eye.diamond_bricks": "Diamod\u0027s Bricks",
+      "block.blood_eye.redstone_bricks_slab": "Плита из блока красного камня",
+      "block.blood_eye.redstone_bricks_stairs": "Ступеньки из блока красного камня",
+      "block.blood_eye.diamond_bricks": "Алмазные кирпичи",
       "item.blood_eye.plate": "Тарелка",
       "block.blood_eye.poison_ivy": "Ядовитый плющ",
+      "enchantment.blood_eye.fragility": "Хрупкость",
       "block.blood_eye.mangrove_table": "Мангровый стол",
       "item.blood_eye.dynamite_bomb": "Динамитная шашка",
       "block.blood_eye.acacia_table": "Акациевый стол",
       "block.blood_eye.jungle_table": "Стол из тропического дерева",
-      "block.blood_eye.iron_bricks_stairs": "Iron Bricks",
+      "block.blood_eye.iron_bricks_stairs": "Ступеньки из железных кирпечей",
       "entity.blood_eye.debug_entity": "Откладочная Сущность",
       "item.blood_eye.banana": "Банан",
       "block.blood_eye.mossy_bricks": "Замшелые кирпичи",
       "block.blood_eye.leaning_stick": "Лежачая палка"
     },
     "en_us": {
-      "block.blood_eye.spruce_chair": "Spruce Chair",
       "block.blood_eye.iron_bricks_slab": "Iron Bricks Slab",
+      "block.blood_eye.spruce_chair": "Spruce Chair",
+      "enchantment.blood_eye.explosivity": "Explosivity",
       "item.blood_eye.baked_potato_scrambled_egg": "Scrambled Eggs in Potato",
+      "item.blood_eye.chocolate": "Chocolate",
       "subtitles.c4_activate": "C4 Activation",
       "subtitles.dynomite_drop": "Throw Dynamite",
       "block.blood_eye.dripstone_block_wet": "Wet Dripstone Block",
@@ -7909,6 +8211,7 @@
       "block.blood_eye.netherite_bricks": "Netherite Bricks",
       "block.blood_eye.obsidian_bricks_stairs": "Obsidian Bricks Stairs",
       "block.blood_eye.stone_door": "Stone Door",
+      "block.blood_eye.clay_bricks": "Clay Bricks",
       "item.blood_eye.debug_entity_spawn_egg": "Debug Entity Spawn Egg",
       "item.blood_eye.copper_nugget": "Copper Nugget",
       "item.blood_eye.caramel": "Caramel",
@@ -7929,6 +8232,7 @@
       "block.blood_eye.netherite_bricks_slab": "Netherite Bricks Slab",
       "block.blood_eye.obsidian_bricks_wall": "Obsidian Bricks Wall",
       "item.blood_eye.copper_axe": "Copper Axe",
+      "item.blood_eye.clay_brick": "Clay Brick",
       "block.blood_eye.c4": "C4",
       "subtitles.pickup": "Interaction with the Item",
       "block.blood_eye.acacia_chair": "Acacia Chair",
@@ -7962,6 +8266,7 @@
       "block.blood_eye.diamond_bricks": "Diamod\u0027s Bricks",
       "item.blood_eye.plate": "Plate",
       "block.blood_eye.poison_ivy": "Poison Ivy",
+      "enchantment.blood_eye.fragility": "Fragility",
       "block.blood_eye.mangrove_table": "Mangrove Table",
       "item.blood_eye.dynamite_bomb": "Dynamite Bomb",
       "block.blood_eye.acacia_table": "Acacia Table",

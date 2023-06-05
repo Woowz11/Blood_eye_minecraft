@@ -1,6 +1,7 @@
 {
   "replace": false,
   "values": [
-    "blood_eye:dirt_bones"
+    "blood_eye:dirt_bones",
+    "blood_eye:clay_bricks"
   ]
 }

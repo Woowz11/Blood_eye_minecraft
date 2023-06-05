@@ -1,7 +1,7 @@
 {
   "type": "minecraft:smelting",
-  "experience": 0.35,
-  "cookingtime": 200,
+  "experience": 0,
+  "cookingtime": 600,
   "ingredient": {
     "item": "minecraft:egg"
   },

@@ -59,7 +59,7 @@
     "fallSound": {
       "value": ""
     },
-    "useLootTableForDrops": true,
+    "useLootTableForDrops": false,
     "customDrop": {
       "value": "Blocks.AIR"
     },
@@ -100,6 +100,9 @@
     "restrictionBiomes": [],
     "patchSize": 16,
     "generateAtAnyHeight": true,
+    "onDestroyedByPlayer": {
+      "name": "PoisonIvyPlantDestroyedByPlayer"
+    },
     "onEntityCollides": {
       "name": "WitherMobCollidesWithPlant"
     }

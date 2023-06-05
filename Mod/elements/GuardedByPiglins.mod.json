@@ -10,6 +10,99 @@
       },
       {
         "value": "CUSTOM:Goldbars"
+      },
+      {
+        "value": "CUSTOM:GoldTrapdoor"
+      },
+      {
+        "value": "CUSTOM:GoldBricks"
+      },
+      {
+        "value": "CUSTOM:GoldBricksStairs"
+      },
+      {
+        "value": "CUSTOM:GoldBricksSlab"
+      },
+      {
+        "value": "Blocks.GOLD_ORE"
+      },
+      {
+        "value": "Blocks.DEEPSLATE_GOLD_ORE"
+      },
+      {
+        "value": "Blocks.NETHER_GOLD_ORE"
+      },
+      {
+        "value": "Blocks.GILDED_BLACKSTONE"
+      },
+      {
+        "value": "Blocks.RAW_GOLD_BLOCK"
+      },
+      {
+        "value": "Blocks.GOLD_BLOCK"
+      },
+      {
+        "value": "Blocks.CHEST"
+      },
+      {
+        "value": "Blocks.TRAPPED_CHEST"
+      },
+      {
+        "value": "Blocks.LIGHT_WEIGHTED_PRESSURE_PLATE"
+      },
+      {
+        "value": "Blocks.SHULKER_BOX"
+      },
+      {
+        "value": "Blocks.WHITE_SHULKER_BOX"
+      },
+      {
+        "value": "Blocks.ORANGE_SHULKER_BOX"
+      },
+      {
+        "value": "Blocks.MAGENTA_SHULKER_BOX"
+      },
+      {
+        "value": "Blocks.LIGHT_BLUE_SHULKER_BOX"
+      },
+      {
+        "value": "Blocks.YELLOW_SHULKER_BOX"
+      },
+      {
+        "value": "Blocks.LIME_SHULKER_BOX"
+      },
+      {
+        "value": "Blocks.PINK_SHULKER_BOX"
+      },
+      {
+        "value": "Blocks.GRAY_SHULKER_BOX"
+      },
+      {
+        "value": "Blocks.SILVER_SHULKER_BOX"
+      },
+      {
+        "value": "Blocks.CYAN_SHULKER_BOX"
+      },
+      {
+        "value": "Blocks.PURPLE_SHULKER_BOX"
+      },
+      {
+        "value": "Blocks.BLUE_SHULKER_BOX"
+      },
+      {
+        "value": "Blocks.BROWN_SHULKER_BOX"
+      },
+      {
+        "value": "Blocks.GREEN_SHULKER_BOX"
+      },
+      {
+        "value": "Blocks.RED_SHULKER_BOX"
+      },
+      {
+        "value": "Blocks.BLACK_SHULKER_BOX"
+      },
+      {
+        "value": "Blocks.BELL"
       }
     ],
     "functions": [],

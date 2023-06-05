@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "0  ",
+    "34 ",
+    "678"
+  ],
+  "key": {
+    "0": {
+      "item": "blood_eye:redstone_bricks"
+    },
+    "3": {
+      "item": "blood_eye:redstone_bricks"
+    },
+    "4": {
+      "item": "blood_eye:redstone_bricks"
+    },
+    "6": {
+      "item": "blood_eye:redstone_bricks"
+    },
+    "7": {
+      "item": "blood_eye:redstone_bricks"
+    },
+    "8": {
+      "item": "blood_eye:redstone_bricks"
+    }
+  },
+  "result": {
+    "item": "blood_eye:redstone_bricks_stairs",
+    "count": 8
+  }
+}

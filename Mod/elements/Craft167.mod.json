@@ -10,15 +10,6 @@
     "recipeShapeless": true,
     "recipeSlots": [
       {
-        "value": ""
-      },
-      {
-        "value": ""
-      },
-      {
-        "value": ""
-      },
-      {
         "value": "Items.SUGAR"
       },
       {
@@ -35,12 +26,21 @@
       },
       {
         "value": ""
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": ""
       }
     ],
     "recipeReturnStack": {
       "value": "Items.PUMPKIN_PIE"
     },
-    "name": "pumpking_pie",
+    "name": "pumpkin_pie",
     "namespace": "minecraft"
   }
 }
