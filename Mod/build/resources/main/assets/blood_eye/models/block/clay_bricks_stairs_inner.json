@@ -1,0 +1,9 @@
+{
+  "parent": "block/inner_stairs",
+  "textures": {
+    "bottom": "blood_eye:blocks/clay_bricks",
+    "top": "blood_eye:blocks/clay_bricks",
+    "side": "blood_eye:blocks/clay_bricks"
+  },
+  "render_type": "solid"
+}

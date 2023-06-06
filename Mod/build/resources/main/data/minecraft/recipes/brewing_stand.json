@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " 1 ",
+    "345"
+  ],
+  "key": {
+    "1": {
+      "item": "minecraft:blaze_rod"
+    },
+    "3": {
+      "item": "blood_eye:rock"
+    },
+    "4": {
+      "item": "blood_eye:rock"
+    },
+    "5": {
+      "item": "blood_eye:rock"
+    }
+  },
+  "result": {
+    "item": "minecraft:brewing_stand",
+    "count": 1
+  }
+}

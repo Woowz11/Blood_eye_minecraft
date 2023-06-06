@@ -16,6 +16,6 @@ import net.minecraft.world.item.enchantment.Enchantment;
 
 public class BloodEyeModEnchantments {
 	public static final DeferredRegister<Enchantment> REGISTRY = DeferredRegister.create(ForgeRegistries.ENCHANTMENTS, BloodEyeMod.MODID);
-	public static final RegistryObject<Enchantment> FRAGILITY = REGISTRY.register("fragility", () -> new CurseFragilityEnchantment());
 	public static final RegistryObject<Enchantment> EXPLOSIVITY = REGISTRY.register("explosivity", () -> new CurseExplosionEnchantment());
+	public static final RegistryObject<Enchantment> FRAGILITY = REGISTRY.register("fragility", () -> new CurseFragilityEnchantment());
 }

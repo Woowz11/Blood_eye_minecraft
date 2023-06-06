@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smelting",
+  "experience": 0,
+  "cookingtime": 200,
+  "ingredient": {
+    "item": "blood_eye:copper_axe"
+  },
+  "result": "blood_eye:copper_nugget"
+}

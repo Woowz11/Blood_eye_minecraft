@@ -1,7 +1,6 @@
 
 package woowz.bloodeye.block;
 
-import woowz.bloodeye.procedures.LaystickBlockAddedProcedure;
 import woowz.bloodeye.procedures.BottomFullProcedure;
 
 import net.minecraftforge.common.util.ForgeSoundType;
@@ -26,7 +25,6 @@ import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.LevelReader;
 import net.minecraft.world.level.LevelAccessor;
-import net.minecraft.world.level.Level;
 import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.item.context.BlockPlaceContext;
 import net.minecraft.world.item.Items;
@@ -118,11 +116,5 @@ public class LaystickBlock extends Block implements SimpleWaterloggedBlock {
 		if (!dropsOriginal.isEmpty())
 			return dropsOriginal;
 		return Collections.singletonList(new ItemStack(Items.STICK));
-	}
-
-	@Override
-	public void onPlace(BlockState blockstate, Level world, BlockPos pos, BlockState oldState, boolean moving) {
-		super.onPlace(blockstate, world, pos, oldState, moving);
-		LaystickBlockAddedProcedure.execute(world, pos.getX(), pos.getY(), pos.getZ());
 	}
 }
