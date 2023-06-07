@@ -31,7 +31,7 @@
     "inventoryStackSize": 64,
     "isFood": true,
     "nutritionalValue": 1,
-    "saturation": 0.5,
+    "saturation": 0.2,
     "eatResultItem": {
       "value": ""
     },

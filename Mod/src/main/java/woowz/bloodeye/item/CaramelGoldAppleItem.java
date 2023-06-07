@@ -13,7 +13,7 @@ import net.minecraft.world.entity.LivingEntity;
 
 public class CaramelGoldAppleItem extends Item {
 	public CaramelGoldAppleItem() {
-		super(new Item.Properties().tab(CreativeModeTab.TAB_FOOD).stacksTo(64).rarity(Rarity.COMMON).food((new FoodProperties.Builder()).nutrition(6).saturationMod(2.4f)
+		super(new Item.Properties().tab(CreativeModeTab.TAB_FOOD).stacksTo(64).rarity(Rarity.COMMON).food((new FoodProperties.Builder()).nutrition(6).saturationMod(0.7f)
 
 				.build()));
 	}

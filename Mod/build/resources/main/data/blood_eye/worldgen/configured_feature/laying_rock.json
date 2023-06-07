@@ -1,7 +1,7 @@
 {
   "type": "blood_eye:laying_rock",
   "config": {
-    "tries": 30,
+    "tries": 20,
     "xz_spread": 16,
     "y_spread": 5,
     "feature": {

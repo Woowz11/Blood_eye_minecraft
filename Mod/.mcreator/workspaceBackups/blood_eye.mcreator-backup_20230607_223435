@@ -8581,10 +8581,6 @@
           {
             "name": "entity",
             "type": "entity"
-          },
-          {
-            "name": "itemstack",
-            "type": "itemstack"
           }
         ]
       }
@@ -8611,11 +8607,251 @@
     {
       "name": "Painting1",
       "type": "painting",
+      "sortid": 546,
       "compiles": true,
       "locked_code": false,
       "registry_name": "painting_1",
       "metadata": {
         "files": []
+      }
+    },
+    {
+      "name": "Painting2",
+      "type": "painting",
+      "sortid": 545,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "painting_2",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "Painting3",
+      "type": "painting",
+      "sortid": 547,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "painting_3",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "Painting4",
+      "type": "painting",
+      "sortid": 548,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "painting_4",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "Painting5",
+      "type": "painting",
+      "sortid": 549,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "painting_5",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "Painting6",
+      "type": "painting",
+      "sortid": 550,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "painting_6",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "Painting7",
+      "type": "painting",
+      "sortid": 551,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "painting_7",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "Painting8",
+      "type": "painting",
+      "sortid": 552,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "painting_8",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "Painting9",
+      "type": "painting",
+      "sortid": 553,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "painting_9",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "Painting10",
+      "type": "painting",
+      "sortid": 554,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "painting_10",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "Painting11",
+      "type": "painting",
+      "sortid": 555,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "painting_11",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "Painting12",
+      "type": "painting",
+      "sortid": 556,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "painting_12",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "Painting13",
+      "type": "painting",
+      "sortid": 557,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "painting_13",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "Painting14",
+      "type": "painting",
+      "sortid": 558,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "painting_14",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "LayingRock",
+      "type": "feature",
+      "sortid": 559,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "laying_rock",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/forge/biome_modifier/laying_rock_biome_modifier.json",
+          "src/main/resources/data/blood_eye/worldgen/configured_feature/laying_rock.json",
+          "src/main/java/woowz/bloodeye/world/features/LayingRockFeature.java",
+          "src/main/resources/data/blood_eye/worldgen/placed_feature/laying_rock.json"
+        ]
+      }
+    },
+    {
+      "name": "Wikiminecraftprocedure",
+      "type": "procedure",
+      "sortid": 560,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "wikiminecraftprocedure",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/procedures/WikiminecraftprocedureProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Wiki",
+      "type": "command",
+      "sortid": 561,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "wiki",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/command/WikiCommand.java"
+        ]
+      }
+    },
+    {
+      "name": "Wikibloodeyeprocedure",
+      "type": "procedure",
+      "sortid": 562,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "wikibloodeyeprocedure",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/procedures/WikibloodeyeprocedureProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Wikimod",
+      "type": "command",
+      "sortid": 563,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "wikimod",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/command/WikimodCommand.java"
+        ]
+      }
+    },
+    {
+      "name": "WeatherDetector",
+      "type": "block",
+      "sortid": 564,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "weather_detector",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/block/WeatherDetectorBlock.java",
+          "src/main/resources/assets/blood_eye/models/block/weather_detector.json",
+          "src/main/resources/assets/blood_eye/models/item/weather_detector.json",
+          "src/main/resources/assets/blood_eye/blockstates/weather_detector.json"
+        ]
       }
     }
   ],
@@ -8704,7 +8940,7 @@
       "subtitles.null": "",
       "block.blood_eye.crimson_table": "Багровый стол",
       "block.blood_eye.sandstone_bricks_slab": "Плита из песчанных кирпичей",
-      "block.blood_eye.clay_bricks_wall": "Clay Bricks",
+      "block.blood_eye.clay_bricks_wall": "Ограда из глиняных кирпичей",
       "block.blood_eye.mossy_bricks_slab": "Плита из замшелых кирпичей",
       "block.blood_eye.netherite_bricks_stairs": "Ступеньки из незеритового блока",
       "block.blood_eye.warped_chair": "Искажённый стул",
@@ -8727,7 +8963,7 @@
       "block.blood_eye.mossy_bricks_stairs": "Ступеньки из замшелых кирпичей",
       "block.blood_eye.warped_table": "Искажённый стол",
       "item.blood_eye.copper_shovel": "Медная лопата",
-      "block.blood_eye.leaning_rock": "Leaning Rock",
+      "block.blood_eye.leaning_rock": "Лежачая булыга",
       "block.blood_eye.redstone_bricks_stairs": "Ступеньки из блока красного камня",
       "block.blood_eye.diamond_bricks": "Алмазные кирпичи",
       "block.blood_eye.poison_ivy": "Ядовитый плющ",
@@ -8747,16 +8983,17 @@
       "block.blood_eye.gold_bricks_slab": "Плита из золотых кирпичей",
       "item.blood_eye.cannonball_bomb": "Ядровая бомба",
       "block.blood_eye.redstone_bricks": "Кирпичи из красного камня",
-      "block.blood_eye.clay_bricks_stairs": "Clay Bricks",
+      "block.blood_eye.clay_bricks_stairs": "Ступеньки из глиняных кирпичей",
       "item.blood_eye.scrambled_egg": "Яичница",
       "block.blood_eye.sandstone_bricks_wall": "Ограда из песчанных кирпичей",
       "block.blood_eye.gold_bricks": "Золотые кирпичи",
       "block.blood_eye.netherite_bricks": "Незеритовые кирпичи",
-      "block.blood_eye.clay_bricks": "Глинянные кирпичи",
+      "block.blood_eye.clay_bricks": "Глиняные кирпичи",
       "item.blood_eye.debug_entity_spawn_egg": "Яйцо призыва откладочной сущности",
+      "block.blood_eye.weather_detector": "Weather Detector",
       "block.blood_eye.lapis_bricks_stairs": "Ступеньки из лазуритового блока",
       "block.blood_eye.birch_chair": "Берёзовый стул",
-      "block.blood_eye.clay_bricks_slab": "Clay Bricks",
+      "block.blood_eye.clay_bricks_slab": "Плита из глиняных кирпичей",
       "block.blood_eye.birch_table": "Берёзовый стол",
       "item.blood_eye.copper_hoe": "Медная мотыга",
       "block.blood_eye.nether_bush": "Куст нижнего мира",
@@ -8853,6 +9090,7 @@
       "block.blood_eye.netherite_bricks": "Netherite Bricks",
       "block.blood_eye.clay_bricks": "Clay Bricks",
       "item.blood_eye.debug_entity_spawn_egg": "Debug Entity Spawn Egg",
+      "block.blood_eye.weather_detector": "Weather Detector",
       "block.blood_eye.lapis_bricks_stairs": "Lapis Lazuli Bricks Stairs",
       "block.blood_eye.birch_chair": "Birch Chair",
       "block.blood_eye.clay_bricks_slab": "Clay Bricks Slab",
@@ -8897,10 +9135,10 @@
   "workspaceSettings": {
     "modid": "blood_eye",
     "modName": "Blood Eye",
-    "version": "0.0.2",
+    "version": "0.0.3",
     "description": "Alpha",
     "author": "Woowz11",
-    "websiteURL": "https://woowz11.github.io/woowzsite/",
+    "websiteURL": "https://blood-eye-minecraft-mod.fandom.com/ru/wiki/Blood_eye_%D0%BC%D0%B0%D0%B9%D0%BD%D0%BA%D1%80%D0%B0%D1%84%D1%82_mod_%D0%92%D0%B8%D0%BA%D0%B8",
     "license": "Academic Free License v3.0",
     "disableForgeVersionCheck": true,
     "serverSideOnly": false,

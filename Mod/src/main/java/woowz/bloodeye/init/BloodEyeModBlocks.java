@@ -4,6 +4,7 @@
  */
 package woowz.bloodeye.init;
 
+import woowz.bloodeye.block.WeatherDetectorBlock;
 import woowz.bloodeye.block.WarpedTableBlock;
 import woowz.bloodeye.block.WarpedChairBlock;
 import woowz.bloodeye.block.StonedoorBlock;
@@ -152,6 +153,7 @@ public class BloodEyeModBlocks {
 	public static final RegistryObject<Block> SANDSTONE_PRESSURE_PLATE = REGISTRY.register("sandstone_pressure_plate", () -> new SandstonePressPlateBlock());
 	public static final RegistryObject<Block> LEANING_STICK = REGISTRY.register("leaning_stick", () -> new LaystickBlock());
 	public static final RegistryObject<Block> LEANING_ROCK = REGISTRY.register("leaning_rock", () -> new LayRockBlock());
+	public static final RegistryObject<Block> WEATHER_DETECTOR = REGISTRY.register("weather_detector", () -> new WeatherDetectorBlock());
 
 	@Mod.EventBusSubscriber(bus = Mod.EventBusSubscriber.Bus.MOD, value = Dist.CLIENT)
 	public static class ClientSideHandler {

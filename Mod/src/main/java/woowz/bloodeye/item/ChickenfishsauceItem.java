@@ -14,7 +14,7 @@ import net.minecraft.world.entity.LivingEntity;
 
 public class ChickenfishsauceItem extends Item {
 	public ChickenfishsauceItem() {
-		super(new Item.Properties().tab(CreativeModeTab.TAB_FOOD).stacksTo(1).rarity(Rarity.COMMON).food((new FoodProperties.Builder()).nutrition(7).saturationMod(3.5f)
+		super(new Item.Properties().tab(CreativeModeTab.TAB_FOOD).stacksTo(1).rarity(Rarity.COMMON).food((new FoodProperties.Builder()).nutrition(7).saturationMod(0.6f)
 
 				.build()));
 	}

@@ -1,0 +1,9 @@
+{
+  "parent": "blood_eye:custom/weather_detector",
+  "textures": {
+    "all": "blood_eye:blocks/weather_detector",
+    "particle": "blood_eye:blocks/iron_block_bricks",
+    "0": "blood_eye:blocks/weather_detector"
+  },
+  "render_type": "solid"
+}
