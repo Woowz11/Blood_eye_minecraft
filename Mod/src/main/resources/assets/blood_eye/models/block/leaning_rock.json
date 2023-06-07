@@ -1,9 +1,9 @@
 {
-  "parent": "blood_eye:custom/lay_item",
+  "parent": "blood_eye:custom/rock",
   "textures": {
     "all": "blood_eye:blocks/stone_rock",
     "particle": "blood_eye:blocks/null",
-    "0": "blood_eye:blocks/stick_"
+    "0": "blood_eye:blocks/stone"
   },
   "render_type": "cutout"
 }

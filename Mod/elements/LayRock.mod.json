@@ -9,7 +9,7 @@
     "textureRight": "",
     "textureBack": "",
     "renderType": 2,
-    "customModelName": "lay_item:default",
+    "customModelName": "rock:default",
     "rotationMode": 0,
     "enablePitch": false,
     "emissiveRendering": false,
@@ -24,12 +24,12 @@
     "disableOffset": false,
     "boundingBoxes": [
       {
-        "mx": 1.0,
+        "mx": 4.0,
         "my": 0.0,
-        "mz": 1.0,
-        "Mx": 15.0,
-        "My": 1.0,
-        "Mz": 15.0,
+        "mz": 4.0,
+        "Mx": 12.0,
+        "My": 5.0,
+        "Mz": 12.0,
         "subtract": false
       }
     ],
@@ -67,7 +67,7 @@
     "creativePickItem": {
       "value": "CUSTOM:StoneRock"
     },
-    "offsetType": "XZ",
+    "offsetType": "XYZ",
     "aiPathNodeType": "DEFAULT",
     "flammability": 0,
     "fireSpreadSpeed": 0,

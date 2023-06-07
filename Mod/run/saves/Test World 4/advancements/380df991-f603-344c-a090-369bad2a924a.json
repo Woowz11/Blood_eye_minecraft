@@ -1,0 +1,56 @@
+{
+  "minecraft:recipes/transportation/acacia_boat": {
+    "criteria": {
+      "in_water": "2023-06-07 13:21:19 +0300"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/oak_boat": {
+    "criteria": {
+      "in_water": "2023-06-07 13:21:19 +0300"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/dark_oak_boat": {
+    "criteria": {
+      "in_water": "2023-06-07 13:21:19 +0300"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/birch_boat": {
+    "criteria": {
+      "in_water": "2023-06-07 13:21:19 +0300"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/jungle_boat": {
+    "criteria": {
+      "in_water": "2023-06-07 13:21:19 +0300"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/mangrove_boat": {
+    "criteria": {
+      "in_water": "2023-06-07 13:21:19 +0300"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/spruce_boat": {
+    "criteria": {
+      "in_water": "2023-06-07 13:21:19 +0300"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:birch_forest": "2023-06-07 13:27:41 +0300",
+      "minecraft:beach": "2023-06-07 13:26:49 +0300",
+      "minecraft:dark_forest": "2023-06-07 13:13:48 +0300",
+      "minecraft:river": "2023-06-07 13:27:35 +0300",
+      "minecraft:forest": "2023-06-07 13:28:05 +0300",
+      "minecraft:old_growth_birch_forest": "2023-06-07 13:21:19 +0300"
+    },
+    "done": false
+  },
+  "DataVersion": 3120
+}

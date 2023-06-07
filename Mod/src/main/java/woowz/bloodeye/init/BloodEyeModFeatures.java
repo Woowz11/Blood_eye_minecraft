@@ -13,6 +13,7 @@ import woowz.bloodeye.world.features.Rock3Feature;
 import woowz.bloodeye.world.features.Rock2Feature;
 import woowz.bloodeye.world.features.MudFeature;
 import woowz.bloodeye.world.features.LayingstickFeature;
+import woowz.bloodeye.world.features.LayingRockFeature;
 import woowz.bloodeye.BloodEyeMod;
 
 import net.minecraftforge.registries.RegistryObject;
@@ -34,4 +35,5 @@ public class BloodEyeModFeatures {
 	public static final RegistryObject<Feature<?>> ROCK_3 = REGISTRY.register("rock_3", Rock3Feature::new);
 	public static final RegistryObject<Feature<?>> MUD = REGISTRY.register("mud", MudFeature::new);
 	public static final RegistryObject<Feature<?>> LAYINGSTICK = REGISTRY.register("layingstick", LayingstickFeature::new);
+	public static final RegistryObject<Feature<?>> LAYING_ROCK = REGISTRY.register("laying_rock", LayingRockFeature::new);
 }

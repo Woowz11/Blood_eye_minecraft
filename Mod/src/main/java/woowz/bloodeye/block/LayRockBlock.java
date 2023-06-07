@@ -45,7 +45,7 @@ public class LayRockBlock extends Block implements SimpleWaterloggedBlock {
 		super(BlockBehaviour.Properties.of(Material.STONE, MaterialColor.NONE)
 				.sound(new ForgeSoundType(1.0f, 1.0f, () -> new SoundEvent(new ResourceLocation("blood_eye:pickup")), () -> new SoundEvent(new ResourceLocation("blood_eye:null")), () -> new SoundEvent(new ResourceLocation("blood_eye:pickup")),
 						() -> new SoundEvent(new ResourceLocation("blood_eye:null")), () -> new SoundEvent(new ResourceLocation("blood_eye:null"))))
-				.instabreak().noCollission().noOcclusion().isRedstoneConductor((bs, br, bp) -> false).dynamicShape().offsetType(Block.OffsetType.XZ));
+				.instabreak().noCollission().noOcclusion().isRedstoneConductor((bs, br, bp) -> false).dynamicShape().offsetType(Block.OffsetType.XYZ));
 		this.registerDefaultState(this.stateDefinition.any().setValue(WATERLOGGED, false));
 	}
 
@@ -67,7 +67,7 @@ public class LayRockBlock extends Block implements SimpleWaterloggedBlock {
 	@Override
 	public VoxelShape getShape(BlockState state, BlockGetter world, BlockPos pos, CollisionContext context) {
 		Vec3 offset = state.getOffset(world, pos);
-		return box(1, 0, 1, 15, 1, 15).move(offset.x, offset.y, offset.z);
+		return box(4, 0, 4, 12, 5, 12).move(offset.x, offset.y, offset.z);
 	}
 
 	@Override
