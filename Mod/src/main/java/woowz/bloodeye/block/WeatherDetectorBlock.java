@@ -50,7 +50,9 @@ public class WeatherDetectorBlock extends Block implements SimpleWaterloggedBloc
 	@Override
 	public void appendHoverText(ItemStack itemstack, BlockGetter world, List<Component> list, TooltipFlag flag) {
 		super.appendHoverText(itemstack, world, list, flag);
-		list.add(Component.literal("0 - Clear\\n1 - Rain\\n 15 - Thunder"));
+		list.add(Component.literal("0 - Clear"));
+		list.add(Component.literal("1 - Rain"));
+		list.add(Component.literal("15 - Thunder"));
 	}
 
 	@Override

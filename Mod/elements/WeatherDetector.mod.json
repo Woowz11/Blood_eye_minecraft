@@ -44,7 +44,9 @@
     ],
     "name": "Weather Detector",
     "specialInfo": [
-      "0 - Clear\\n1 - Rain\\n 15 - Thunder"
+      "0 - Clear",
+      "1 - Rain",
+      "15 - Thunder"
     ],
     "hardness": 4.0,
     "resistance": 6.0,

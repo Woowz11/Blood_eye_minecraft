@@ -35,6 +35,6 @@ public class CopperHoeItem extends HoeItem {
 			public Ingredient getRepairIngredient() {
 				return Ingredient.of(new ItemStack(Items.COPPER_INGOT));
 			}
-		}, 0, -3f, new Item.Properties().tab(CreativeModeTab.TAB_TOOLS));
+		}, 0, -2f, new Item.Properties().tab(CreativeModeTab.TAB_TOOLS));
 	}
 }

@@ -8837,6 +8837,204 @@
           "src/main/java/woowz/bloodeye/command/WikimodCommand.java"
         ]
       }
+    },
+    {
+      "name": "WeatherDetector",
+      "type": "block",
+      "sortid": 564,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "weather_detector",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/block/entity/WeatherDetectorBlockEntity.java",
+          "src/main/java/woowz/bloodeye/block/WeatherDetectorBlock.java",
+          "src/main/resources/assets/blood_eye/models/block/weather_detector.json",
+          "src/main/resources/assets/blood_eye/models/item/weather_detector.json",
+          "src/main/resources/assets/blood_eye/blockstates/weather_detector.json"
+        ]
+      }
+    },
+    {
+      "name": "WeatherDetectorEmittedRedstonePower",
+      "type": "procedure",
+      "sortid": 565,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "weather_detector_emitted_redstone_power",
+      "metadata": {
+        "return_type": "number",
+        "files": [
+          "src/main/java/woowz/bloodeye/procedures/WeatherDetectorEmittedRedstonePowerProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Craft248",
+      "type": "recipe",
+      "sortid": 566,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_248",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_248.json"
+        ]
+      }
+    },
+    {
+      "name": "WeatherDetectorUpdateTick",
+      "type": "procedure",
+      "sortid": 567,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "weather_detector_update_tick",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/procedures/WeatherDetectorUpdateTickProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Painting15",
+      "type": "painting",
+      "sortid": 568,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "painting_15",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "Painting16",
+      "type": "painting",
+      "sortid": 569,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "painting_16",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "Painting17",
+      "type": "painting",
+      "sortid": 570,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "painting_17",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "Painting18",
+      "type": "painting",
+      "sortid": 571,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "painting_18",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "Painting19",
+      "type": "painting",
+      "sortid": 572,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "painting_19",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "Painting20",
+      "type": "painting",
+      "sortid": 573,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "painting_20",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "LootForestDange",
+      "type": "loottable",
+      "sortid": 574,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "loot_forest_dange",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/loot_tables/chests/forest_dungee.json"
+        ]
+      }
+    },
+    {
+      "name": "Painting21",
+      "type": "painting",
+      "sortid": 575,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "painting_21",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "Transistor",
+      "type": "item",
+      "sortid": 576,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "transistor",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/item/TransistorItem.java",
+          "src/main/resources/assets/blood_eye/models/item/transistor.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft249",
+      "type": "recipe",
+      "sortid": 577,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_249",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_249.json"
+        ]
+      }
     }
   ],
   "variable_elements": [
@@ -8926,8 +9124,8 @@
       "block.blood_eye.sandstone_bricks_slab": "Плита из песчанных кирпичей",
       "block.blood_eye.clay_bricks_wall": "Ограда из глиняных кирпичей",
       "block.blood_eye.mossy_bricks_slab": "Плита из замшелых кирпичей",
-      "block.blood_eye.netherite_bricks_stairs": "Ступеньки из незеритового блока",
       "block.blood_eye.warped_chair": "Искажённый стул",
+      "block.blood_eye.netherite_bricks_stairs": "Ступеньки из незеритового блока",
       "block.blood_eye.netherite_bricks_slab": "Плита из незеритового блока",
       "subtitles.pickup": "Взаимодействие с предметом",
       "block.blood_eye.acacia_chair": "Акациевый стул",
@@ -8956,6 +9154,7 @@
       "block.blood_eye.iron_bricks_stairs": "Ступеньки из железных кирпечей",
       "entity.blood_eye.debug_entity": "Откладочная Сущность",
       "item.blood_eye.banana": "Банан",
+      "item.blood_eye.transistor": "Transistor",
       "block.blood_eye.spruce_chair": "Еловый стул",
       "block.blood_eye.iron_bricks_slab": "Плита из железных кирпичей",
       "enchantment.blood_eye.explosivity": "Взрывучесть",
@@ -8974,6 +9173,7 @@
       "block.blood_eye.netherite_bricks": "Незеритовые кирпичи",
       "block.blood_eye.clay_bricks": "Глиняные кирпичи",
       "item.blood_eye.debug_entity_spawn_egg": "Яйцо призыва откладочной сущности",
+      "block.blood_eye.weather_detector": "Weather Detector",
       "block.blood_eye.lapis_bricks_stairs": "Ступеньки из лазуритового блока",
       "block.blood_eye.birch_chair": "Берёзовый стул",
       "block.blood_eye.clay_bricks_slab": "Плита из глиняных кирпичей",
@@ -9055,6 +9255,7 @@
       "block.blood_eye.iron_bricks_stairs": "Iron Bricks Stairs",
       "entity.blood_eye.debug_entity": "Debug Entity",
       "item.blood_eye.banana": "Banana",
+      "item.blood_eye.transistor": "Transistor",
       "enchantment.blood_eye.explosivity": "Explosivity",
       "block.blood_eye.spruce_chair": "Spruce Chair",
       "block.blood_eye.iron_bricks_slab": "Iron Bricks Slab",
@@ -9073,6 +9274,7 @@
       "block.blood_eye.netherite_bricks": "Netherite Bricks",
       "block.blood_eye.clay_bricks": "Clay Bricks",
       "item.blood_eye.debug_entity_spawn_egg": "Debug Entity Spawn Egg",
+      "block.blood_eye.weather_detector": "Weather Detector",
       "block.blood_eye.lapis_bricks_stairs": "Lapis Lazuli Bricks Stairs",
       "block.blood_eye.birch_chair": "Birch Chair",
       "block.blood_eye.clay_bricks_slab": "Clay Bricks Slab",

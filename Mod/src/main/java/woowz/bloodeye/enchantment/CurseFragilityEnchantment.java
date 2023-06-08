@@ -14,6 +14,11 @@ public class CurseFragilityEnchantment extends Enchantment {
 	}
 
 	@Override
+	public int getMaxLevel() {
+		return 3;
+	}
+
+	@Override
 	protected boolean checkCompatibility(Enchantment ench) {
 		return !List.of(Enchantments.MENDING, Enchantments.UNBREAKING).contains(ench);
 	}

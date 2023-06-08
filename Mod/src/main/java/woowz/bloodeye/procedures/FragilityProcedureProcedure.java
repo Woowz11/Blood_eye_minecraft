@@ -31,10 +31,10 @@ public class FragilityProcedureProcedure {
 		if (entity == null)
 			return;
 		if (entity instanceof Player) {
-			if (EnchantmentHelper.getItemEnchantmentLevel(BloodEyeModEnchantments.FRAGILITY.get(), (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY)) != 0) {
+			if (InSurvivalProcedure.execute(entity) && EnchantmentHelper.getItemEnchantmentLevel(BloodEyeModEnchantments.FRAGILITY.get(), (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY)) != 0) {
 				{
 					ItemStack _ist = (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY);
-					if (_ist.hurt(8, RandomSource.create(), null)) {
+					if (_ist.hurt((int) Math.round(Math.random() * (((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY)).getDamageValue() / 8)), RandomSource.create(), null)) {
 						_ist.shrink(1);
 						_ist.setDamageValue(0);
 					}

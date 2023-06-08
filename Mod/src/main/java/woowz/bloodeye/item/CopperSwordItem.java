@@ -21,7 +21,7 @@ public class CopperSwordItem extends SwordItem {
 			}
 
 			public float getAttackDamageBonus() {
-				return 3f;
+				return 1f;
 			}
 
 			public int getLevel() {
@@ -35,6 +35,6 @@ public class CopperSwordItem extends SwordItem {
 			public Ingredient getRepairIngredient() {
 				return Ingredient.of(new ItemStack(Items.COPPER_INGOT));
 			}
-		}, 3, -3f, new Item.Properties().tab(CreativeModeTab.TAB_COMBAT));
+		}, 3, -1.6f, new Item.Properties().tab(CreativeModeTab.TAB_COMBAT));
 	}
 }

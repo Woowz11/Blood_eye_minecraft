@@ -28,4 +28,11 @@ public class BloodEyeModPaintings {
 	public static final RegistryObject<PaintingVariant> PAINTING_12 = REGISTRY.register("painting_12", () -> new PaintingVariant(16, 16));
 	public static final RegistryObject<PaintingVariant> PAINTING_13 = REGISTRY.register("painting_13", () -> new PaintingVariant(16, 16));
 	public static final RegistryObject<PaintingVariant> PAINTING_14 = REGISTRY.register("painting_14", () -> new PaintingVariant(64, 64));
+	public static final RegistryObject<PaintingVariant> PAINTING_15 = REGISTRY.register("painting_15", () -> new PaintingVariant(32, 32));
+	public static final RegistryObject<PaintingVariant> PAINTING_16 = REGISTRY.register("painting_16", () -> new PaintingVariant(32, 32));
+	public static final RegistryObject<PaintingVariant> PAINTING_17 = REGISTRY.register("painting_17", () -> new PaintingVariant(32, 32));
+	public static final RegistryObject<PaintingVariant> PAINTING_18 = REGISTRY.register("painting_18", () -> new PaintingVariant(32, 32));
+	public static final RegistryObject<PaintingVariant> PAINTING_19 = REGISTRY.register("painting_19", () -> new PaintingVariant(32, 32));
+	public static final RegistryObject<PaintingVariant> PAINTING_20 = REGISTRY.register("painting_20", () -> new PaintingVariant(32, 32));
+	public static final RegistryObject<PaintingVariant> PAINTING_21 = REGISTRY.register("painting_21", () -> new PaintingVariant(16, 16));
 }

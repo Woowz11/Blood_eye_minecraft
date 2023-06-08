@@ -4,6 +4,7 @@
  */
 package woowz.bloodeye.init;
 
+import woowz.bloodeye.item.TransistorItem;
 import woowz.bloodeye.item.StoneRockItem;
 import woowz.bloodeye.item.ScrambledeggsinpotatoItem;
 import woowz.bloodeye.item.ScrambledeggItem;
@@ -130,6 +131,7 @@ public class BloodEyeModItems {
 	public static final RegistryObject<Item> LEANING_STICK = block(BloodEyeModBlocks.LEANING_STICK, null);
 	public static final RegistryObject<Item> LEANING_ROCK = block(BloodEyeModBlocks.LEANING_ROCK, null);
 	public static final RegistryObject<Item> WEATHER_DETECTOR = block(BloodEyeModBlocks.WEATHER_DETECTOR, CreativeModeTab.TAB_REDSTONE);
+	public static final RegistryObject<Item> TRANSISTOR = REGISTRY.register("transistor", () -> new TransistorItem());
 
 	private static RegistryObject<Item> block(RegistryObject<Block> block, CreativeModeTab tab) {
 		return REGISTRY.register(block.getId().getPath(), () -> new BlockItem(block.get(), new Item.Properties().tab(tab)));

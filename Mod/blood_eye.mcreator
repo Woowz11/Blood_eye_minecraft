@@ -8918,6 +8918,123 @@
           }
         ]
       }
+    },
+    {
+      "name": "Painting15",
+      "type": "painting",
+      "sortid": 568,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "painting_15",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "Painting16",
+      "type": "painting",
+      "sortid": 569,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "painting_16",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "Painting17",
+      "type": "painting",
+      "sortid": 570,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "painting_17",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "Painting18",
+      "type": "painting",
+      "sortid": 571,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "painting_18",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "Painting19",
+      "type": "painting",
+      "sortid": 572,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "painting_19",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "Painting20",
+      "type": "painting",
+      "sortid": 573,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "painting_20",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "Painting21",
+      "type": "painting",
+      "sortid": 575,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "painting_21",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "Transistor",
+      "type": "item",
+      "sortid": 576,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "transistor",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/item/TransistorItem.java",
+          "src/main/resources/assets/blood_eye/models/item/transistor.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft249",
+      "type": "recipe",
+      "sortid": 577,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_249",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_249.json"
+        ]
+      }
+    },
+    {
+      "name": "LootForestDungee",
+      "type": "loottable",
+      "sortid": 578,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "loot_forest_dungee",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/minecraft/loot_tables/chests/forest_dungee.json"
+        ]
+      }
     }
   ],
   "variable_elements": [
@@ -9037,6 +9154,7 @@
       "block.blood_eye.iron_bricks_stairs": "Ступеньки из железных кирпечей",
       "entity.blood_eye.debug_entity": "Откладочная Сущность",
       "item.blood_eye.banana": "Банан",
+      "item.blood_eye.transistor": "Транзистор",
       "block.blood_eye.spruce_chair": "Еловый стул",
       "block.blood_eye.iron_bricks_slab": "Плита из железных кирпичей",
       "enchantment.blood_eye.explosivity": "Взрывучесть",
@@ -9055,7 +9173,7 @@
       "block.blood_eye.netherite_bricks": "Незеритовые кирпичи",
       "block.blood_eye.clay_bricks": "Глиняные кирпичи",
       "item.blood_eye.debug_entity_spawn_egg": "Яйцо призыва откладочной сущности",
-      "block.blood_eye.weather_detector": "Weather Detector",
+      "block.blood_eye.weather_detector": "Датчик погоды",
       "block.blood_eye.lapis_bricks_stairs": "Ступеньки из лазуритового блока",
       "block.blood_eye.birch_chair": "Берёзовый стул",
       "block.blood_eye.clay_bricks_slab": "Плита из глиняных кирпичей",
@@ -9137,6 +9255,7 @@
       "block.blood_eye.iron_bricks_stairs": "Iron Bricks Stairs",
       "entity.blood_eye.debug_entity": "Debug Entity",
       "item.blood_eye.banana": "Banana",
+      "item.blood_eye.transistor": "Transistor",
       "enchantment.blood_eye.explosivity": "Explosivity",
       "block.blood_eye.spruce_chair": "Spruce Chair",
       "block.blood_eye.iron_bricks_slab": "Iron Bricks Slab",
