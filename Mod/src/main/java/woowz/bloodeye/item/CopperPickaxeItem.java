@@ -21,7 +21,7 @@ public class CopperPickaxeItem extends PickaxeItem {
 			}
 
 			public float getAttackDamageBonus() {
-				return 0f;
+				return 2f;
 			}
 
 			public int getLevel() {
@@ -35,6 +35,6 @@ public class CopperPickaxeItem extends PickaxeItem {
 			public Ingredient getRepairIngredient() {
 				return Ingredient.of(new ItemStack(Items.COPPER_INGOT));
 			}
-		}, 1, -2.4f, new Item.Properties().tab(CreativeModeTab.TAB_TOOLS));
+		}, 1, -2f, new Item.Properties().tab(CreativeModeTab.TAB_TOOLS));
 	}
 }

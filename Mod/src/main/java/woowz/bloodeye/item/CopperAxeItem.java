@@ -35,6 +35,6 @@ public class CopperAxeItem extends AxeItem {
 			public Ingredient getRepairIngredient() {
 				return Ingredient.of(new ItemStack(Items.COPPER_INGOT));
 			}
-		}, 1, -3f, new Item.Properties().tab(CreativeModeTab.TAB_TOOLS));
+		}, 1, -2.7f, new Item.Properties().tab(CreativeModeTab.TAB_TOOLS));
 	}
 }

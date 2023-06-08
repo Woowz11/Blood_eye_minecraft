@@ -1,0 +1,24 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "side": "cauldron_side",
+        "top": "cauldron_top",
+        "4": "chesse_block",
+        "bottom": "cauldron_bottom",
+        "inside": "cauldron_inner"
+      },
+      "name": "default"
+    },
+    "milk": {
+      "map": {
+        "side": "cauldron_side",
+        "top": "cauldron_top",
+        "4": "milk_still",
+        "bottom": "cauldron_bottom",
+        "inside": "cauldron_inner"
+      },
+      "name": "milk"
+    }
+  }
+}

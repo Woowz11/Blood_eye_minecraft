@@ -3,7 +3,7 @@
   "config": {
     "tries": 20,
     "xz_spread": 16,
-    "y_spread": 5,
+    "y_spread": 256,
     "feature": {
       "feature": {
         "type": "minecraft:simple_block",
@@ -35,7 +35,8 @@
                   "minecraft:grass_block",
                   "minecraft:sand",
                   "minecraft:gravel",
-                  "minecraft:dirt"
+                  "minecraft:dirt",
+                  "minecraft:stone"
                 ],
                 "offset": [
                   0,

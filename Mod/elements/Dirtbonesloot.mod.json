@@ -66,7 +66,7 @@
       },
       {
         "minrolls": 0,
-        "maxrolls": 1,
+        "maxrolls": 3,
         "minbonusrolls": 0,
         "maxbonusrolls": 1,
         "hasbonusrolls": true,
@@ -177,6 +177,29 @@
             "affectedByFortune": false,
             "explosionDecay": false,
             "silkTouchMode": 1
+          }
+        ]
+      },
+      {
+        "minrolls": 0,
+        "maxrolls": 1,
+        "minbonusrolls": 1,
+        "maxbonusrolls": 1,
+        "hasbonusrolls": false,
+        "entries": [
+          {
+            "type": "item",
+            "item": {
+              "value": "Items.STRING"
+            },
+            "weight": 30,
+            "minCount": 0,
+            "maxCount": 6,
+            "minEnchantmentLevel": 0,
+            "maxEnchantmentLevel": 0,
+            "affectedByFortune": false,
+            "explosionDecay": false,
+            "silkTouchMode": 0
           }
         ]
       }

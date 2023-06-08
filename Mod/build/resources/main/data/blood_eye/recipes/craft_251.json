@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "01",
+    "23"
+  ],
+  "key": {
+    "0": {
+      "item": "blood_eye:cheese"
+    },
+    "1": {
+      "item": "blood_eye:cheese"
+    },
+    "2": {
+      "item": "blood_eye:cheese"
+    },
+    "3": {
+      "item": "blood_eye:cheese"
+    }
+  },
+  "result": {
+    "item": "blood_eye:cheese_block",
+    "count": 1
+  }
+}

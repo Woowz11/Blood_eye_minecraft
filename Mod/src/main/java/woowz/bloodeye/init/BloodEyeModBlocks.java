@@ -67,6 +67,9 @@ import woowz.bloodeye.block.ClayBricksWallBlock;
 import woowz.bloodeye.block.ClayBricksStairsBlock;
 import woowz.bloodeye.block.ClayBricksSlabBlock;
 import woowz.bloodeye.block.ClayBricksBlockBlock;
+import woowz.bloodeye.block.CheeseBlockBlock;
+import woowz.bloodeye.block.CauldronMilkBlock;
+import woowz.bloodeye.block.CauldronCheeseBlock;
 import woowz.bloodeye.block.C4Block;
 import woowz.bloodeye.block.BirchTableBlock;
 import woowz.bloodeye.block.BirchChairBlock;
@@ -154,6 +157,9 @@ public class BloodEyeModBlocks {
 	public static final RegistryObject<Block> LEANING_STICK = REGISTRY.register("leaning_stick", () -> new LaystickBlock());
 	public static final RegistryObject<Block> LEANING_ROCK = REGISTRY.register("leaning_rock", () -> new LayRockBlock());
 	public static final RegistryObject<Block> WEATHER_DETECTOR = REGISTRY.register("weather_detector", () -> new WeatherDetectorBlock());
+	public static final RegistryObject<Block> CHEESE_BLOCK = REGISTRY.register("cheese_block", () -> new CheeseBlockBlock());
+	public static final RegistryObject<Block> CAULDRON_MILK = REGISTRY.register("cauldron_milk", () -> new CauldronMilkBlock());
+	public static final RegistryObject<Block> CAULDRON_CHEESE = REGISTRY.register("cauldron_cheese", () -> new CauldronCheeseBlock());
 
 	@Mod.EventBusSubscriber(bus = Mod.EventBusSubscriber.Bus.MOD, value = Dist.CLIENT)
 	public static class ClientSideHandler {

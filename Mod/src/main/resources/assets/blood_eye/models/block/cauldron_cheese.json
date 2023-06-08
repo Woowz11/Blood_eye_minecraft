@@ -1,0 +1,13 @@
+{
+  "parent": "blood_eye:custom/cauldron_milk",
+  "textures": {
+    "all": "blood_eye:blocks/cauldron_side",
+    "particle": "blood_eye:blocks/cauldron_side",
+    "side": "blood_eye:blocks/cauldron_side",
+    "top": "blood_eye:blocks/cauldron_top",
+    "4": "blood_eye:blocks/chesse_block",
+    "bottom": "blood_eye:blocks/cauldron_bottom",
+    "inside": "blood_eye:blocks/cauldron_inner"
+  },
+  "render_type": "solid"
+}

@@ -5,6 +5,14 @@
 package woowz.bloodeye.init;
 
 import woowz.bloodeye.item.TransistorItem;
+import woowz.bloodeye.item.Sword3redItem;
+import woowz.bloodeye.item.Sword3cyanItem;
+import woowz.bloodeye.item.Sword3YellowItem;
+import woowz.bloodeye.item.Sword3PurpleItem;
+import woowz.bloodeye.item.Sword3Item;
+import woowz.bloodeye.item.Sword3GreenItem;
+import woowz.bloodeye.item.Sword2Item;
+import woowz.bloodeye.item.Sword1Item;
 import woowz.bloodeye.item.StoneRockItem;
 import woowz.bloodeye.item.ScrambledeggsinpotatoItem;
 import woowz.bloodeye.item.ScrambledeggItem;
@@ -132,6 +140,17 @@ public class BloodEyeModItems {
 	public static final RegistryObject<Item> LEANING_ROCK = block(BloodEyeModBlocks.LEANING_ROCK, null);
 	public static final RegistryObject<Item> WEATHER_DETECTOR = block(BloodEyeModBlocks.WEATHER_DETECTOR, CreativeModeTab.TAB_REDSTONE);
 	public static final RegistryObject<Item> TRANSISTOR = REGISTRY.register("transistor", () -> new TransistorItem());
+	public static final RegistryObject<Item> CHEESE_BLOCK = block(BloodEyeModBlocks.CHEESE_BLOCK, CreativeModeTab.TAB_FOOD);
+	public static final RegistryObject<Item> CAULDRON_MILK = block(BloodEyeModBlocks.CAULDRON_MILK, null);
+	public static final RegistryObject<Item> CAULDRON_CHEESE = block(BloodEyeModBlocks.CAULDRON_CHEESE, null);
+	public static final RegistryObject<Item> SWORD_TEMP = REGISTRY.register("sword_temp", () -> new Sword1Item());
+	public static final RegistryObject<Item> SWORD_MAELSTROM = REGISTRY.register("sword_maelstrom", () -> new Sword2Item());
+	public static final RegistryObject<Item> SWORD_KARDAZONE = REGISTRY.register("sword_kardazone", () -> new Sword3Item());
+	public static final RegistryObject<Item> SWORD_3RED = REGISTRY.register("sword_3red", () -> new Sword3redItem());
+	public static final RegistryObject<Item> SWORD_3CYAN = REGISTRY.register("sword_3cyan", () -> new Sword3cyanItem());
+	public static final RegistryObject<Item> SWORD_3_GREEN = REGISTRY.register("sword_3_green", () -> new Sword3GreenItem());
+	public static final RegistryObject<Item> SWORD_3_YELLOW = REGISTRY.register("sword_3_yellow", () -> new Sword3YellowItem());
+	public static final RegistryObject<Item> SWORD_3_PURPLE = REGISTRY.register("sword_3_purple", () -> new Sword3PurpleItem());
 
 	private static RegistryObject<Item> block(RegistryObject<Block> block, CreativeModeTab tab) {
 		return REGISTRY.register(block.getId().getPath(), () -> new BlockItem(block.get(), new Item.Properties().tab(tab)));

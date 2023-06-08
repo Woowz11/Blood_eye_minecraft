@@ -40,6 +40,8 @@
     "blood_eye:gold_door",
     "blood_eye:gold_trapdoor",
     "blood_eye:sandstone_pressure_plate",
-    "blood_eye:weather_detector"
+    "blood_eye:weather_detector",
+    "blood_eye:cauldron_milk",
+    "blood_eye:cauldron_cheese"
   ]
 }

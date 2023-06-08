@@ -1,0 +1,33 @@
+{
+  "_fv": 39,
+  "_type": "tool",
+  "definition": {
+    "renderType": 0,
+    "texture": "sword1",
+    "customModelName": "Normal",
+    "name": "Tempo-Blade",
+    "specialInfo": [],
+    "creativeTab": {
+      "value": "COMBAT"
+    },
+    "toolType": "Sword",
+    "harvestLevel": 2,
+    "efficiency": 6.0,
+    "attackSpeed": 1.3,
+    "enchantability": 10,
+    "damageVsEntity": 6.0,
+    "usageCount": 670,
+    "blocksAffected": [],
+    "hasGlow": false,
+    "repairItems": [],
+    "immuneToFire": true,
+    "stayInGridWhenCrafting": false,
+    "damageOnCrafting": false,
+    "onEntityHitWith": {
+      "name": "Sword1LivingEntityIsHitWithTool"
+    },
+    "onItemInUseTick": {
+      "name": "Sword1ToolInHandTick"
+    }
+  }
+}

@@ -35,4 +35,9 @@ public class BloodEyeModPaintings {
 	public static final RegistryObject<PaintingVariant> PAINTING_19 = REGISTRY.register("painting_19", () -> new PaintingVariant(32, 32));
 	public static final RegistryObject<PaintingVariant> PAINTING_20 = REGISTRY.register("painting_20", () -> new PaintingVariant(32, 32));
 	public static final RegistryObject<PaintingVariant> PAINTING_21 = REGISTRY.register("painting_21", () -> new PaintingVariant(16, 16));
+	public static final RegistryObject<PaintingVariant> PAINTING_22 = REGISTRY.register("painting_22", () -> new PaintingVariant(16, 16));
+	public static final RegistryObject<PaintingVariant> PAINTING_23 = REGISTRY.register("painting_23", () -> new PaintingVariant(16, 16));
+	public static final RegistryObject<PaintingVariant> PAINTING_24 = REGISTRY.register("painting_24", () -> new PaintingVariant(16, 16));
+	public static final RegistryObject<PaintingVariant> PAINTING_25 = REGISTRY.register("painting_25", () -> new PaintingVariant(16, 16));
+	public static final RegistryObject<PaintingVariant> PAINTING_26 = REGISTRY.register("painting_26", () -> new PaintingVariant(16, 16));
 }

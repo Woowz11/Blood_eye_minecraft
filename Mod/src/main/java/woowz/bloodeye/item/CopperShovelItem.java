@@ -21,7 +21,7 @@ public class CopperShovelItem extends ShovelItem {
 			}
 
 			public float getAttackDamageBonus() {
-				return 0f;
+				return 2.5f;
 			}
 
 			public int getLevel() {

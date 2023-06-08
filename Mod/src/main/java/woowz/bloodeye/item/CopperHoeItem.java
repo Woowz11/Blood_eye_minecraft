@@ -21,7 +21,7 @@ public class CopperHoeItem extends HoeItem {
 			}
 
 			public float getAttackDamageBonus() {
-				return -1f;
+				return 0f;
 			}
 
 			public int getLevel() {
@@ -35,6 +35,6 @@ public class CopperHoeItem extends HoeItem {
 			public Ingredient getRepairIngredient() {
 				return Ingredient.of(new ItemStack(Items.COPPER_INGOT));
 			}
-		}, 0, -2f, new Item.Properties().tab(CreativeModeTab.TAB_TOOLS));
+		}, 0, -0.5f, new Item.Properties().tab(CreativeModeTab.TAB_TOOLS));
 	}
 }
