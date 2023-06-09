@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "012",
+    "345"
+  ],
+  "key": {
+    "0": {
+      "item": "blood_eye:gold_bricks"
+    },
+    "1": {
+      "item": "blood_eye:gold_bricks"
+    },
+    "2": {
+      "item": "blood_eye:gold_bricks"
+    },
+    "3": {
+      "item": "blood_eye:gold_bricks"
+    },
+    "4": {
+      "item": "blood_eye:gold_bricks"
+    },
+    "5": {
+      "item": "blood_eye:gold_bricks"
+    }
+  },
+  "result": {
+    "item": "blood_eye:gold_bricks_wall",
+    "count": 6
+  }
+}

@@ -9370,6 +9370,18 @@
             "type": "entity"
           },
           {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
             "name": "world",
             "type": "world"
           }
@@ -10083,6 +10095,650 @@
           "src/main/resources/data/minecraft/recipes/stone_sword.json"
         ]
       }
+    },
+    {
+      "name": "Sword5",
+      "type": "tool",
+      "sortid": 647,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sword_goyndelf_arck",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/blood_eye/models/item/sword_goyndelf_arck.json",
+          "src/main/java/woowz/bloodeye/item/Sword5Item.java"
+        ]
+      }
+    },
+    {
+      "name": "Sword5Crit",
+      "type": "procedure",
+      "sortid": 648,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sword_5_crit",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/procedures/Sword5CritProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "sourceentity",
+            "type": "entity"
+          }
+        ]
+      }
+    },
+    {
+      "name": "ChocolateBlock",
+      "type": "block",
+      "sortid": 649,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "chocolate_block",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/blood_eye/models/item/chocolate_block.json",
+          "src/main/resources/assets/blood_eye/models/block/chocolate_block.json",
+          "src/main/resources/assets/blood_eye/blockstates/chocolate_block.json",
+          "src/main/java/woowz/bloodeye/block/ChocolateBlockBlock.java"
+        ]
+      }
+    },
+    {
+      "name": "Craft262",
+      "type": "recipe",
+      "sortid": 650,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_262",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_262.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft263",
+      "type": "recipe",
+      "sortid": 651,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_263",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_263.json"
+        ]
+      }
+    },
+    {
+      "name": "IronBricksWall",
+      "type": "block",
+      "sortid": 652,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "iron_bricks_wall",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/blood_eye/models/block/iron_bricks_wall_post.json",
+          "src/main/resources/assets/blood_eye/models/item/iron_bricks_wall.json",
+          "src/main/resources/assets/blood_eye/models/block/iron_bricks_wall_inventory.json",
+          "src/main/resources/assets/blood_eye/blockstates/iron_bricks_wall.json",
+          "src/main/resources/assets/blood_eye/models/block/iron_bricks_wall_side_tall.json",
+          "src/main/java/woowz/bloodeye/block/IronBricksWallBlock.java",
+          "src/main/resources/assets/blood_eye/models/block/iron_bricks_wall.json"
+        ]
+      }
+    },
+    {
+      "name": "GoldBricksWall",
+      "type": "block",
+      "sortid": 653,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "gold_bricks_wall",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/blood_eye/models/block/gold_bricks_wall_post.json",
+          "src/main/resources/assets/blood_eye/models/item/gold_bricks_wall.json",
+          "src/main/resources/assets/blood_eye/blockstates/gold_bricks_wall.json",
+          "src/main/resources/assets/blood_eye/models/block/gold_bricks_wall_side_tall.json",
+          "src/main/resources/assets/blood_eye/models/block/gold_bricks_wall.json",
+          "src/main/java/woowz/bloodeye/block/GoldBricksWallBlock.java",
+          "src/main/resources/assets/blood_eye/models/block/gold_bricks_wall_inventory.json"
+        ]
+      }
+    },
+    {
+      "name": "EmeraldBricksWall",
+      "type": "block",
+      "sortid": 654,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "emerald_bricks_wall",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/block/EmeraldBricksWallBlock.java",
+          "src/main/resources/assets/blood_eye/models/block/emerald_bricks_wall.json",
+          "src/main/resources/assets/blood_eye/models/block/emerald_bricks_wall_side_tall.json",
+          "src/main/resources/assets/blood_eye/blockstates/emerald_bricks_wall.json",
+          "src/main/resources/assets/blood_eye/models/block/emerald_bricks_wall_inventory.json",
+          "src/main/resources/assets/blood_eye/models/item/emerald_bricks_wall.json",
+          "src/main/resources/assets/blood_eye/models/block/emerald_bricks_wall_post.json"
+        ]
+      }
+    },
+    {
+      "name": "DiamondBricksWall",
+      "type": "block",
+      "sortid": 655,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "diamond_bricks_wall",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/blood_eye/models/block/diamond_bricks_wall_inventory.json",
+          "src/main/java/woowz/bloodeye/block/DiamondBricksWallBlock.java",
+          "src/main/resources/assets/blood_eye/models/block/diamond_bricks_wall.json",
+          "src/main/resources/assets/blood_eye/models/item/diamond_bricks_wall.json",
+          "src/main/resources/assets/blood_eye/models/block/diamond_bricks_wall_post.json",
+          "src/main/resources/assets/blood_eye/blockstates/diamond_bricks_wall.json",
+          "src/main/resources/assets/blood_eye/models/block/diamond_bricks_wall_side_tall.json"
+        ]
+      }
+    },
+    {
+      "name": "RedstoneBricksWall",
+      "type": "block",
+      "sortid": 656,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "redstone_bricks_wall",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/blood_eye/models/item/redstone_bricks_wall.json",
+          "src/main/java/woowz/bloodeye/block/RedstoneBricksWallBlock.java",
+          "src/main/resources/assets/blood_eye/models/block/redstone_bricks_wall.json",
+          "src/main/resources/assets/blood_eye/models/block/redstone_bricks_wall_post.json",
+          "src/main/resources/assets/blood_eye/blockstates/redstone_bricks_wall.json",
+          "src/main/resources/assets/blood_eye/models/block/redstone_bricks_wall_side_tall.json",
+          "src/main/resources/assets/blood_eye/models/block/redstone_bricks_wall_inventory.json"
+        ]
+      }
+    },
+    {
+      "name": "NetheriteBricksWall",
+      "type": "block",
+      "sortid": 657,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "netherite_bricks_wall",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/blood_eye/models/block/netherite_bricks_wall_side_tall.json",
+          "src/main/resources/assets/blood_eye/models/block/netherite_bricks_wall_post.json",
+          "src/main/java/woowz/bloodeye/block/NetheriteBricksWallBlock.java",
+          "src/main/resources/assets/blood_eye/models/block/netherite_bricks_wall_inventory.json",
+          "src/main/resources/assets/blood_eye/models/block/netherite_bricks_wall.json",
+          "src/main/resources/assets/blood_eye/models/item/netherite_bricks_wall.json",
+          "src/main/resources/assets/blood_eye/blockstates/netherite_bricks_wall.json"
+        ]
+      }
+    },
+    {
+      "name": "LapisBricksWall",
+      "type": "block",
+      "sortid": 658,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "lapis_bricks_wall",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/blood_eye/blockstates/lapis_bricks_wall.json",
+          "src/main/resources/assets/blood_eye/models/block/lapis_bricks_wall_post.json",
+          "src/main/java/woowz/bloodeye/block/LapisBricksWallBlock.java",
+          "src/main/resources/assets/blood_eye/models/item/lapis_bricks_wall.json",
+          "src/main/resources/assets/blood_eye/models/block/lapis_bricks_wall.json",
+          "src/main/resources/assets/blood_eye/models/block/lapis_bricks_wall_side_tall.json",
+          "src/main/resources/assets/blood_eye/models/block/lapis_bricks_wall_inventory.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft264",
+      "type": "recipe",
+      "sortid": 659,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_264",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_264.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft265",
+      "type": "recipe",
+      "sortid": 660,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_265",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_265.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft266",
+      "type": "recipe",
+      "sortid": 661,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_266",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_266.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft267",
+      "type": "recipe",
+      "sortid": 662,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_267",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_267.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft268",
+      "type": "recipe",
+      "sortid": 663,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_268",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_268.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft269",
+      "type": "recipe",
+      "sortid": 664,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_269",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_269.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft270",
+      "type": "recipe",
+      "sortid": 665,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_270",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_270.json"
+        ]
+      }
+    },
+    {
+      "name": "Sccraft42",
+      "type": "recipe",
+      "sortid": 666,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sccraft_42",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/sccraft_42.json"
+        ]
+      }
+    },
+    {
+      "name": "Sccraft43",
+      "type": "recipe",
+      "sortid": 667,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sccraft_43",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/sccraft_43.json"
+        ]
+      }
+    },
+    {
+      "name": "Sccraft44",
+      "type": "recipe",
+      "sortid": 668,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sccraft_44",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/sccraft_44.json"
+        ]
+      }
+    },
+    {
+      "name": "Sccraft45",
+      "type": "recipe",
+      "sortid": 669,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sccraft_45",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/sccraft_45.json"
+        ]
+      }
+    },
+    {
+      "name": "Sccraft46",
+      "type": "recipe",
+      "sortid": 670,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sccraft_46",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/sccraft_46.json"
+        ]
+      }
+    },
+    {
+      "name": "Sccraft47",
+      "type": "recipe",
+      "sortid": 671,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sccraft_47",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/sccraft_47.json"
+        ]
+      }
+    },
+    {
+      "name": "Sccraft48",
+      "type": "recipe",
+      "sortid": 672,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sccraft_48",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/sccraft_48.json"
+        ]
+      }
+    },
+    {
+      "name": "Sccraft49",
+      "type": "recipe",
+      "sortid": 673,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sccraft_49",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/sccraft_49.json"
+        ]
+      }
+    },
+    {
+      "name": "Sccraft50",
+      "type": "recipe",
+      "sortid": 674,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sccraft_50",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/sccraft_50.json"
+        ]
+      }
+    },
+    {
+      "name": "Coin",
+      "type": "item",
+      "sortid": 675,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "coin",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/blood_eye/models/item/coin.json",
+          "src/main/java/woowz/bloodeye/item/CoinItem.java"
+        ]
+      }
+    },
+    {
+      "name": "Fcraft59",
+      "type": "recipe",
+      "sortid": 676,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fcraft_59",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/fcraft_59.json"
+        ]
+      }
+    },
+    {
+      "name": "BigPot",
+      "type": "block",
+      "sortid": 677,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ancient_vase",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/blood_eye/models/item/ancient_vase.json",
+          "src/main/resources/assets/blood_eye/blockstates/ancient_vase.json",
+          "src/main/java/woowz/bloodeye/block/BigPotBlock.java",
+          "src/main/resources/assets/blood_eye/models/block/ancient_vase.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft271",
+      "type": "recipe",
+      "sortid": 678,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_271",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_271.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft272",
+      "type": "recipe",
+      "sortid": 679,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_272",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_272.json"
+        ]
+      }
+    },
+    {
+      "name": "Fcraft60",
+      "type": "recipe",
+      "sortid": 680,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fcraft_60",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/fcraft_60.json"
+        ]
+      }
+    },
+    {
+      "name": "MushketAmmo",
+      "type": "item",
+      "sortid": 681,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "flint_gunpowder",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/blood_eye/models/item/flint_gunpowder.json",
+          "src/main/java/woowz/bloodeye/item/MushketAmmoItem.java"
+        ]
+      }
+    },
+    {
+      "name": "MushketProjectileHitsBlock",
+      "type": "procedure",
+      "sortid": 682,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "mushket_projectile_hits_block",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/procedures/MushketProjectileHitsBlockProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Mushket",
+      "type": "rangeditem",
+      "sortid": 683,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "musket",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/entity/MushketEntity.java",
+          "src/main/resources/assets/blood_eye/models/item/musket.json",
+          "src/main/java/woowz/bloodeye/item/MushketItem.java"
+        ]
+      }
+    },
+    {
+      "name": "Craft273",
+      "type": "recipe",
+      "sortid": 684,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_273",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_273.json"
+        ]
+      }
+    },
+    {
+      "name": "AncientvaseLoot",
+      "type": "loottable",
+      "sortid": 685,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ancientvase_loot",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/loot_tables/blocks/ancient_vase.json"
+        ]
+      }
+    },
+    {
+      "name": "Gm",
+      "type": "command",
+      "sortid": 686,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "gm",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/command/GmCommand.java"
+        ]
+      }
+    },
+    {
+      "name": "Gmprocedure",
+      "type": "procedure",
+      "sortid": 687,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "gmprocedure",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/procedures/GmprocedureProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "arguments",
+            "type": "cmdcontext"
+          },
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      }
+    },
+    {
+      "name": "MushketProjectileHitsLivingEntity",
+      "type": "procedure",
+      "sortid": 688,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "mushket_projectile_hits_living_entity",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/procedures/MushketProjectileHitsLivingEntityProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "immediatesourceentity",
+            "type": "entity"
+          }
+        ]
+      },
+      "path": "~/legent_1"
     }
   ],
   "variable_elements": [
@@ -10149,12 +10805,34 @@
       ],
       "category": "block",
       "subtitle": "C4 Activation"
+    },
+    {
+      "name": "vase_broken",
+      "files": [
+        "pot_broken_1",
+        "pot_broken_2",
+        "pot_broken_3",
+        "pot_broken_4"
+      ],
+      "category": "block",
+      "subtitle": "Vase Breaks"
+    },
+    {
+      "name": "musket_shot",
+      "files": [
+        "mushket_shot_1",
+        "mushket_shot_2",
+        "mushket_shot_3",
+        "mushket_shot_4"
+      ],
+      "category": "player",
+      "subtitle": "Musket Shot"
     }
   ],
   "language_map": {
     "ru_ru": {
       "item.blood_eye.chocolate": "Шоколад",
-      "item.blood_eye.sword_kardazone_yellow": "§eКардзон",
+      "item.blood_eye.sword_kardazone_yellow": "§eКардазон",
       "block.blood_eye.dripstone_block_wet": "Влажный капельниковый блок",
       "item.blood_eye.chocolate_candy": "Шоколадная конфета",
       "block.blood_eye.iron_bricks": "Железные кирпичи",
@@ -10162,28 +10840,32 @@
       "block.blood_eye.jungle_chair": "Стул из тропического дерева",
       "block.blood_eye.mangrove_chair": "Мангровый стул",
       "block.blood_eye.diamond_bricks_slab": "Плита из алмазных кирпичей",
-      "item.blood_eye.sword_kardazone_magenta": "§5Кардзон",
+      "block.blood_eye.gold_bricks_wall": "Ограда из золотых кирпичей",
+      "item.blood_eye.sword_kardazone_magenta": "§5Кардазон",
+      "item.blood_eye.sword_kardazone_red": "§4Кардазон",
       "item.blood_eye.dish_chicken_in_fish_sauce": "Курица в рыбном соусе",
-      "item.blood_eye.sword_kardazone_red": "§4Кардзон",
-      "item.blood_eye.caramel_golden_apple": "Карамелизированное золотое яблоко",
       "item.blood_eye.sword_maelstrom": "Меч-Омут",
+      "item.blood_eye.caramel_golden_apple": "Карамелизированное золотое яблоко",
       "block.blood_eye.gold_bars": "Золотая решётка",
       "block.blood_eye.obsidian_bricks_stairs": "Ступеньки из обсидиановых кирпичей",
       "block.blood_eye.stone_door": "Каменная дверь",
       "item.blood_eye.copper_nugget": "Кусочек меди",
+      "item.blood_eye.musket": "Мушкет",
       "item.blood_eye.caramel": "Карамель",
       "block.blood_eye.cobblestone_dirty": "Грязный булыжник",
-      "subtitles.null": "",
       "block.blood_eye.cauldron_milk": "Котёл с молоком",
+      "subtitles.null": "",
       "block.blood_eye.crimson_table": "Багровый стол",
       "block.blood_eye.sandstone_bricks_slab": "Плита из песчанных кирпичей",
+      "block.blood_eye.iron_bricks_wall": "Ограда из железных кирпичей",
       "block.blood_eye.clay_bricks_wall": "Ограда из глиняных кирпичей",
       "block.blood_eye.mossy_bricks_slab": "Плита из замшелых кирпичей",
-      "block.blood_eye.netherite_bricks_stairs": "Ступеньки из незеритового блока",
       "block.blood_eye.warped_chair": "Искажённый стул",
+      "block.blood_eye.netherite_bricks_stairs": "Ступеньки из незеритового блока",
       "block.blood_eye.netherite_bricks_slab": "Плита из незеритового блока",
       "subtitles.pickup": "Взаимодействие с предметом",
       "block.blood_eye.acacia_chair": "Акациевый стул",
+      "block.blood_eye.lapis_bricks_wall": "Ограда из лазуритовых кирпичей",
       "block.blood_eye.crimson_chair": "Багровый стул",
       "block.blood_eye.lapis_bricks": "Лазуритовые кирпичи",
       "block.blood_eye.sandstone_bricks": "Песчанные кирпичи",
@@ -10197,20 +10879,23 @@
       "block.blood_eye.dirt_bones": "Земля с костями",
       "block.blood_eye.emerald_bricks_stairs": "Ступеньки из изумрудных кирпичей",
       "item.blood_eye.rock": "Булыга",
-      "item.blood_eye.sword_kardazone_green": "§aКардзон",
+      "item.blood_eye.sword_kardazone_green": "§aКардазон",
       "block.blood_eye.mossy_bricks_stairs": "Ступеньки из замшелых кирпичей",
+      "block.blood_eye.diamond_bricks_wall": "Ограда из алмазных кирпичей",
       "block.blood_eye.warped_table": "Искажённый стол",
       "item.blood_eye.copper_shovel": "Медная лопата",
       "block.blood_eye.leaning_rock": "Лежачая булыга",
       "block.blood_eye.redstone_bricks_stairs": "Ступеньки из блока красного камня",
+      "item.blood_eye.sword_goyndelf_arck": "Гöундельф-Арк",
       "block.blood_eye.diamond_bricks": "Алмазные кирпичи",
       "block.blood_eye.poison_ivy": "Ядовитый плющ",
+      "block.blood_eye.chocolate_block": "Блок шоколада",
       "item.blood_eye.dynamite_bomb": "Динамитная шашка",
       "block.blood_eye.acacia_table": "Акациевый стол",
-      "block.blood_eye.cobblestone_dirty_stairs": "Dirty Cobblestone",
+      "block.blood_eye.cobblestone_dirty_stairs": "Ступеньки из грязного булыжника",
       "block.blood_eye.iron_bricks_stairs": "Ступеньки из железных кирпечей",
       "entity.blood_eye.debug_entity": "Откладочная Сущность",
-      "block.blood_eye.cobblestone_dirty_wall": "Dirty Cobblestone",
+      "block.blood_eye.cobblestone_dirty_wall": "Ограда из грязного булыжника",
       "item.blood_eye.banana": "Банан",
       "item.blood_eye.transistor": "Транзистор",
       "block.blood_eye.spruce_chair": "Еловый стул",
@@ -10223,8 +10908,10 @@
       "block.blood_eye.mossy_bricks_wall": "Ограда из замшелых кирпичей",
       "item.blood_eye.caramel_apple": "Карамелизированное яблоко",
       "block.blood_eye.gold_bricks_slab": "Плита из золотых кирпичей",
+      "subtitles.vase_broken": "Разбилась ваза",
       "item.blood_eye.cannonball_bomb": "Ядровая бомба",
       "item.blood_eye.sword_vampire": "Вампирский клинок",
+      "block.blood_eye.redstone_bricks_wall": "Ограда из блока красного камня",
       "block.blood_eye.redstone_bricks": "Кирпичи из красного камня",
       "block.blood_eye.clay_bricks_stairs": "Ступеньки из глиняных кирпичей",
       "block.blood_eye.cauldron_cheese": "Котёл с сыром",
@@ -10236,6 +10923,7 @@
       "block.blood_eye.clay_bricks": "Глиняные кирпичи",
       "item.blood_eye.debug_entity_spawn_egg": "Яйцо призыва откладочной сущности",
       "block.blood_eye.weather_detector": "Датчик погоды",
+      "item.blood_eye.flint_gunpowder": "Кремень с порохом",
       "block.blood_eye.lapis_bricks_stairs": "Ступеньки из лазуритового блока",
       "block.blood_eye.birch_chair": "Берёзовый стул",
       "block.blood_eye.clay_bricks_slab": "Плита из глиняных кирпичей",
@@ -10243,6 +10931,7 @@
       "item.blood_eye.copper_hoe": "Медная мотыга",
       "block.blood_eye.nether_bush": "Куст нижнего мира",
       "block.blood_eye.emerald_bricks": "Изумрудные кирпичи",
+      "item.blood_eye.coin": "Монета",
       "item.blood_eye.copper_sword": "Медный меч",
       "block.blood_eye.dark_oak_chair": "Стул из тёмного дуба",
       "block.blood_eye.obsidian_bricks_wall": "Ограда из обсидиановых кирпичей",
@@ -10251,10 +10940,13 @@
       "block.blood_eye.c4": "С4",
       "block.blood_eye.gold_door": "Золотая дверь",
       "item.blood_eye.copper_pickaxe": "Медная кирка",
+      "block.blood_eye.netherite_bricks_wall": "Ограда из незеритовых кирпичей",
       "item.blood_eye.caramel_enchanted_golden_apple": "Карамелизированное зачарованное золотое яблоко",
       "block.blood_eye.gold_trapdoor": "Золотой люк",
+      "subtitles.musket_shot": "Выстрел из мушкета",
       "item.blood_eye.flour": "Мука",
       "block.blood_eye.lapis_bricks_slab": "Плита из лазуритового блока",
+      "block.blood_eye.ancient_vase": "Древняя ваза",
       "item.blood_eye.sword_temp": "Клинок темпа",
       "effect.blood_eye.electric_shock": "Удар током",
       "block.blood_eye.oak_chair": "Дубовый стул",
@@ -10263,11 +10955,12 @@
       "block.blood_eye.dark_oak_table": "Стол из тёмного дуба",
       "block.blood_eye.cheese_block": "Блок сыра",
       "block.blood_eye.redstone_bricks_slab": "Плита из блока красного камня",
-      "block.blood_eye.cobblestone_dirty_slab": "Dirty Cobblestone",
-      "item.blood_eye.sword_kardazone_blue": "§bКардзон",
+      "block.blood_eye.cobblestone_dirty_slab": "Плита из гряжного булыжника",
+      "item.blood_eye.sword_kardazone_blue": "§bКардазон",
       "item.blood_eye.plate": "Тарелка",
       "enchantment.blood_eye.fragility": "Хрупкость",
       "block.blood_eye.mangrove_table": "Мангровый стол",
+      "block.blood_eye.emerald_bricks_wall": "Ограда из изумрудных кирпичей",
       "block.blood_eye.jungle_table": "Стол из тропического дерева",
       "block.blood_eye.mossy_bricks": "Замшелые кирпичи",
       "block.blood_eye.leaning_stick": "Лежачая палка"
@@ -10282,28 +10975,32 @@
       "block.blood_eye.jungle_chair": "Jungle Chair",
       "block.blood_eye.mangrove_chair": "Mangrove Chair",
       "block.blood_eye.diamond_bricks_slab": "Diamod\u0027s Bricks Slab",
+      "block.blood_eye.gold_bricks_wall": "Gold Bricks Wall",
       "item.blood_eye.sword_kardazone_magenta": "§5Kardazone",
-      "item.blood_eye.sword_kardazone_red": "§4Kardazone",
       "item.blood_eye.dish_chicken_in_fish_sauce": "Chicken in Fish Sauce",
-      "item.blood_eye.sword_maelstrom": "Maelstrom-Sword",
+      "item.blood_eye.sword_kardazone_red": "§4Kardazone",
       "item.blood_eye.caramel_golden_apple": "Caramel Golden Apple",
+      "item.blood_eye.sword_maelstrom": "Maelstrom-Sword",
       "block.blood_eye.gold_bars": "Gold Bars",
       "block.blood_eye.obsidian_bricks_stairs": "Obsidian Bricks Stairs",
       "block.blood_eye.stone_door": "Stone Door",
       "item.blood_eye.copper_nugget": "Copper Nugget",
+      "item.blood_eye.musket": "Musket",
       "item.blood_eye.caramel": "Caramel",
       "block.blood_eye.cobblestone_dirty": "Dirty Cobblestone",
-      "subtitles.null": "",
       "block.blood_eye.cauldron_milk": "Cauldron with Milk",
+      "subtitles.null": "",
       "block.blood_eye.crimson_table": "Crimson Table",
       "block.blood_eye.sandstone_bricks_slab": "Sandstone Bricks Slab",
+      "block.blood_eye.iron_bricks_wall": "Iron Bricks Wall",
       "block.blood_eye.clay_bricks_wall": "Clay Bricks Wall",
       "block.blood_eye.mossy_bricks_slab": "Mossy Bricks Slab",
-      "block.blood_eye.netherite_bricks_stairs": "Netherite Bricks Stairs",
       "block.blood_eye.warped_chair": "Warped Chair",
+      "block.blood_eye.netherite_bricks_stairs": "Netherite Bricks Stairs",
       "block.blood_eye.netherite_bricks_slab": "Netherite Bricks Slab",
       "subtitles.pickup": "Interaction with the Item",
       "block.blood_eye.acacia_chair": "Acacia Chair",
+      "block.blood_eye.lapis_bricks_wall": "Lapis Lazuli Bricks Wall",
       "block.blood_eye.crimson_chair": "Crimson Chair",
       "block.blood_eye.lapis_bricks": "Lapis Lazuli Bricks",
       "block.blood_eye.sandstone_bricks": "Sandstone Bricks",
@@ -10319,12 +11016,15 @@
       "item.blood_eye.rock": "Rock",
       "item.blood_eye.sword_kardazone_green": "§aKardazone",
       "block.blood_eye.mossy_bricks_stairs": "Mossy Bricks Stairs",
+      "block.blood_eye.diamond_bricks_wall": "Diamod\u0027s Bricks Wall",
       "block.blood_eye.warped_table": "Warped Table",
       "item.blood_eye.copper_shovel": "Copper Shovel",
       "block.blood_eye.leaning_rock": "Leaning Rock",
       "block.blood_eye.redstone_bricks_stairs": "Redstone Bricks Stairs",
+      "item.blood_eye.sword_goyndelf_arck": "Göyndelf-Arck",
       "block.blood_eye.diamond_bricks": "Diamod\u0027s Bricks",
       "block.blood_eye.poison_ivy": "Poison Ivy",
+      "block.blood_eye.chocolate_block": "Chocolate Block",
       "item.blood_eye.dynamite_bomb": "Dynamite Bomb",
       "block.blood_eye.acacia_table": "Acacia Table",
       "block.blood_eye.cobblestone_dirty_stairs": "Dirty Cobblestone Stairs",
@@ -10343,8 +11043,10 @@
       "block.blood_eye.mossy_bricks_wall": "Mossy Bricks Wall",
       "item.blood_eye.caramel_apple": "Caramel Apple",
       "block.blood_eye.gold_bricks_slab": "Gold Bricks Slab",
+      "subtitles.vase_broken": "Vase Breaks",
       "item.blood_eye.cannonball_bomb": "Cannonball Bomb",
       "item.blood_eye.sword_vampire": "Vampire-Blade",
+      "block.blood_eye.redstone_bricks_wall": "Redstone Bricks Wall",
       "block.blood_eye.redstone_bricks": "Redstone Bricks",
       "block.blood_eye.clay_bricks_stairs": "Clay Bricks Stairs",
       "block.blood_eye.cauldron_cheese": "Cauldron with Cheese",
@@ -10356,6 +11058,7 @@
       "block.blood_eye.clay_bricks": "Clay Bricks",
       "item.blood_eye.debug_entity_spawn_egg": "Debug Entity Spawn Egg",
       "block.blood_eye.weather_detector": "Weather Detector",
+      "item.blood_eye.flint_gunpowder": "Flint and Gunpowder",
       "block.blood_eye.lapis_bricks_stairs": "Lapis Lazuli Bricks Stairs",
       "block.blood_eye.birch_chair": "Birch Chair",
       "block.blood_eye.clay_bricks_slab": "Clay Bricks Slab",
@@ -10363,6 +11066,7 @@
       "item.blood_eye.copper_hoe": "Copper Hoe",
       "block.blood_eye.nether_bush": "Nether Bush",
       "block.blood_eye.emerald_bricks": "Emerald\u0027s Bricks",
+      "item.blood_eye.coin": "Coin",
       "item.blood_eye.copper_sword": "Copper Sword",
       "block.blood_eye.dark_oak_chair": "Dark Oak Chair",
       "block.blood_eye.obsidian_bricks_wall": "Obsidian Bricks Wall",
@@ -10371,10 +11075,13 @@
       "block.blood_eye.c4": "C4",
       "block.blood_eye.gold_door": "Gold Door",
       "item.blood_eye.copper_pickaxe": "Copper Pickaxe",
+      "block.blood_eye.netherite_bricks_wall": "Netherite Bricks Wall",
       "item.blood_eye.caramel_enchanted_golden_apple": "Caramel Enchanted Golden Apple",
       "block.blood_eye.gold_trapdoor": "Gold Trapdoor",
+      "subtitles.musket_shot": "Musket Shot",
       "item.blood_eye.flour": "Flour",
       "block.blood_eye.lapis_bricks_slab": "Lapis Lazuli Bricks Slab",
+      "block.blood_eye.ancient_vase": "Ancient Vase",
       "item.blood_eye.sword_temp": "Tempo-Blade",
       "effect.blood_eye.electric_shock": "Electric Shock",
       "block.blood_eye.oak_chair": "Oak Chair",
@@ -10388,6 +11095,7 @@
       "item.blood_eye.plate": "Plate",
       "enchantment.blood_eye.fragility": "Fragility",
       "block.blood_eye.mangrove_table": "Mangrove Table",
+      "block.blood_eye.emerald_bricks_wall": "Emerald\u0027s Bricks Wall",
       "block.blood_eye.jungle_table": "Jungle Table",
       "block.blood_eye.mossy_bricks": "Mossy Bricks",
       "block.blood_eye.leaning_stick": "Leaning Stick"

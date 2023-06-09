@@ -5,6 +5,7 @@
 package woowz.bloodeye.init;
 
 import woowz.bloodeye.entity.PirateBombEntity;
+import woowz.bloodeye.entity.MushketEntity;
 import woowz.bloodeye.entity.DynamitebombEntity;
 import woowz.bloodeye.entity.DebugEntityEntity;
 import woowz.bloodeye.BloodEyeMod;
@@ -30,6 +31,8 @@ public class BloodEyeModEntities {
 			EntityType.Builder.<PirateBombEntity>of(PirateBombEntity::new, MobCategory.MISC).setCustomClientFactory(PirateBombEntity::new).setShouldReceiveVelocityUpdates(true).setTrackingRange(64).setUpdateInterval(1).sized(0.5f, 0.5f));
 	public static final RegistryObject<EntityType<DebugEntityEntity>> DEBUG_ENTITY = register("debug_entity", EntityType.Builder.<DebugEntityEntity>of(DebugEntityEntity::new, MobCategory.MONSTER).setShouldReceiveVelocityUpdates(true)
 			.setTrackingRange(1).setUpdateInterval(3).setCustomClientFactory(DebugEntityEntity::new).fireImmune().sized(0.1f, 0.1f));
+	public static final RegistryObject<EntityType<MushketEntity>> MUSKET = register("projectile_musket",
+			EntityType.Builder.<MushketEntity>of(MushketEntity::new, MobCategory.MISC).setCustomClientFactory(MushketEntity::new).setShouldReceiveVelocityUpdates(true).setTrackingRange(64).setUpdateInterval(1).sized(0.5f, 0.5f));
 
 	private static <T extends Entity> RegistryObject<EntityType<T>> register(String registryname, EntityType.Builder<T> entityTypeBuilder) {
 		return REGISTRY.register(registryname, () -> (EntityType<T>) entityTypeBuilder.build(registryname));

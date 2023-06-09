@@ -26,7 +26,7 @@
     "onEntityHitWith": {
       "name": "Sword3YellowLivingEntityIsHitWithTool"
     },
-    "onItemInUseTick": {
+    "onItemInInventoryTick": {
       "name": "Sword3ToolInHandTick"
     }
   }

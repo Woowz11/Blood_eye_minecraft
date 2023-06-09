@@ -20,5 +20,6 @@ public class BloodEyeModEntityRenderers {
 		event.registerEntityRenderer(BloodEyeModEntities.DYNAMITE_BOMB.get(), ThrownItemRenderer::new);
 		event.registerEntityRenderer(BloodEyeModEntities.CANNONBALL_BOMB.get(), ThrownItemRenderer::new);
 		event.registerEntityRenderer(BloodEyeModEntities.DEBUG_ENTITY.get(), DebugEntityRenderer::new);
+		event.registerEntityRenderer(BloodEyeModEntities.MUSKET.get(), ThrownItemRenderer::new);
 	}
 }

@@ -1,0 +1,43 @@
+{
+  "_fv": 39,
+  "_type": "rangeditem",
+  "definition": {
+    "renderType": 0,
+    "texture": "debug",
+    "customModelName": "Normal",
+    "name": "Musket",
+    "specialInfo": [],
+    "creativeTab": {
+      "value": "COMBAT"
+    },
+    "stackSize": 1,
+    "ammoItem": {
+      "value": "CUSTOM:MushketAmmo"
+    },
+    "shootConstantly": false,
+    "usageCount": 280,
+    "actionSound": {
+      "value": "CUSTOM:musket_shot"
+    },
+    "hasGlow": false,
+    "animation": "crossbow",
+    "enableMeleeDamage": false,
+    "damageVsEntity": 0.0,
+    "bulletPower": 2.0,
+    "bulletDamage": 6.0,
+    "bulletKnockback": 0,
+    "bulletParticles": false,
+    "bulletIgnitesFire": false,
+    "bulletItemTexture": {
+      "value": "CUSTOM:MushketAmmo"
+    },
+    "bulletModel": "Default",
+    "customBulletModelTexture": "debug.png",
+    "onBulletHitsBlock": {
+      "name": "MushketProjectileHitsBlock"
+    },
+    "onBulletHitsEntity": {
+      "name": "MushketProjectileHitsLivingEntity"
+    }
+  }
+}

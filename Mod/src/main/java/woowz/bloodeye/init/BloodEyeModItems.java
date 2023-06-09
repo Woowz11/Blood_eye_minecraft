@@ -5,6 +5,7 @@
 package woowz.bloodeye.init;
 
 import woowz.bloodeye.item.TransistorItem;
+import woowz.bloodeye.item.Sword5Item;
 import woowz.bloodeye.item.Sword4Item;
 import woowz.bloodeye.item.Sword3redItem;
 import woowz.bloodeye.item.Sword3cyanItem;
@@ -19,6 +20,8 @@ import woowz.bloodeye.item.ScrambledeggsinpotatoItem;
 import woowz.bloodeye.item.ScrambledeggItem;
 import woowz.bloodeye.item.QuartzplateItem;
 import woowz.bloodeye.item.PirateBombItem;
+import woowz.bloodeye.item.MushketItem;
+import woowz.bloodeye.item.MushketAmmoItem;
 import woowz.bloodeye.item.FlourItem;
 import woowz.bloodeye.item.DynamitebombItem;
 import woowz.bloodeye.item.CopperSwordItem;
@@ -27,6 +30,7 @@ import woowz.bloodeye.item.CopperPickaxeItem;
 import woowz.bloodeye.item.CopperNuggetItem;
 import woowz.bloodeye.item.CopperHoeItem;
 import woowz.bloodeye.item.CopperAxeItem;
+import woowz.bloodeye.item.CoinItem;
 import woowz.bloodeye.item.ClayBricksItem;
 import woowz.bloodeye.item.ChocolateItem;
 import woowz.bloodeye.item.ChocolateCandyItem;
@@ -161,6 +165,19 @@ public class BloodEyeModItems {
 	public static final RegistryObject<Item> COBBLESTONE_DIRTY_SLAB = block(BloodEyeModBlocks.COBBLESTONE_DIRTY_SLAB, CreativeModeTab.TAB_BUILDING_BLOCKS);
 	public static final RegistryObject<Item> COBBLESTONE_DIRTY_STAIRS = block(BloodEyeModBlocks.COBBLESTONE_DIRTY_STAIRS, CreativeModeTab.TAB_BUILDING_BLOCKS);
 	public static final RegistryObject<Item> COBBLESTONE_DIRTY_WALL = block(BloodEyeModBlocks.COBBLESTONE_DIRTY_WALL, CreativeModeTab.TAB_DECORATIONS);
+	public static final RegistryObject<Item> SWORD_GOYNDELF_ARCK = REGISTRY.register("sword_goyndelf_arck", () -> new Sword5Item());
+	public static final RegistryObject<Item> CHOCOLATE_BLOCK = block(BloodEyeModBlocks.CHOCOLATE_BLOCK, CreativeModeTab.TAB_FOOD);
+	public static final RegistryObject<Item> IRON_BRICKS_WALL = block(BloodEyeModBlocks.IRON_BRICKS_WALL, CreativeModeTab.TAB_DECORATIONS);
+	public static final RegistryObject<Item> GOLD_BRICKS_WALL = block(BloodEyeModBlocks.GOLD_BRICKS_WALL, CreativeModeTab.TAB_DECORATIONS);
+	public static final RegistryObject<Item> EMERALD_BRICKS_WALL = block(BloodEyeModBlocks.EMERALD_BRICKS_WALL, CreativeModeTab.TAB_DECORATIONS);
+	public static final RegistryObject<Item> DIAMOND_BRICKS_WALL = block(BloodEyeModBlocks.DIAMOND_BRICKS_WALL, CreativeModeTab.TAB_DECORATIONS);
+	public static final RegistryObject<Item> REDSTONE_BRICKS_WALL = block(BloodEyeModBlocks.REDSTONE_BRICKS_WALL, CreativeModeTab.TAB_DECORATIONS);
+	public static final RegistryObject<Item> NETHERITE_BRICKS_WALL = block(BloodEyeModBlocks.NETHERITE_BRICKS_WALL, CreativeModeTab.TAB_DECORATIONS);
+	public static final RegistryObject<Item> LAPIS_BRICKS_WALL = block(BloodEyeModBlocks.LAPIS_BRICKS_WALL, CreativeModeTab.TAB_DECORATIONS);
+	public static final RegistryObject<Item> COIN = REGISTRY.register("coin", () -> new CoinItem());
+	public static final RegistryObject<Item> ANCIENT_VASE = block(BloodEyeModBlocks.ANCIENT_VASE, CreativeModeTab.TAB_DECORATIONS);
+	public static final RegistryObject<Item> FLINT_GUNPOWDER = REGISTRY.register("flint_gunpowder", () -> new MushketAmmoItem());
+	public static final RegistryObject<Item> MUSKET = REGISTRY.register("musket", () -> new MushketItem());
 
 	private static RegistryObject<Item> block(RegistryObject<Block> block, CreativeModeTab tab) {
 		return REGISTRY.register(block.getId().getPath(), () -> new BlockItem(block.get(), new Item.Properties().tab(tab)));

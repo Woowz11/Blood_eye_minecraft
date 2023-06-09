@@ -2,9 +2,16 @@
   "replace": false,
   "values": [
     "blood_eye:mossy_bricks_wall",
+    "blood_eye:lapis_bricks_wall",
+    "blood_eye:emerald_bricks_wall",
+    "blood_eye:netherite_bricks_wall",
     "blood_eye:sandstone_bricks_wall",
+    "blood_eye:iron_bricks_wall",
+    "blood_eye:gold_bricks_wall",
     "blood_eye:clay_bricks_wall",
     "blood_eye:cobblestone_dirty_wall",
-    "blood_eye:obsidian_bricks_wall"
+    "blood_eye:obsidian_bricks_wall",
+    "blood_eye:diamond_bricks_wall",
+    "blood_eye:redstone_bricks_wall"
   ]
 }

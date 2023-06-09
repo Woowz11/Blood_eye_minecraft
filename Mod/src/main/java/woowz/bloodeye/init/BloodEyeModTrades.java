@@ -146,6 +146,21 @@ public class BloodEyeModTrades {
 		event.getGenericTrades().add(new BasicItemListing(new ItemStack(Items.EMERALD),
 
 				new ItemStack(Items.SADDLE), 2, 5, 0.05f));
+		event.getGenericTrades().add(new BasicItemListing(new ItemStack(Items.EMERALD, 2),
+
+				new ItemStack(BloodEyeModBlocks.CHOCOLATE_BLOCK.get(), 4), 4, 5, 0.05f));
+		event.getGenericTrades().add(new BasicItemListing(new ItemStack(Items.EMERALD, 2),
+
+				new ItemStack(BloodEyeModBlocks.CHEESE_BLOCK.get(), 4), 6, 5, 0.05f));
+		event.getGenericTrades().add(new BasicItemListing(new ItemStack(Items.EMERALD, 24),
+
+				new ItemStack(BloodEyeModItems.SWORD_TEMP.get()), 1, 5, 0.05f));
+		event.getGenericTrades().add(new BasicItemListing(new ItemStack(Items.EMERALD, 3),
+
+				new ItemStack(BloodEyeModItems.CANNONBALL_BOMB.get(), 3), 6, 5, 0.05f));
+		event.getGenericTrades().add(new BasicItemListing(new ItemStack(Items.EMERALD, 4),
+
+				new ItemStack(Blocks.SPONGE, 2), 6, 5, 0.05f));
 	}
 
 	@SubscribeEvent
@@ -262,6 +277,12 @@ public class BloodEyeModTrades {
 			event.getTrades().get(4).add(new BasicItemListing(new ItemStack(Items.EMERALD, 3),
 
 					new ItemStack(Blocks.SCULK, 10), 6, 45, 0.05f));
+			event.getTrades().get(1).add(new BasicItemListing(new ItemStack(BloodEyeModItems.COIN.get(), 6),
+
+					new ItemStack(Items.EMERALD), 120, 5, 0.05f));
+			event.getTrades().get(1).add(new BasicItemListing(new ItemStack(Items.EMERALD),
+
+					new ItemStack(BloodEyeModItems.COIN.get(), 5), 30, 5, 0.05f));
 		}
 		if (event.getType() == VillagerProfession.CARTOGRAPHER) {
 			event.getTrades().get(1).add(new BasicItemListing(new ItemStack(Items.MAP, 8),

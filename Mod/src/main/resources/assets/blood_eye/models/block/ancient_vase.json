@@ -1,0 +1,10 @@
+{
+  "parent": "blood_eye:custom/big_pot",
+  "textures": {
+    "all": "blood_eye:blocks/terracotta_pot_extra",
+    "particle": "blood_eye:blocks/terracotta_pot",
+    "0": "blood_eye:blocks/terracotta_pot",
+    "1": "blood_eye:blocks/terracotta_pot_extra"
+  },
+  "render_type": "solid"
+}

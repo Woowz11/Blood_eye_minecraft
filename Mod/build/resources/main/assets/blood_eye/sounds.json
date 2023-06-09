@@ -61,5 +61,49 @@
         "stream": false
       }
     ]
+  },
+  "vase_broken": {
+    "category": "block",
+    "subtitle": "subtitles.vase_broken",
+    "sounds": [
+      {
+        "name": "blood_eye:pot_broken_1",
+        "stream": false
+      },
+      {
+        "name": "blood_eye:pot_broken_2",
+        "stream": false
+      },
+      {
+        "name": "blood_eye:pot_broken_3",
+        "stream": false
+      },
+      {
+        "name": "blood_eye:pot_broken_4",
+        "stream": false
+      }
+    ]
+  },
+  "musket_shot": {
+    "category": "player",
+    "subtitle": "subtitles.musket_shot",
+    "sounds": [
+      {
+        "name": "blood_eye:mushket_shot_1",
+        "stream": false
+      },
+      {
+        "name": "blood_eye:mushket_shot_2",
+        "stream": false
+      },
+      {
+        "name": "blood_eye:mushket_shot_3",
+        "stream": false
+      },
+      {
+        "name": "blood_eye:mushket_shot_4",
+        "stream": false
+      }
+    ]
   }
 }

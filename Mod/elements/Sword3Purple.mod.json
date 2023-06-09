@@ -26,7 +26,7 @@
     "onEntityHitWith": {
       "name": "Sword3cyanprocedure"
     },
-    "onItemInUseTick": {
+    "onItemInInventoryTick": {
       "name": "Sword3ToolInHandTick"
     }
   }

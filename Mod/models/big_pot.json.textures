@@ -1,0 +1,11 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "0": "terracotta_pot",
+        "1": "terracotta_pot_extra"
+      },
+      "name": "default"
+    }
+  }
+}

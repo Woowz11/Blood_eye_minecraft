@@ -1,0 +1,41 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "012",
+    "345",
+    "678"
+  ],
+  "key": {
+    "0": {
+      "item": "blood_eye:chocolate"
+    },
+    "1": {
+      "item": "blood_eye:chocolate"
+    },
+    "2": {
+      "item": "blood_eye:chocolate"
+    },
+    "3": {
+      "item": "blood_eye:chocolate"
+    },
+    "4": {
+      "item": "blood_eye:chocolate"
+    },
+    "5": {
+      "item": "blood_eye:chocolate"
+    },
+    "6": {
+      "item": "blood_eye:chocolate"
+    },
+    "7": {
+      "item": "blood_eye:chocolate"
+    },
+    "8": {
+      "item": "blood_eye:chocolate"
+    }
+  },
+  "result": {
+    "item": "blood_eye:chocolate_block",
+    "count": 1
+  }
+}

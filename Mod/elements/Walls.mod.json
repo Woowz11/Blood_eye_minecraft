@@ -19,6 +19,27 @@
       },
       {
         "value": "CUSTOM:CobblestoneDirtyWall"
+      },
+      {
+        "value": "CUSTOM:IronBricksWall"
+      },
+      {
+        "value": "CUSTOM:GoldBricksWall"
+      },
+      {
+        "value": "CUSTOM:EmeraldBricksWall"
+      },
+      {
+        "value": "CUSTOM:DiamondBricksWall"
+      },
+      {
+        "value": "CUSTOM:RedstoneBricksWall"
+      },
+      {
+        "value": "CUSTOM:NetheriteBricksWall"
+      },
+      {
+        "value": "CUSTOM:LapisBricksWall"
       }
     ],
     "functions": [],

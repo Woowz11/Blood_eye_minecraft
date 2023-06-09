@@ -52,7 +52,6 @@ public class Sword3GreenItem extends SwordItem {
 	@Override
 	public void inventoryTick(ItemStack itemstack, Level world, Entity entity, int slot, boolean selected) {
 		super.inventoryTick(itemstack, world, entity, slot, selected);
-		if (selected)
-			Sword3ToolInHandTickProcedure.execute(entity, itemstack, slot);
+		Sword3ToolInHandTickProcedure.execute(entity, itemstack, slot);
 	}
 }

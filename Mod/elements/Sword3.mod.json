@@ -23,7 +23,7 @@
     "immuneToFire": true,
     "stayInGridWhenCrafting": false,
     "damageOnCrafting": false,
-    "onItemInUseTick": {
+    "onItemInInventoryTick": {
       "name": "Sword3ToolInHandTick"
     }
   }
