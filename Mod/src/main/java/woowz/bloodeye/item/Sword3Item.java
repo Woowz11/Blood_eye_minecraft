@@ -16,7 +16,7 @@ public class Sword3Item extends SwordItem {
 	public Sword3Item() {
 		super(new Tier() {
 			public int getUses() {
-				return 1000;
+				return 400;
 			}
 
 			public float getSpeed() {
@@ -24,7 +24,7 @@ public class Sword3Item extends SwordItem {
 			}
 
 			public float getAttackDamageBonus() {
-				return 5f;
+				return 1f;
 			}
 
 			public int getLevel() {
@@ -32,7 +32,7 @@ public class Sword3Item extends SwordItem {
 			}
 
 			public int getEnchantmentValue() {
-				return 10;
+				return 0;
 			}
 
 			public Ingredient getRepairIngredient() {

@@ -14,7 +14,10 @@ public class MathdivprocedureProcedure {
 			return;
 		if (DoubleArgumentType.getDouble(arguments, "b") != 0) {
 			if (entity instanceof Player _player && !_player.level.isClientSide())
-				_player.displayClientMessage(Component.literal(("Result: " + DoubleArgumentType.getDouble(arguments, "a") / DoubleArgumentType.getDouble(arguments, "b"))), (false));
+				_player.displayClientMessage(Component.literal((DoubleArgumentType.getDouble(arguments, "a") + ""
+						+ ((" / " + ((DoubleArgumentType.getDouble(arguments, "b") < 0 ? "(" + (DoubleArgumentType.getDouble(arguments, "b") + ")") : DoubleArgumentType.getDouble(arguments, "b")) + " = ")) + ""
+								+ DoubleArgumentType.getDouble(arguments, "a") / DoubleArgumentType.getDouble(arguments, "b")))),
+						(false));
 		} else {
 			if (entity instanceof Player _player && !_player.level.isClientSide())
 				_player.displayClientMessage(Component.literal("\u00A7cERROR: You can't divide by 0!"), (false));

@@ -2,7 +2,7 @@
   "type": "blood_eye:rock_2",
   "config": {
     "state": {
-      "Name": "minecraft:cobblestone"
+      "Name": "blood_eye:cobblestone_dirty"
     }
   }
 }

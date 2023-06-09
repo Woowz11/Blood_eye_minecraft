@@ -20,9 +20,11 @@ public class RandomCommandProcedure {
 			result = "\u00A7cERROR: Min cannot be greater than Max!";
 		} else {
 			if (BoolArgumentType.getBool(arguments, "fractional")) {
-				result = "Result: " + Mth.nextDouble(RandomSource.create(), DoubleArgumentType.getDouble(arguments, "min"), DoubleArgumentType.getDouble(arguments, "max"));
+				result = (("Float.Random( " + DoubleArgumentType.getDouble(arguments, "min")) + "" + (" ; " + (DoubleArgumentType.getDouble(arguments, "max") + " ) = "))) + ""
+						+ Mth.nextDouble(RandomSource.create(), DoubleArgumentType.getDouble(arguments, "min"), DoubleArgumentType.getDouble(arguments, "max"));
 			} else {
-				result = "Result: " + Mth.nextInt(RandomSource.create(), (int) Math.round(DoubleArgumentType.getDouble(arguments, "min")), (int) Math.round(DoubleArgumentType.getDouble(arguments, "max")));
+				result = (("Int.Random( " + DoubleArgumentType.getDouble(arguments, "min")) + "" + (" ; " + (DoubleArgumentType.getDouble(arguments, "max") + " ) = "))) + ""
+						+ Mth.nextInt(RandomSource.create(), (int) Math.round(DoubleArgumentType.getDouble(arguments, "min")), (int) Math.round(DoubleArgumentType.getDouble(arguments, "max")));
 			}
 		}
 		if (entity instanceof Player _player && !_player.level.isClientSide())

@@ -44,7 +44,7 @@
     ],
     "name": "Weather Detector",
     "specialInfo": [
-      "0 - Clear",
+      "§70 - Clear",
       "1 - Rain",
       "15 - Thunder"
     ],
@@ -69,8 +69,8 @@
     "material": {
       "value": "IRON"
     },
-    "tickRate": 0,
-    "tickRandomly": true,
+    "tickRate": 1,
+    "tickRandomly": false,
     "isReplaceable": false,
     "canProvidePower": true,
     "emittedRedstonePower": {

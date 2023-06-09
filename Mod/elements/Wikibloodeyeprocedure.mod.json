@@ -2,6 +2,6 @@
   "_fv": 39,
   "_type": "procedure",
   "definition": {
-    "procedurexml": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"event_trigger\" deletable=\"false\" x=\"40\" y=\"40\"><field name=\"trigger\">no_ext_trigger</field><next><block type=\"entity_execute_command\"><value name=\"command\"><block type=\"text\"><field name=\"TEXT\">/tellraw @p {\"text\":\"Rus\",\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://blood-eye-minecraft-mod.fandom.com/ru/wiki/Blood_eye_%D0%BC%D0%B0%D0%B9%D0%BD%D0%BA%D1%80%D0%B0%D1%84%D1%82_mod_%D0%92%D0%B8%D0%BA%D0%B8\"}}</field></block></value><value name=\"entity\"><block type=\"entity_from_deps\"></block></value></block></next></block></xml>"
+    "procedurexml": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"event_trigger\" deletable=\"false\" x=\"40\" y=\"40\"><field name=\"trigger\">no_ext_trigger</field><next><block type=\"entity_execute_command\"><value name=\"command\"><block type=\"text\"><field name=\"TEXT\">/tellraw @p {\"text\":\"§n§eRus\",\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://blood-eye-minecraft-mod.fandom.com/ru/wiki/Blood_eye_%D0%BC%D0%B0%D0%B9%D0%BD%D0%BA%D1%80%D0%B0%D1%84%D1%82_mod_%D0%92%D0%B8%D0%BA%D0%B8\"}}</field></block></value><value name=\"entity\"><block type=\"entity_from_deps\"></block></value></block></next></block></xml>"
   }
 }

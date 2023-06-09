@@ -36,7 +36,8 @@
                   "minecraft:sand",
                   "minecraft:gravel",
                   "minecraft:dirt",
-                  "minecraft:stone"
+                  "minecraft:stone",
+                  "minecraft:deepslate"
                 ],
                 "offset": [
                   0,

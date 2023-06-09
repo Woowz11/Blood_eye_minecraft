@@ -8912,6 +8912,18 @@
         ],
         "dependencies": [
           {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
             "name": "world",
             "type": "world"
           }
@@ -9421,6 +9433,10 @@
           {
             "name": "entity",
             "type": "entity"
+          },
+          {
+            "name": "world",
+            "type": "world"
           }
         ]
       }
@@ -9431,11 +9447,11 @@
       "sortid": 601,
       "compiles": true,
       "locked_code": false,
-      "registry_name": "sword_3red",
+      "registry_name": "sword_kardazone_red",
       "metadata": {
         "files": [
-          "src/main/java/woowz/bloodeye/item/Sword3redItem.java",
-          "src/main/resources/assets/blood_eye/models/item/sword_3red.json"
+          "src/main/resources/assets/blood_eye/models/item/sword_kardazone_red.json",
+          "src/main/java/woowz/bloodeye/item/Sword3redItem.java"
         ]
       }
     },
@@ -9445,10 +9461,10 @@
       "sortid": 602,
       "compiles": true,
       "locked_code": false,
-      "registry_name": "sword_3cyan",
+      "registry_name": "sword_kardazone_blue",
       "metadata": {
         "files": [
-          "src/main/resources/assets/blood_eye/models/item/sword_3cyan.json",
+          "src/main/resources/assets/blood_eye/models/item/sword_kardazone_blue.json",
           "src/main/java/woowz/bloodeye/item/Sword3cyanItem.java"
         ]
       }
@@ -9459,11 +9475,11 @@
       "sortid": 603,
       "compiles": true,
       "locked_code": false,
-      "registry_name": "sword_3_green",
+      "registry_name": "sword_kardazone_green",
       "metadata": {
         "files": [
-          "src/main/resources/assets/blood_eye/models/item/sword_3_green.json",
-          "src/main/java/woowz/bloodeye/item/Sword3GreenItem.java"
+          "src/main/java/woowz/bloodeye/item/Sword3GreenItem.java",
+          "src/main/resources/assets/blood_eye/models/item/sword_kardazone_green.json"
         ]
       }
     },
@@ -9473,10 +9489,10 @@
       "sortid": 604,
       "compiles": true,
       "locked_code": false,
-      "registry_name": "sword_3_yellow",
+      "registry_name": "sword_kardazone_yellow",
       "metadata": {
         "files": [
-          "src/main/resources/assets/blood_eye/models/item/sword_3_yellow.json",
+          "src/main/resources/assets/blood_eye/models/item/sword_kardazone_yellow.json",
           "src/main/java/woowz/bloodeye/item/Sword3YellowItem.java"
         ]
       }
@@ -9487,11 +9503,11 @@
       "sortid": 605,
       "compiles": true,
       "locked_code": false,
-      "registry_name": "sword_3_purple",
+      "registry_name": "sword_kardazone_magenta",
       "metadata": {
         "files": [
-          "src/main/java/woowz/bloodeye/item/Sword3PurpleItem.java",
-          "src/main/resources/assets/blood_eye/models/item/sword_3_purple.json"
+          "src/main/resources/assets/blood_eye/models/item/sword_kardazone_magenta.json",
+          "src/main/java/woowz/bloodeye/item/Sword3PurpleItem.java"
         ]
       }
     },
@@ -9519,6 +9535,373 @@
             "name": "slot",
             "type": "number"
           }
+        ]
+      }
+    },
+    {
+      "name": "ChocolateCandy",
+      "type": "item",
+      "sortid": 607,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "chocolate_candy",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/blood_eye/models/item/chocolate_candy.json",
+          "src/main/java/woowz/bloodeye/item/ChocolateCandyItem.java"
+        ]
+      }
+    },
+    {
+      "name": "Candy",
+      "type": "item",
+      "sortid": 608,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "candy",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/blood_eye/models/item/candy.json",
+          "src/main/java/woowz/bloodeye/item/CandyItem.java"
+        ]
+      }
+    },
+    {
+      "name": "Craft253",
+      "type": "recipe",
+      "sortid": 609,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_253",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_253.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft254",
+      "type": "recipe",
+      "sortid": 610,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_254",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_254.json"
+        ]
+      }
+    },
+    {
+      "name": "Mathfactorial",
+      "type": "command",
+      "sortid": 611,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "mathfactorial",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/command/MathfactorialCommand.java"
+        ]
+      }
+    },
+    {
+      "name": "Mathfactprocedure",
+      "type": "procedure",
+      "sortid": 612,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "mathfactprocedure",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/procedures/MathfactprocedureProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "arguments",
+            "type": "cmdcontext"
+          },
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Healcommandprocedure",
+      "type": "procedure",
+      "sortid": 613,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "healcommandprocedure",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/procedures/HealcommandprocedureProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "arguments",
+            "type": "cmdcontext"
+          },
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Healcommand",
+      "type": "command",
+      "sortid": 614,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "healcommand",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/command/HealcommandCommand.java"
+        ]
+      }
+    },
+    {
+      "name": "Sethealthprocedure",
+      "type": "procedure",
+      "sortid": 615,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sethealthprocedure",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/procedures/SethealthprocedureProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "arguments",
+            "type": "cmdcontext"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Sethealth",
+      "type": "command",
+      "sortid": 616,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sethealth",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/command/SethealthCommand.java"
+        ]
+      }
+    },
+    {
+      "name": "Sethunger",
+      "type": "command",
+      "sortid": 617,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sethunger",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/command/SethungerCommand.java"
+        ]
+      }
+    },
+    {
+      "name": "Sethungerprocedure",
+      "type": "procedure",
+      "sortid": 618,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sethungerprocedure",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/procedures/SethungerprocedureProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "arguments",
+            "type": "cmdcontext"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Sword3YellowLivingEntityIsHitWithTool",
+      "type": "procedure",
+      "sortid": 619,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sword_3_yellow_living_entity_is_hit_with_tool",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/procedures/Sword3YellowLivingEntityIsHitWithToolProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Sword3GreenLivingEntityIsHitWithTool",
+      "type": "procedure",
+      "sortid": 620,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sword_3_green_living_entity_is_hit_with_tool",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/procedures/Sword3GreenLivingEntityIsHitWithToolProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Sword3cyanprocedure",
+      "type": "procedure",
+      "sortid": 621,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sword_3cyanprocedure",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/procedures/Sword3cyanprocedureProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Sword3redLivingEntityIsHitWithTool",
+      "type": "procedure",
+      "sortid": 622,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sword_3red_living_entity_is_hit_with_tool",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/procedures/Sword3redLivingEntityIsHitWithToolProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Electricity",
+      "type": "potioneffect",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "electric_shock",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/potion/ElectricityMobEffect.java"
+        ]
+      }
+    },
+    {
+      "name": "Sword3electricityprocedure",
+      "type": "procedure",
+      "sortid": 623,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sword_3electricityprocedure",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/procedures/Sword3electricityprocedureProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Sword4",
+      "type": "tool",
+      "sortid": 624,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sword_vampire",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/item/Sword4Item.java",
+          "src/main/resources/assets/blood_eye/models/item/sword_vampire.json"
+        ]
+      }
+    },
+    {
+      "name": "Sword4LivingEntityIsHitWithTool",
+      "type": "procedure",
+      "sortid": 625,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sword_4_living_entity_is_hit_with_tool",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/procedures/Sword4LivingEntityIsHitWithToolProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "sourceentity",
+            "type": "entity"
+          }
+        ]
+      }
+    },
+    {
+      "name": "ElectricityOnEffectActiveTick",
+      "type": "procedure",
+      "sortid": 626,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "electricity_on_effect_active_tick",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/procedures/ElectricityOnEffectActiveTickProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      }
+    },
+    {
+      "name": "CobblestoneDirty",
+      "type": "block",
+      "sortid": 627,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "cobblestone_dirty",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/blood_eye/models/item/cobblestone_dirty.json",
+          "src/main/resources/assets/blood_eye/blockstates/cobblestone_dirty.json",
+          "src/main/resources/assets/blood_eye/models/block/cobblestone_dirty.json",
+          "src/main/java/woowz/bloodeye/block/CobblestoneDirtyBlock.java",
+          "src/main/resources/data/blood_eye/forge/biome_modifier/cobblestone_dirty_biome_modifier.json",
+          "src/main/java/woowz/bloodeye/world/features/ores/CobblestoneDirtyFeature.java"
         ]
       }
     }
@@ -9592,14 +9975,17 @@
   "language_map": {
     "ru_ru": {
       "item.blood_eye.chocolate": "Шоколад",
+      "item.blood_eye.sword_kardazone_yellow": "Карадзон",
       "block.blood_eye.dripstone_block_wet": "Влажный капельниковый блок",
+      "item.blood_eye.chocolate_candy": "Шоколадная конфета",
       "block.blood_eye.iron_bricks": "Железные кирпичи",
       "block.blood_eye.oak_table": "Дубовый стол",
       "block.blood_eye.jungle_chair": "Стул из тропического дерева",
-      "item.blood_eye.sword_3red": "Kardazone",
       "block.blood_eye.mangrove_chair": "Мангровый стул",
       "block.blood_eye.diamond_bricks_slab": "Плита из алмазных кирпичей",
+      "item.blood_eye.sword_kardazone_magenta": "Карадзон",
       "item.blood_eye.dish_chicken_in_fish_sauce": "Курица в рыбном соусе",
+      "item.blood_eye.sword_kardazone_red": "Карадзон",
       "item.blood_eye.caramel_golden_apple": "Карамелизированное золотое яблоко",
       "item.blood_eye.sword_maelstrom": "Меч-Омут",
       "block.blood_eye.gold_bars": "Золотая решётка",
@@ -9607,14 +9993,15 @@
       "block.blood_eye.stone_door": "Каменная дверь",
       "item.blood_eye.copper_nugget": "Кусочек меди",
       "item.blood_eye.caramel": "Карамель",
-      "block.blood_eye.cauldron_milk": "Котёл с молоком",
+      "block.blood_eye.cobblestone_dirty": "Грязный булыжник",
       "subtitles.null": "",
+      "block.blood_eye.cauldron_milk": "Котёл с молоком",
       "block.blood_eye.crimson_table": "Багровый стол",
       "block.blood_eye.sandstone_bricks_slab": "Плита из песчанных кирпичей",
       "block.blood_eye.clay_bricks_wall": "Ограда из глиняных кирпичей",
       "block.blood_eye.mossy_bricks_slab": "Плита из замшелых кирпичей",
-      "block.blood_eye.warped_chair": "Искажённый стул",
       "block.blood_eye.netherite_bricks_stairs": "Ступеньки из незеритового блока",
+      "block.blood_eye.warped_chair": "Искажённый стул",
       "block.blood_eye.netherite_bricks_slab": "Плита из незеритового блока",
       "subtitles.pickup": "Взаимодействие с предметом",
       "block.blood_eye.acacia_chair": "Акациевый стул",
@@ -9631,6 +10018,7 @@
       "block.blood_eye.dirt_bones": "Земля с костями",
       "block.blood_eye.emerald_bricks_stairs": "Ступеньки из изумрудных кирпичей",
       "item.blood_eye.rock": "Булыга",
+      "item.blood_eye.sword_kardazone_green": "Карадзон",
       "block.blood_eye.mossy_bricks_stairs": "Ступеньки из замшелых кирпичей",
       "block.blood_eye.warped_table": "Искажённый стол",
       "item.blood_eye.copper_shovel": "Медная лопата",
@@ -9649,18 +10037,19 @@
       "enchantment.blood_eye.explosivity": "Взрывучесть",
       "item.blood_eye.baked_potato_scrambled_egg": "Яичница в картошке",
       "subtitles.c4_activate": "Активация C4",
+      "item.blood_eye.candy": "Конфета",
       "subtitles.dynomite_drop": "Бросок динамита",
       "block.blood_eye.mossy_bricks_wall": "Ограда из замшелых кирпичей",
       "item.blood_eye.caramel_apple": "Карамелизированное яблоко",
       "block.blood_eye.gold_bricks_slab": "Плита из золотых кирпичей",
       "item.blood_eye.cannonball_bomb": "Ядровая бомба",
+      "item.blood_eye.sword_vampire": "Вампирский клинок",
       "block.blood_eye.redstone_bricks": "Кирпичи из красного камня",
       "block.blood_eye.clay_bricks_stairs": "Ступеньки из глиняных кирпичей",
       "block.blood_eye.cauldron_cheese": "Котёл с сыром",
       "item.blood_eye.sword_kardazone": "Кардазон",
       "item.blood_eye.scrambled_egg": "Яичница",
       "block.blood_eye.sandstone_bricks_wall": "Ограда из песчанных кирпичей",
-      "item.blood_eye.sword_3_green": "Kardazone",
       "block.blood_eye.gold_bricks": "Золотые кирпичи",
       "block.blood_eye.netherite_bricks": "Незеритовые кирпичи",
       "block.blood_eye.clay_bricks": "Глиняные кирпичи",
@@ -9683,42 +10072,45 @@
       "item.blood_eye.copper_pickaxe": "Медная кирка",
       "item.blood_eye.caramel_enchanted_golden_apple": "Карамелизированное зачарованное золотое яблоко",
       "block.blood_eye.gold_trapdoor": "Золотой люк",
-      "item.blood_eye.sword_3_purple": "Kardazone",
       "item.blood_eye.flour": "Мука",
       "block.blood_eye.lapis_bricks_slab": "Плита из лазуритового блока",
       "item.blood_eye.sword_temp": "Клинок темпа",
+      "effect.blood_eye.electric_shock": "Удар током",
       "block.blood_eye.oak_chair": "Дубовый стул",
       "block.blood_eye.spruce_table": "Еловый стол",
       "item.blood_eye.cheese": "Сыр",
       "block.blood_eye.dark_oak_table": "Стол из тёмного дуба",
       "block.blood_eye.cheese_block": "Блок сыра",
       "block.blood_eye.redstone_bricks_slab": "Плита из блока красного камня",
-      "item.blood_eye.sword_3cyan": "Kardazone",
+      "item.blood_eye.sword_kardazone_blue": "Карадзон",
       "item.blood_eye.plate": "Тарелка",
       "enchantment.blood_eye.fragility": "Хрупкость",
       "block.blood_eye.mangrove_table": "Мангровый стол",
-      "item.blood_eye.sword_3_yellow": "Kardazone",
       "block.blood_eye.jungle_table": "Стол из тропического дерева",
       "block.blood_eye.mossy_bricks": "Замшелые кирпичи",
       "block.blood_eye.leaning_stick": "Лежачая палка"
     },
     "en_us": {
       "item.blood_eye.chocolate": "Chocolate",
+      "item.blood_eye.sword_kardazone_yellow": "Kardazone",
       "block.blood_eye.dripstone_block_wet": "Wet Dripstone Block",
+      "item.blood_eye.chocolate_candy": "Chocolate Candy",
       "block.blood_eye.iron_bricks": "Iron Bricks",
       "block.blood_eye.oak_table": "Oak Table",
       "block.blood_eye.jungle_chair": "Jungle Chair",
-      "item.blood_eye.sword_3red": "Kardazone",
       "block.blood_eye.mangrove_chair": "Mangrove Chair",
       "block.blood_eye.diamond_bricks_slab": "Diamod\u0027s Bricks Slab",
+      "item.blood_eye.sword_kardazone_magenta": "Kardazone",
+      "item.blood_eye.sword_kardazone_red": "Kardazone",
       "item.blood_eye.dish_chicken_in_fish_sauce": "Chicken in Fish Sauce",
-      "item.blood_eye.caramel_golden_apple": "Caramel Golden Apple",
       "item.blood_eye.sword_maelstrom": "Maelstrom-Sword",
+      "item.blood_eye.caramel_golden_apple": "Caramel Golden Apple",
       "block.blood_eye.gold_bars": "Gold Bars",
       "block.blood_eye.obsidian_bricks_stairs": "Obsidian Bricks Stairs",
       "block.blood_eye.stone_door": "Stone Door",
       "item.blood_eye.copper_nugget": "Copper Nugget",
       "item.blood_eye.caramel": "Caramel",
+      "block.blood_eye.cobblestone_dirty": "Dirty Cobblestone",
       "subtitles.null": "",
       "block.blood_eye.cauldron_milk": "Cauldron with Milk",
       "block.blood_eye.crimson_table": "Crimson Table",
@@ -9743,6 +10135,7 @@
       "block.blood_eye.dirt_bones": "Dirt with Bones",
       "block.blood_eye.emerald_bricks_stairs": "Emerald\u0027s Bricks Stairs",
       "item.blood_eye.rock": "Rock",
+      "item.blood_eye.sword_kardazone_green": "Kardazone",
       "block.blood_eye.mossy_bricks_stairs": "Mossy Bricks Stairs",
       "block.blood_eye.warped_table": "Warped Table",
       "item.blood_eye.copper_shovel": "Copper Shovel",
@@ -9761,18 +10154,19 @@
       "block.blood_eye.iron_bricks_slab": "Iron Bricks Slab",
       "item.blood_eye.baked_potato_scrambled_egg": "Scrambled Eggs in Potato",
       "subtitles.c4_activate": "C4 Activation",
+      "item.blood_eye.candy": "Chocolate",
       "subtitles.dynomite_drop": "Throw Dynamite",
       "block.blood_eye.mossy_bricks_wall": "Mossy Bricks Wall",
       "item.blood_eye.caramel_apple": "Caramel Apple",
       "block.blood_eye.gold_bricks_slab": "Gold Bricks Slab",
       "item.blood_eye.cannonball_bomb": "Cannonball Bomb",
+      "item.blood_eye.sword_vampire": "Vampire-Blade",
       "block.blood_eye.redstone_bricks": "Redstone Bricks",
       "block.blood_eye.clay_bricks_stairs": "Clay Bricks Stairs",
       "block.blood_eye.cauldron_cheese": "Cauldron with Cheese",
       "item.blood_eye.sword_kardazone": "Kardazone",
       "item.blood_eye.scrambled_egg": "Scrambled Egg",
       "block.blood_eye.sandstone_bricks_wall": "Sandstone Bricks Wall",
-      "item.blood_eye.sword_3_green": "Kardazone",
       "block.blood_eye.gold_bricks": "Gold Bricks",
       "block.blood_eye.netherite_bricks": "Netherite Bricks",
       "block.blood_eye.clay_bricks": "Clay Bricks",
@@ -9795,21 +10189,20 @@
       "item.blood_eye.copper_pickaxe": "Copper Pickaxe",
       "item.blood_eye.caramel_enchanted_golden_apple": "Caramel Enchanted Golden Apple",
       "block.blood_eye.gold_trapdoor": "Gold Trapdoor",
-      "item.blood_eye.sword_3_purple": "Kardazone",
       "item.blood_eye.flour": "Flour",
       "block.blood_eye.lapis_bricks_slab": "Lapis Lazuli Bricks Slab",
       "item.blood_eye.sword_temp": "Tempo-Blade",
+      "effect.blood_eye.electric_shock": "Electric Shock",
       "block.blood_eye.oak_chair": "Oak Chair",
       "block.blood_eye.spruce_table": "Spruce Table",
       "item.blood_eye.cheese": "Cheese",
       "block.blood_eye.dark_oak_table": "Dark Oak Table",
       "block.blood_eye.cheese_block": "Cheese Block",
       "block.blood_eye.redstone_bricks_slab": "Redstone Bricks Slab",
-      "item.blood_eye.sword_3cyan": "Kardazone",
+      "item.blood_eye.sword_kardazone_blue": "Kardazone",
       "item.blood_eye.plate": "Plate",
       "enchantment.blood_eye.fragility": "Fragility",
       "block.blood_eye.mangrove_table": "Mangrove Table",
-      "item.blood_eye.sword_3_yellow": "Kardazone",
       "block.blood_eye.jungle_table": "Jungle Table",
       "block.blood_eye.mossy_bricks": "Mossy Bricks",
       "block.blood_eye.leaning_stick": "Leaning Stick"

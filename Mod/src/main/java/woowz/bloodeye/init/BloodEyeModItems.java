@@ -5,6 +5,7 @@
 package woowz.bloodeye.init;
 
 import woowz.bloodeye.item.TransistorItem;
+import woowz.bloodeye.item.Sword4Item;
 import woowz.bloodeye.item.Sword3redItem;
 import woowz.bloodeye.item.Sword3cyanItem;
 import woowz.bloodeye.item.Sword3YellowItem;
@@ -28,12 +29,14 @@ import woowz.bloodeye.item.CopperHoeItem;
 import woowz.bloodeye.item.CopperAxeItem;
 import woowz.bloodeye.item.ClayBricksItem;
 import woowz.bloodeye.item.ChocolateItem;
+import woowz.bloodeye.item.ChocolateCandyItem;
 import woowz.bloodeye.item.ChickenfishsauceItem;
 import woowz.bloodeye.item.CheeseItem;
 import woowz.bloodeye.item.CaramelItem;
 import woowz.bloodeye.item.CaramelGoldAppleItem;
 import woowz.bloodeye.item.CaramelEnchantedGoldenAppleItem;
 import woowz.bloodeye.item.CaramelAplleItem;
+import woowz.bloodeye.item.CandyItem;
 import woowz.bloodeye.item.BananaItem;
 import woowz.bloodeye.BloodEyeMod;
 
@@ -146,11 +149,15 @@ public class BloodEyeModItems {
 	public static final RegistryObject<Item> SWORD_TEMP = REGISTRY.register("sword_temp", () -> new Sword1Item());
 	public static final RegistryObject<Item> SWORD_MAELSTROM = REGISTRY.register("sword_maelstrom", () -> new Sword2Item());
 	public static final RegistryObject<Item> SWORD_KARDAZONE = REGISTRY.register("sword_kardazone", () -> new Sword3Item());
-	public static final RegistryObject<Item> SWORD_3RED = REGISTRY.register("sword_3red", () -> new Sword3redItem());
-	public static final RegistryObject<Item> SWORD_3CYAN = REGISTRY.register("sword_3cyan", () -> new Sword3cyanItem());
-	public static final RegistryObject<Item> SWORD_3_GREEN = REGISTRY.register("sword_3_green", () -> new Sword3GreenItem());
-	public static final RegistryObject<Item> SWORD_3_YELLOW = REGISTRY.register("sword_3_yellow", () -> new Sword3YellowItem());
-	public static final RegistryObject<Item> SWORD_3_PURPLE = REGISTRY.register("sword_3_purple", () -> new Sword3PurpleItem());
+	public static final RegistryObject<Item> SWORD_KARDAZONE_RED = REGISTRY.register("sword_kardazone_red", () -> new Sword3redItem());
+	public static final RegistryObject<Item> SWORD_KARDAZONE_BLUE = REGISTRY.register("sword_kardazone_blue", () -> new Sword3cyanItem());
+	public static final RegistryObject<Item> SWORD_KARDAZONE_GREEN = REGISTRY.register("sword_kardazone_green", () -> new Sword3GreenItem());
+	public static final RegistryObject<Item> SWORD_KARDAZONE_YELLOW = REGISTRY.register("sword_kardazone_yellow", () -> new Sword3YellowItem());
+	public static final RegistryObject<Item> SWORD_KARDAZONE_MAGENTA = REGISTRY.register("sword_kardazone_magenta", () -> new Sword3PurpleItem());
+	public static final RegistryObject<Item> CHOCOLATE_CANDY = REGISTRY.register("chocolate_candy", () -> new ChocolateCandyItem());
+	public static final RegistryObject<Item> CANDY = REGISTRY.register("candy", () -> new CandyItem());
+	public static final RegistryObject<Item> SWORD_VAMPIRE = REGISTRY.register("sword_vampire", () -> new Sword4Item());
+	public static final RegistryObject<Item> COBBLESTONE_DIRTY = block(BloodEyeModBlocks.COBBLESTONE_DIRTY, CreativeModeTab.TAB_BUILDING_BLOCKS);
 
 	private static RegistryObject<Item> block(RegistryObject<Block> block, CreativeModeTab tab) {
 		return REGISTRY.register(block.getId().getPath(), () -> new BlockItem(block.get(), new Item.Properties().tab(tab)));

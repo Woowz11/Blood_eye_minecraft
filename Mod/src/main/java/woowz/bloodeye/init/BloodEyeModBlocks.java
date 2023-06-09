@@ -63,6 +63,7 @@ import woowz.bloodeye.block.DarkOakTableBlock;
 import woowz.bloodeye.block.DarkOakChairBlock;
 import woowz.bloodeye.block.CrimsonTableBlock;
 import woowz.bloodeye.block.CrimsonChairBlock;
+import woowz.bloodeye.block.CobblestoneDirtyBlock;
 import woowz.bloodeye.block.ClayBricksWallBlock;
 import woowz.bloodeye.block.ClayBricksStairsBlock;
 import woowz.bloodeye.block.ClayBricksSlabBlock;
@@ -160,6 +161,7 @@ public class BloodEyeModBlocks {
 	public static final RegistryObject<Block> CHEESE_BLOCK = REGISTRY.register("cheese_block", () -> new CheeseBlockBlock());
 	public static final RegistryObject<Block> CAULDRON_MILK = REGISTRY.register("cauldron_milk", () -> new CauldronMilkBlock());
 	public static final RegistryObject<Block> CAULDRON_CHEESE = REGISTRY.register("cauldron_cheese", () -> new CauldronCheeseBlock());
+	public static final RegistryObject<Block> COBBLESTONE_DIRTY = REGISTRY.register("cobblestone_dirty", () -> new CobblestoneDirtyBlock());
 
 	@Mod.EventBusSubscriber(bus = Mod.EventBusSubscriber.Bus.MOD, value = Dist.CLIENT)
 	public static class ClientSideHandler {

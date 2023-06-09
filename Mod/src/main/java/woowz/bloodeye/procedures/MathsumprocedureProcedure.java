@@ -13,6 +13,8 @@ public class MathsumprocedureProcedure {
 		if (entity == null)
 			return;
 		if (entity instanceof Player _player && !_player.level.isClientSide())
-			_player.displayClientMessage(Component.literal(("Result: " + (DoubleArgumentType.getDouble(arguments, "a") + DoubleArgumentType.getDouble(arguments, "b")))), (false));
+			_player.displayClientMessage(Component.literal(((DoubleArgumentType.getDouble(arguments, "a") + ""
+					+ (" + " + ((DoubleArgumentType.getDouble(arguments, "b") < 0 ? "(" + (DoubleArgumentType.getDouble(arguments, "b") + ")") : DoubleArgumentType.getDouble(arguments, "b")) + " = "))) + ""
+					+ (DoubleArgumentType.getDouble(arguments, "a") + DoubleArgumentType.getDouble(arguments, "b")))), (false));
 	}
 }

@@ -1,6 +1,7 @@
 
 package woowz.bloodeye.item;
 
+import woowz.bloodeye.procedures.Sword3cyanprocedureProcedure;
 import woowz.bloodeye.procedures.Sword3ToolInHandTickProcedure;
 
 import net.minecraft.world.level.Level;
@@ -9,14 +10,14 @@ import net.minecraft.world.item.Tier;
 import net.minecraft.world.item.SwordItem;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Item;
-import net.minecraft.world.item.CreativeModeTab;
+import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.Entity;
 
 public class Sword3PurpleItem extends SwordItem {
 	public Sword3PurpleItem() {
 		super(new Tier() {
 			public int getUses() {
-				return 1000;
+				return 400;
 			}
 
 			public float getSpeed() {
@@ -24,7 +25,7 @@ public class Sword3PurpleItem extends SwordItem {
 			}
 
 			public float getAttackDamageBonus() {
-				return 5f;
+				return 1f;
 			}
 
 			public int getLevel() {
@@ -32,13 +33,20 @@ public class Sword3PurpleItem extends SwordItem {
 			}
 
 			public int getEnchantmentValue() {
-				return 10;
+				return 0;
 			}
 
 			public Ingredient getRepairIngredient() {
 				return Ingredient.EMPTY;
 			}
-		}, 3, 96f, new Item.Properties().tab(CreativeModeTab.TAB_COMBAT).fireResistant());
+		}, 3, 96f, new Item.Properties().tab(null).fireResistant());
+	}
+
+	@Override
+	public boolean hurtEnemy(ItemStack itemstack, LivingEntity entity, LivingEntity sourceentity) {
+		boolean retval = super.hurtEnemy(itemstack, entity, sourceentity);
+		Sword3cyanprocedureProcedure.execute(entity);
+		return retval;
 	}
 
 	@Override

@@ -20,7 +20,7 @@ public class MathlogprocedureProcedure {
 			base = DoubleArgumentType.getDouble(arguments, "base");
 			i = DoubleArgumentType.getDouble(arguments, "i");
 			if (entity instanceof Player _player && !_player.level.isClientSide())
-				_player.displayClientMessage(Component.literal(("Result: " + Math.log(Math.log(i) / Math.log(base)))), (false));
+				_player.displayClientMessage(Component.literal(("Result: " + Math.log((int) Math.log(i) / Math.log(base)))), (false));
 		} else {
 			if (entity instanceof Player _player && !_player.level.isClientSide())
 				_player.displayClientMessage(Component.literal("\u00A7cERROR: The base of the logarithm cannot be 1!"), (false));

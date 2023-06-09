@@ -31,7 +31,7 @@ public class FirecommandProcedurProcedure {
 						return null;
 					}
 				}
-			}.getEntity()).setSecondsOnFire((int) DoubleArgumentType.getDouble(arguments, "delay_ticks"));
+			}.getEntity()).setSecondsOnFire((int) (DoubleArgumentType.getDouble(arguments, "delay_ticks") / 20));
 		}
 	}
 }

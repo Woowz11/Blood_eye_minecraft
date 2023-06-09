@@ -19,9 +19,9 @@ import com.mojang.brigadier.arguments.DoubleArgumentType;
 public class MathsqrtCommand {
 	@SubscribeEvent
 	public static void registerCommand(RegisterCommandsEvent event) {
-		event.getDispatcher().register(Commands.literal("math_root")
+		event.getDispatcher().register(Commands.literal("math_sqrt")
 
-				.then(Commands.argument("base", DoubleArgumentType.doubleArg(0, 1000000000)).then(Commands.argument("i", DoubleArgumentType.doubleArg(-1000000000, 1000000000)).executes(arguments -> {
+				.then(Commands.argument("i", DoubleArgumentType.doubleArg(-1000000000, 1000000000)).executes(arguments -> {
 					ServerLevel world = arguments.getSource().getLevel();
 					double x = arguments.getSource().getPosition().x();
 					double y = arguments.getSource().getPosition().y();
@@ -33,6 +33,6 @@ public class MathsqrtCommand {
 
 					MathsqrtprocedureProcedure.execute(arguments, entity);
 					return 0;
-				}))));
+				})));
 	}
 }

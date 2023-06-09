@@ -13,8 +13,11 @@ public class MathexpprocedureProcedure {
 		if (entity == null)
 			return;
 		if (entity instanceof Player _player && !_player.level.isClientSide())
-			_player.displayClientMessage(Component.literal("\u00A76It works weird."), (false));
-		if (entity instanceof Player _player && !_player.level.isClientSide())
-			_player.displayClientMessage(Component.literal(("Result: " + Math.pow(DoubleArgumentType.getDouble(arguments, "i"), DoubleArgumentType.getDouble(arguments, "exposure")))), (false));
+			_player.displayClientMessage(
+					Component.literal(((DoubleArgumentType.getDouble(arguments, "i") + ""
+							+ (((((((((("" + DoubleArgumentType.getDouble(arguments, "exposure")).replace("9", "\u2079")).replace("8", "\u2078")).replace("7", "\u2077")).replace("6", "\u2076")).replace("5", "\u2075")).replace("4", "\u2074"))
+									.replace("3", "\u00B3")).replace("2", "\u00B2")).replace("1", "\u00B9")).replace("0", "\u2070"))
+							+ "" + (" = " + Math.pow(DoubleArgumentType.getDouble(arguments, "i"), DoubleArgumentType.getDouble(arguments, "exposure"))))),
+					(false));
 	}
 }

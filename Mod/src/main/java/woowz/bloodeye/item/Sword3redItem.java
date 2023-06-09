@@ -9,14 +9,13 @@ import net.minecraft.world.item.Tier;
 import net.minecraft.world.item.SwordItem;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Item;
-import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.entity.Entity;
 
 public class Sword3redItem extends SwordItem {
 	public Sword3redItem() {
 		super(new Tier() {
 			public int getUses() {
-				return 1000;
+				return 400;
 			}
 
 			public float getSpeed() {
@@ -24,7 +23,7 @@ public class Sword3redItem extends SwordItem {
 			}
 
 			public float getAttackDamageBonus() {
-				return 5f;
+				return 3f;
 			}
 
 			public int getLevel() {
@@ -32,13 +31,13 @@ public class Sword3redItem extends SwordItem {
 			}
 
 			public int getEnchantmentValue() {
-				return 10;
+				return 0;
 			}
 
 			public Ingredient getRepairIngredient() {
 				return Ingredient.EMPTY;
 			}
-		}, 3, 96f, new Item.Properties().tab(CreativeModeTab.TAB_COMBAT).fireResistant());
+		}, 3, 96f, new Item.Properties().tab(null).fireResistant());
 	}
 
 	@Override

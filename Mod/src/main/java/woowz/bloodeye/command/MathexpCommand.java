@@ -21,7 +21,7 @@ public class MathexpCommand {
 	public static void registerCommand(RegisterCommandsEvent event) {
 		event.getDispatcher().register(Commands.literal("math_exp")
 
-				.then(Commands.argument("i", DoubleArgumentType.doubleArg(-1000000000, 1000000000)).then(Commands.argument("exposure", DoubleArgumentType.doubleArg(-1000000000, 1000000000)).executes(arguments -> {
+				.then(Commands.argument("i", DoubleArgumentType.doubleArg(-1000000000, 1000000000)).then(Commands.argument("exposure", DoubleArgumentType.doubleArg(0, 1000000000)).executes(arguments -> {
 					ServerLevel world = arguments.getSource().getLevel();
 					double x = arguments.getSource().getPosition().x();
 					double y = arguments.getSource().getPosition().y();
