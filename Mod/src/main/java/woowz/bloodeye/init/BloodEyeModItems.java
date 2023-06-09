@@ -158,6 +158,9 @@ public class BloodEyeModItems {
 	public static final RegistryObject<Item> CANDY = REGISTRY.register("candy", () -> new CandyItem());
 	public static final RegistryObject<Item> SWORD_VAMPIRE = REGISTRY.register("sword_vampire", () -> new Sword4Item());
 	public static final RegistryObject<Item> COBBLESTONE_DIRTY = block(BloodEyeModBlocks.COBBLESTONE_DIRTY, CreativeModeTab.TAB_BUILDING_BLOCKS);
+	public static final RegistryObject<Item> COBBLESTONE_DIRTY_SLAB = block(BloodEyeModBlocks.COBBLESTONE_DIRTY_SLAB, CreativeModeTab.TAB_BUILDING_BLOCKS);
+	public static final RegistryObject<Item> COBBLESTONE_DIRTY_STAIRS = block(BloodEyeModBlocks.COBBLESTONE_DIRTY_STAIRS, CreativeModeTab.TAB_BUILDING_BLOCKS);
+	public static final RegistryObject<Item> COBBLESTONE_DIRTY_WALL = block(BloodEyeModBlocks.COBBLESTONE_DIRTY_WALL, CreativeModeTab.TAB_DECORATIONS);
 
 	private static RegistryObject<Item> block(RegistryObject<Block> block, CreativeModeTab tab) {
 		return REGISTRY.register(block.getId().getPath(), () -> new BlockItem(block.get(), new Item.Properties().tab(tab)));

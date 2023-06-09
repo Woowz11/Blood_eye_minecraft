@@ -1,0 +1,9 @@
+{
+  "parent": "block/inner_stairs",
+  "textures": {
+    "bottom": "blood_eye:blocks/cobblestone_dirt",
+    "top": "blood_eye:blocks/cobblestone_dirt",
+    "side": "blood_eye:blocks/cobblestone_dirt"
+  },
+  "render_type": "solid"
+}

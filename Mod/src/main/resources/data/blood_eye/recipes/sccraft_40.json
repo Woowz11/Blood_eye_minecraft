@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 1,
+  "ingredient": {
+    "item": "blood_eye:cobblestone_dirty"
+  },
+  "result": "blood_eye:cobblestone_dirty_stairs"
+}

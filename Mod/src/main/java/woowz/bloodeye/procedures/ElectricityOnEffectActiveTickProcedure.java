@@ -11,14 +11,14 @@ public class ElectricityOnEffectActiveTickProcedure {
 			return;
 		{
 			Entity _ent = entity;
-			_ent.setYRot((float) (entity.getYRot() + ((entity instanceof LivingEntity _livEnt && _livEnt.hasEffect(BloodEyeModMobEffects.ELECTRIC_SHOCK.get()) ? _livEnt.getEffect(BloodEyeModMobEffects.ELECTRIC_SHOCK.get()).getAmplifier() : 0) < 8
+			_ent.setYRot((float) (entity.getYRot() + ((entity instanceof LivingEntity _livEnt && _livEnt.hasEffect(BloodEyeModMobEffects.ELECTRIC_SHOCK.get()) ? _livEnt.getEffect(BloodEyeModMobEffects.ELECTRIC_SHOCK.get()).getAmplifier() : 0) < 5
 					? GetRandomWithMinusProcedure.execute()
 							* Math.pow(2, entity instanceof LivingEntity _livEnt && _livEnt.hasEffect(BloodEyeModMobEffects.ELECTRIC_SHOCK.get()) ? _livEnt.getEffect(BloodEyeModMobEffects.ELECTRIC_SHOCK.get()).getAmplifier() : 0)
-					: GetRandomWithMinusProcedure.execute() * 64)));
-			_ent.setXRot((float) (entity.getXRot() + ((entity instanceof LivingEntity _livEnt && _livEnt.hasEffect(BloodEyeModMobEffects.ELECTRIC_SHOCK.get()) ? _livEnt.getEffect(BloodEyeModMobEffects.ELECTRIC_SHOCK.get()).getAmplifier() : 0) < 8
+					: GetRandomWithMinusProcedure.execute() * 32)));
+			_ent.setXRot((float) (entity.getXRot() + ((entity instanceof LivingEntity _livEnt && _livEnt.hasEffect(BloodEyeModMobEffects.ELECTRIC_SHOCK.get()) ? _livEnt.getEffect(BloodEyeModMobEffects.ELECTRIC_SHOCK.get()).getAmplifier() : 0) < 5
 					? GetRandomWithMinusProcedure.execute()
 							* Math.pow(2, entity instanceof LivingEntity _livEnt && _livEnt.hasEffect(BloodEyeModMobEffects.ELECTRIC_SHOCK.get()) ? _livEnt.getEffect(BloodEyeModMobEffects.ELECTRIC_SHOCK.get()).getAmplifier() : 0)
-					: GetRandomWithMinusProcedure.execute() * 64)));
+					: GetRandomWithMinusProcedure.execute() * 32)));
 			_ent.setYBodyRot(_ent.getYRot());
 			_ent.setYHeadRot(_ent.getYRot());
 			_ent.yRotO = _ent.getYRot();

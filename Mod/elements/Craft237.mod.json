@@ -10,9 +10,6 @@
     "recipeShapeless": false,
     "recipeSlots": [
       {
-        "value": ""
-      },
-      {
         "value": "CUSTOM:StoneRock"
       },
       {
@@ -20,12 +17,15 @@
       },
       {
         "value": ""
+      },
+      {
+        "value": "CUSTOM:StoneRock"
       },
       {
         "value": "Items.STICK"
       },
       {
-        "value": "CUSTOM:StoneRock"
+        "value": ""
       },
       {
         "value": ""

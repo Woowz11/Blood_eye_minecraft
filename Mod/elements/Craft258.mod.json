@@ -1,0 +1,46 @@
+{
+  "_fv": 39,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "recipeRetstackSize": 8,
+    "group": "",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      {
+        "value": "CUSTOM:CobblestoneDirty"
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": "CUSTOM:CobblestoneDirty"
+      },
+      {
+        "value": "CUSTOM:CobblestoneDirty"
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": "CUSTOM:CobblestoneDirty"
+      },
+      {
+        "value": "CUSTOM:CobblestoneDirty"
+      },
+      {
+        "value": "CUSTOM:CobblestoneDirty"
+      }
+    ],
+    "recipeReturnStack": {
+      "value": "CUSTOM:CobblestoneDirtyStairs"
+    },
+    "name": "craft_258",
+    "namespace": "mod"
+  }
+}

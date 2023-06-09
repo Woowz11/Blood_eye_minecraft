@@ -3,7 +3,7 @@
   "_type": "potioneffect",
   "definition": {
     "effectName": "Electric Shock",
-    "icon": "debug.png",
+    "icon": "ele.png",
     "color": {
       "value": -6684673,
       "falpha": 0.0

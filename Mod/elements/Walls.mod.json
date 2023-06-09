@@ -16,6 +16,9 @@
       },
       {
         "value": "CUSTOM:ClayBricksWall"
+      },
+      {
+        "value": "CUSTOM:CobblestoneDirtyWall"
       }
     ],
     "functions": [],

@@ -15,7 +15,7 @@ public class Sword2LivingEntityIsHitWithToolProcedure {
 			if (entity instanceof LivingEntity _entity)
 				_entity.addEffect(new MobEffectInstance(MobEffects.BLINDNESS, 300, 0));
 			for (int index0 = 0; index0 < (int) (20); index0++) {
-				world.addParticle(ParticleTypes.SQUID_INK, (entity.getX()), (entity.getY() + 1), (entity.getZ()), (GetRandomWithMinusProcedure.execute() / 4), (GetRandomWithMinusProcedure.execute() / 4), (GetRandomWithMinusProcedure.execute() / 4));
+				world.addParticle(ParticleTypes.PORTAL, (entity.getX()), (entity.getY() + 1), (entity.getZ()), (GetRandomWithMinusProcedure.execute() / 4), (GetRandomWithMinusProcedure.execute() / 4), (GetRandomWithMinusProcedure.execute() / 4));
 			}
 			if (entity.isInWaterRainOrBubble()) {
 				if (entity instanceof LivingEntity _entity)

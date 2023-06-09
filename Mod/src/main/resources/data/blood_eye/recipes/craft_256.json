@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "012"
+  ],
+  "key": {
+    "0": {
+      "item": "blood_eye:cobblestone_dirty"
+    },
+    "1": {
+      "item": "blood_eye:cobblestone_dirty"
+    },
+    "2": {
+      "item": "blood_eye:cobblestone_dirty"
+    }
+  },
+  "result": {
+    "item": "blood_eye:cobblestone_dirty_slab",
+    "count": 6
+  }
+}
