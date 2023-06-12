@@ -9370,18 +9370,6 @@
             "type": "entity"
           },
           {
-            "name": "x",
-            "type": "number"
-          },
-          {
-            "name": "y",
-            "type": "number"
-          },
-          {
-            "name": "z",
-            "type": "number"
-          },
-          {
             "name": "world",
             "type": "world"
           }
@@ -10880,6 +10868,39 @@
           }
         ]
       }
+    },
+    {
+      "name": "Redstoneer",
+      "type": "villagerprofession",
+      "sortid": 696,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "redstoneer",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "RedstoneerTrade",
+      "type": "villagertrade",
+      "sortid": 694,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "redstoneer_trade",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "Banker",
+      "type": "villagerprofession",
+      "sortid": 695,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "banker",
+      "metadata": {
+        "files": []
+      }
     }
   ],
   "variable_elements": [
@@ -10982,8 +11003,8 @@
       "block.blood_eye.mangrove_chair": "Мангровый стул",
       "block.blood_eye.diamond_bricks_slab": "Плита из алмазных кирпичей",
       "block.blood_eye.gold_bricks_wall": "Ограда из золотых кирпичей",
-      "item.blood_eye.weapon_base": "Weapon Base",
-      "block.blood_eye.dirt_rock": "Dirt with Bones",
+      "item.blood_eye.weapon_base": "Основа оружия",
+      "block.blood_eye.dirt_rock": "Земля с камнями",
       "item.blood_eye.sword_kardazone_magenta": "§5Кардазон",
       "item.blood_eye.sword_kardazone_red": "§4Кардазон",
       "item.blood_eye.dish_chicken_in_fish_sauce": "Курица в рыбном соусе",
@@ -11064,7 +11085,6 @@
       "block.blood_eye.gold_bricks": "Золотые кирпичи",
       "block.blood_eye.netherite_bricks": "Незеритовые кирпичи",
       "block.blood_eye.clay_bricks": "Глиняные кирпичи",
-      "item.blood_eye.debug_entity_spawn_egg": "Яйцо призыва откладочной сущности",
       "block.blood_eye.weather_detector": "Датчик погоды",
       "item.blood_eye.flint_gunpowder": "Кремень с порохом",
       "block.blood_eye.lapis_bricks_stairs": "Ступеньки из лазуритового блока",
@@ -11091,7 +11111,8 @@
       "block.blood_eye.lapis_bricks_slab": "Плита из лазуритового блока",
       "block.blood_eye.ancient_vase": "Древняя ваза",
       "item.blood_eye.sword_temp": "Клинок темпа",
-      "item.blood_eye.caramel_soft": "Soft Caramel",
+      "item.blood_eye.caramel_soft": "Мягкая карамель",
+      "entity.minecraft.villager.blood_eye.banker": "Банкир",
       "effect.blood_eye.electric_shock": "Удар током",
       "block.blood_eye.oak_chair": "Дубовый стул",
       "block.blood_eye.spruce_table": "Еловый стол",
@@ -11106,6 +11127,7 @@
       "block.blood_eye.mangrove_table": "Мангровый стол",
       "block.blood_eye.emerald_bricks_wall": "Ограда из изумрудных кирпичей",
       "block.blood_eye.jungle_table": "Стол из тропического дерева",
+      "entity.minecraft.villager.blood_eye.redstoneer": "Инженер",
       "block.blood_eye.mossy_bricks": "Замшелые кирпичи",
       "block.blood_eye.leaning_stick": "Лежачая палка"
     },
@@ -11202,7 +11224,6 @@
       "block.blood_eye.gold_bricks": "Gold Bricks",
       "block.blood_eye.netherite_bricks": "Netherite Bricks",
       "block.blood_eye.clay_bricks": "Clay Bricks",
-      "item.blood_eye.debug_entity_spawn_egg": "Debug Entity Spawn Egg",
       "block.blood_eye.weather_detector": "Weather Detector",
       "item.blood_eye.flint_gunpowder": "Flint and Gunpowder",
       "block.blood_eye.lapis_bricks_stairs": "Lapis Lazuli Bricks Stairs",
@@ -11230,6 +11251,7 @@
       "block.blood_eye.ancient_vase": "Ancient Vase",
       "item.blood_eye.sword_temp": "Tempo-Blade",
       "item.blood_eye.caramel_soft": "Soft Caramel",
+      "entity.minecraft.villager.blood_eye.banker": "Banker",
       "effect.blood_eye.electric_shock": "Electric Shock",
       "block.blood_eye.oak_chair": "Oak Chair",
       "block.blood_eye.spruce_table": "Spruce Table",
@@ -11244,6 +11266,7 @@
       "block.blood_eye.mangrove_table": "Mangrove Table",
       "block.blood_eye.emerald_bricks_wall": "Emerald\u0027s Bricks Wall",
       "block.blood_eye.jungle_table": "Jungle Table",
+      "entity.minecraft.villager.blood_eye.redstoneer": "Redstoneer",
       "block.blood_eye.mossy_bricks": "Mossy Bricks",
       "block.blood_eye.leaning_stick": "Leaning Stick"
     }
@@ -11277,5 +11300,5 @@
     "modElementsPackage": "woowz.bloodeye",
     "lockBaseModFiles": false
   },
-  "mcreatorVersion": 202300110610
+  "mcreatorVersion": 202300223515
 }

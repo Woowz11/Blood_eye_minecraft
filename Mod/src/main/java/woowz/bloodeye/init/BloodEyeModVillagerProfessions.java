@@ -33,6 +33,7 @@ import com.google.common.collect.ImmutableSet;
 public class BloodEyeModVillagerProfessions {
 	private static final Map<String, ProfessionPoiType> POI_TYPES = new HashMap<>();
 	public static final DeferredRegister<VillagerProfession> PROFESSIONS = DeferredRegister.create(ForgeRegistries.VILLAGER_PROFESSIONS, BloodEyeMod.MODID);
+	public static final RegistryObject<VillagerProfession> BANKER = registerProfession("banker", () -> BloodEyeModBlocks.EMERALD_BRICKS.get(), () -> ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("blood_eye:vase_broken")));
 	public static final RegistryObject<VillagerProfession> REDSTONEER = registerProfession("redstoneer", () -> BloodEyeModBlocks.REDSTONE_BRICKS.get(), () -> ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("blood_eye:c4_activate")));
 
 	private static RegistryObject<VillagerProfession> registerProfession(String name, Supplier<Block> block, Supplier<SoundEvent> soundEvent) {

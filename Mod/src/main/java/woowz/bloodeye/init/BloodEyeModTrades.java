@@ -390,12 +390,99 @@ public class BloodEyeModTrades {
 			event.getTrades().get(2).add(new BasicItemListing(new ItemStack(Items.EMERALD, 5),
 
 					new ItemStack(Items.REDSTONE, 8), 8, 10, 0.05f));
-			event.getTrades().get(4).add(new BasicItemListing(new ItemStack(Items.EMERALD, 16),
+			event.getTrades().get(3).add(new BasicItemListing(new ItemStack(Items.EMERALD, 16),
 
 					new ItemStack(Blocks.TNT, 32), 2, 30, 0f));
+			event.getTrades().get(4).add(new BasicItemListing(new ItemStack(Items.EMERALD, 16),
+
+					new ItemStack(BloodEyeModBlocks.C4.get(), 32), 2, 35, 0.05f));
+			event.getTrades().get(1).add(new BasicItemListing(new ItemStack(Items.IRON_INGOT, 5),
+
+					new ItemStack(Items.EMERALD, 4), 8, 10, 0.05f));
+			event.getTrades().get(2).add(new BasicItemListing(new ItemStack(Items.COPPER_INGOT, 5),
+
+					new ItemStack(Items.EMERALD, 4), 8, 20, 0.05f));
+			event.getTrades().get(2).add(new BasicItemListing(new ItemStack(Items.EMERALD, 2),
+
+					new ItemStack(Blocks.PISTON), 12, 25, 0.05f));
+			event.getTrades().get(2).add(new BasicItemListing(new ItemStack(Items.EMERALD, 2),
+
+					new ItemStack(Blocks.NOTE_BLOCK, 5), 12, 20, 0.05f));
+			event.getTrades().get(3).add(new BasicItemListing(new ItemStack(Items.EMERALD, 2),
+
+					new ItemStack(Blocks.STICKY_PISTON, 3), 5, 30, 0.05f));
+			event.getTrades().get(2).add(new BasicItemListing(new ItemStack(Items.SLIME_BALL),
+
+					new ItemStack(Items.EMERALD, 5), 7, 30, 0.05f));
+			event.getTrades().get(2).add(new BasicItemListing(new ItemStack(Items.EMERALD),
+
+					new ItemStack(BloodEyeModItems.TRANSISTOR.get(), 2), 16, 25, 0.05f));
+			event.getTrades().get(1).add(new BasicItemListing(new ItemStack(BloodEyeModItems.TRANSISTOR.get(), 3),
+
+					new ItemStack(Items.EMERALD), 14, 10, 0.05f));
+			event.getTrades().get(3).add(new BasicItemListing(new ItemStack(Items.EMERALD, 3),
+
+					new ItemStack(Blocks.POWERED_RAIL, 16), 8, 25, 0.05f));
+			event.getTrades().get(3).add(new BasicItemListing(new ItemStack(Blocks.RAIL, 32),
+
+					new ItemStack(Items.EMERALD, 5), 5, 20, 0f));
+			event.getTrades().get(2).add(new BasicItemListing(new ItemStack(Items.EMERALD, 4),
+
+					new ItemStack(Blocks.REDSTONE_LAMP, 8), 16, 20, 0.05f));
+			event.getTrades().get(2).add(new BasicItemListing(new ItemStack(Items.EMERALD, 4),
+
+					new ItemStack(Blocks.DISPENSER, 6), 10, 25, 0.05f));
+			event.getTrades().get(2).add(new BasicItemListing(new ItemStack(Items.EMERALD, 4),
+
+					new ItemStack(Blocks.DROPPER, 6), 10, 25, 0.05f));
+			event.getTrades().get(4).add(new BasicItemListing(new ItemStack(Items.EMERALD, 4),
+
+					new ItemStack(Blocks.OBSERVER, 4), 10, 30, 0.05f));
+			event.getTrades().get(3).add(new BasicItemListing(new ItemStack(Items.EMERALD, 2),
+
+					new ItemStack(Blocks.HOPPER), 10, 20, 0.05f));
+			event.getTrades().get(1).add(new BasicItemListing(new ItemStack(Items.EMERALD, 5),
+
+					new ItemStack(Blocks.DAYLIGHT_DETECTOR, 2), 4, 15, 0.05f));
+			event.getTrades().get(5).add(new BasicItemListing(new ItemStack(Items.EMERALD, 3),
+
+					new ItemStack(Blocks.SCULK_SENSOR), 6, 50, 0.05f));
 			event.getTrades().get(1).add(new BasicItemListing(new ItemStack(Items.EMERALD),
 
-					new ItemStack(BloodEyeModBlocks.C4.get()), 10, 5, 0.05f));
+					new ItemStack(Blocks.TRIPWIRE_HOOK, 6), 6, 10, 0.05f));
+			event.getTrades().get(1).add(new BasicItemListing(new ItemStack(Items.EMERALD),
+
+					new ItemStack(Items.REPEATER, 2), 24, 10, 0.05f));
+			event.getTrades().get(2).add(new BasicItemListing(new ItemStack(Items.EMERALD),
+
+					new ItemStack(Items.COMPARATOR), 24, 15, 0.05f));
+			event.getTrades().get(1).add(new BasicItemListing(new ItemStack(Blocks.REDSTONE_TORCH, 8),
+
+					new ItemStack(Items.EMERALD), 4, 10, 0.05f));
+			event.getTrades().get(1).add(new BasicItemListing(new ItemStack(Blocks.LEVER, 16),
+
+					new ItemStack(Items.EMERALD), 4, 10, 0.05f));
+			event.getTrades().get(1).add(new BasicItemListing(new ItemStack(Items.STRING, 16),
+
+					new ItemStack(Items.EMERALD), 5, 15, 0.05f));
+			event.getTrades().get(3).add(new BasicItemListing(new ItemStack(Items.GLOWSTONE_DUST, 16),
+
+					new ItemStack(Items.EMERALD), 6, 25, 0.05f));
+			event.getTrades().get(1).add(new BasicItemListing(new ItemStack(Items.REPEATER, 2),
+
+					new ItemStack(Items.EMERALD), 16, 10, 0.05f));
+			event.getTrades().get(4).add(new BasicItemListing(new ItemStack(Items.EMERALD, 4),
+
+					new ItemStack(Items.GUNPOWDER, 16), 4, 30, 0f));
+			event.getTrades().get(1).add(new BasicItemListing(new ItemStack(Blocks.STONE, 16),
+
+					new ItemStack(Items.EMERALD, 4), 8, 15, 0.05f));
+			event.getTrades().get(1).add(new BasicItemListing(new ItemStack(Items.COAL, 8),
+
+					new ItemStack(Items.EMERALD, 4), 8, 15, 0.05f));
+			event.getTrades().get(3).add(new BasicItemListing(new ItemStack(Items.QUARTZ, 6),
+
+					new ItemStack(Items.EMERALD, 4), 10, 25, 0.05f));
 		}
 	}
 }

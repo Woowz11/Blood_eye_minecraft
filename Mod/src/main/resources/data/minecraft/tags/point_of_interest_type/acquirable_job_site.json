@@ -1,6 +1,7 @@
 {
   "replace": false,
   "values": [
+    "blood_eye:banker",
     "blood_eye:redstoneer"
   ]
 }

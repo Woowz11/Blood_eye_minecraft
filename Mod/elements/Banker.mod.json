@@ -1,0 +1,16 @@
+{
+  "_fv": 43,
+  "_type": "villagerprofession",
+  "definition": {
+    "displayName": "Banker",
+    "pointOfInterest": {
+      "value": "CUSTOM:EmeraldsBricks"
+    },
+    "actionSound": {
+      "value": "CUSTOM:vase_broken"
+    },
+    "hat": "None",
+    "professionTextureFile": "debug.png",
+    "zombifiedProfessionTextureFile": "debug.png"
+  }
+}

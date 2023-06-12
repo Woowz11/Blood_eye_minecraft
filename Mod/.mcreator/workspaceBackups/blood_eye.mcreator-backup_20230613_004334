@@ -10884,9 +10884,32 @@
     {
       "name": "Redstoneer",
       "type": "villagerprofession",
+      "sortid": 696,
       "compiles": true,
       "locked_code": false,
       "registry_name": "redstoneer",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "RedstoneerTrade",
+      "type": "villagertrade",
+      "sortid": 694,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "redstoneer_trade",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "Banker",
+      "type": "villagerprofession",
+      "sortid": 695,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "banker",
       "metadata": {
         "files": []
       }
@@ -11101,6 +11124,7 @@
       "block.blood_eye.ancient_vase": "Древняя ваза",
       "item.blood_eye.sword_temp": "Клинок темпа",
       "item.blood_eye.caramel_soft": "Мягкая карамель",
+      "entity.minecraft.villager.blood_eye.banker": "Банкир",
       "effect.blood_eye.electric_shock": "Удар током",
       "block.blood_eye.oak_chair": "Дубовый стул",
       "block.blood_eye.spruce_table": "Еловый стол",
@@ -11115,7 +11139,7 @@
       "block.blood_eye.mangrove_table": "Мангровый стол",
       "block.blood_eye.emerald_bricks_wall": "Ограда из изумрудных кирпичей",
       "block.blood_eye.jungle_table": "Стол из тропического дерева",
-      "entity.minecraft.villager.blood_eye.redstoneer": "Инженер красного камня",
+      "entity.minecraft.villager.blood_eye.redstoneer": "Инженер",
       "block.blood_eye.mossy_bricks": "Замшелые кирпичи",
       "block.blood_eye.leaning_stick": "Лежачая палка"
     },
@@ -11239,6 +11263,7 @@
       "block.blood_eye.ancient_vase": "Ancient Vase",
       "item.blood_eye.sword_temp": "Tempo-Blade",
       "item.blood_eye.caramel_soft": "Soft Caramel",
+      "entity.minecraft.villager.blood_eye.banker": "Banker",
       "effect.blood_eye.electric_shock": "Electric Shock",
       "block.blood_eye.oak_chair": "Oak Chair",
       "block.blood_eye.spruce_table": "Spruce Table",
