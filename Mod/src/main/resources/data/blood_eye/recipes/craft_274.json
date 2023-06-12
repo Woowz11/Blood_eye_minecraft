@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:dirt"
+    },
+    {
+      "item": "blood_eye:rock"
+    }
+  ],
+  "result": {
+    "item": "blood_eye:dirt_rock",
+    "count": 1
+  }
+}

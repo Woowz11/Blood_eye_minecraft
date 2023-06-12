@@ -1,8 +1,8 @@
 {
   "replace": false,
   "values": [
-    "blood_eye:painting_2",
     "blood_eye:painting_1",
+    "blood_eye:painting_2",
     "blood_eye:painting_3",
     "blood_eye:painting_4",
     "blood_eye:painting_5",
@@ -26,6 +26,7 @@
     "blood_eye:painting_23",
     "blood_eye:painting_24",
     "blood_eye:painting_25",
-    "blood_eye:painting_26"
+    "blood_eye:painting_26",
+    "blood_eye:painting_27"
   ]
 }

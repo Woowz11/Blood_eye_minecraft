@@ -2,11 +2,16 @@
   "_fv": 39,
   "_type": "rangeditem",
   "definition": {
-    "renderType": 0,
-    "texture": "debug",
-    "customModelName": "Normal",
+    "renderType": 1,
+    "texture": "mushket",
+    "customModelName": "mushket:default",
     "name": "Musket",
-    "specialInfo": [],
+    "specialInfo": [
+      "§7",
+      "§7Ammo - Flint and Gunpowder",
+      "§7Damage - 4",
+      "§7Power - 1.5"
+    ],
     "creativeTab": {
       "value": "COMBAT"
     },
@@ -20,11 +25,14 @@
       "value": "CUSTOM:musket_shot"
     },
     "hasGlow": false,
-    "animation": "crossbow",
+    "animation": "bow",
     "enableMeleeDamage": false,
     "damageVsEntity": 0.0,
-    "bulletPower": 2.0,
-    "bulletDamage": 6.0,
+    "onRangedItemUsed": {
+      "name": "MushketRangedItemUsed"
+    },
+    "bulletPower": 1.5,
+    "bulletDamage": 4.0,
     "bulletKnockback": 0,
     "bulletParticles": false,
     "bulletIgnitesFire": false,

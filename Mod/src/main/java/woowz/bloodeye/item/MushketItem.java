@@ -1,11 +1,13 @@
 
 package woowz.bloodeye.item;
 
+import woowz.bloodeye.procedures.MushketRangedItemUsedProcedure;
 import woowz.bloodeye.init.BloodEyeModItems;
 import woowz.bloodeye.entity.MushketEntity;
 
 import net.minecraft.world.level.Level;
 import net.minecraft.world.item.UseAnim;
+import net.minecraft.world.item.TooltipFlag;
 import net.minecraft.world.item.ProjectileWeaponItem;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Item;
@@ -17,6 +19,9 @@ import net.minecraft.world.InteractionResultHolder;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.network.chat.Component;
+
+import java.util.List;
 
 public class MushketItem extends Item {
 	public MushketItem() {
@@ -30,8 +35,17 @@ public class MushketItem extends Item {
 	}
 
 	@Override
+	public void appendHoverText(ItemStack itemstack, Level world, List<Component> list, TooltipFlag flag) {
+		super.appendHoverText(itemstack, world, list, flag);
+		list.add(Component.literal("\u00A77"));
+		list.add(Component.literal("\u00A77Ammo - Flint and Gunpowder"));
+		list.add(Component.literal("\u00A77Damage - 4"));
+		list.add(Component.literal("\u00A77Power - 1.5"));
+	}
+
+	@Override
 	public UseAnim getUseAnimation(ItemStack itemstack) {
-		return UseAnim.CROSSBOW;
+		return UseAnim.BOW;
 	}
 
 	@Override
@@ -57,7 +71,7 @@ public class MushketItem extends Item {
 					}
 				}
 				if (entity.getAbilities().instabuild || stack != ItemStack.EMPTY) {
-					MushketEntity entityarrow = MushketEntity.shoot(world, entity, world.getRandom(), 2f, 6, 0);
+					MushketEntity entityarrow = MushketEntity.shoot(world, entity, world.getRandom(), 1.5f, 4, 0);
 					itemstack.hurtAndBreak(1, entity, e -> e.broadcastBreakEvent(entity.getUsedItemHand()));
 					if (entity.getAbilities().instabuild) {
 						entityarrow.pickup = AbstractArrow.Pickup.CREATIVE_ONLY;
@@ -75,6 +89,7 @@ public class MushketItem extends Item {
 								entity.getInventory().removeItem(stack);
 						}
 					}
+					MushketRangedItemUsedProcedure.execute(entity, itemstack);
 				}
 			}
 		}

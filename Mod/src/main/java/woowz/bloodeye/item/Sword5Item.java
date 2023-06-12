@@ -1,11 +1,15 @@
 
 package woowz.bloodeye.item;
 
+import woowz.bloodeye.procedures.Sword5LivingEntityIsHitWithToolProcedure;
+
 import net.minecraft.world.item.crafting.Ingredient;
 import net.minecraft.world.item.Tier;
 import net.minecraft.world.item.SwordItem;
+import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.CreativeModeTab;
+import net.minecraft.world.entity.LivingEntity;
 
 public class Sword5Item extends SwordItem {
 	public Sword5Item() {
@@ -27,12 +31,19 @@ public class Sword5Item extends SwordItem {
 			}
 
 			public int getEnchantmentValue() {
-				return 15;
+				return 5;
 			}
 
 			public Ingredient getRepairIngredient() {
 				return Ingredient.EMPTY;
 			}
 		}, 3, -2.4f, new Item.Properties().tab(CreativeModeTab.TAB_COMBAT).fireResistant());
+	}
+
+	@Override
+	public boolean hurtEnemy(ItemStack itemstack, LivingEntity entity, LivingEntity sourceentity) {
+		boolean retval = super.hurtEnemy(itemstack, entity, sourceentity);
+		Sword5LivingEntityIsHitWithToolProcedure.execute(entity);
+		return retval;
 	}
 }

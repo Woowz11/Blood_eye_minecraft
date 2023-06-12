@@ -17,9 +17,9 @@ import net.minecraft.client.renderer.entity.ThrownItemRenderer;
 public class BloodEyeModEntityRenderers {
 	@SubscribeEvent
 	public static void registerEntityRenderers(EntityRenderersEvent.RegisterRenderers event) {
+		event.registerEntityRenderer(BloodEyeModEntities.MUSKET.get(), ThrownItemRenderer::new);
 		event.registerEntityRenderer(BloodEyeModEntities.DYNAMITE_BOMB.get(), ThrownItemRenderer::new);
 		event.registerEntityRenderer(BloodEyeModEntities.CANNONBALL_BOMB.get(), ThrownItemRenderer::new);
 		event.registerEntityRenderer(BloodEyeModEntities.DEBUG_ENTITY.get(), DebugEntityRenderer::new);
-		event.registerEntityRenderer(BloodEyeModEntities.MUSKET.get(), ThrownItemRenderer::new);
 	}
 }
