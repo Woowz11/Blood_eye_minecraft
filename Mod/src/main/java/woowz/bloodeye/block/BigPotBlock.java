@@ -3,6 +3,7 @@ package woowz.bloodeye.block;
 
 import woowz.bloodeye.procedures.BottomFullProcedure;
 
+import net.minecraftforge.registries.ForgeRegistries;
 import net.minecraftforge.common.util.ForgeSoundType;
 
 import net.minecraft.world.phys.shapes.VoxelShape;
@@ -24,7 +25,6 @@ import net.minecraft.world.level.LevelReader;
 import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.item.context.BlockPlaceContext;
-import net.minecraft.sounds.SoundEvent;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.core.Direction;
 import net.minecraft.core.BlockPos;
@@ -34,8 +34,9 @@ public class BigPotBlock extends Block implements SimpleWaterloggedBlock {
 
 	public BigPotBlock() {
 		super(BlockBehaviour.Properties.of(Material.GLASS, MaterialColor.COLOR_BROWN)
-				.sound(new ForgeSoundType(1.0f, 1.0f, () -> new SoundEvent(new ResourceLocation("blood_eye:vase_broken")), () -> new SoundEvent(new ResourceLocation("block.bone_block.step")),
-						() -> new SoundEvent(new ResourceLocation("block.bone_block.place")), () -> new SoundEvent(new ResourceLocation("block.bone_block.hit")), () -> new SoundEvent(new ResourceLocation("block.bone_block.fall"))))
+				.sound(new ForgeSoundType(1.0f, 1.0f, () -> ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("blood_eye:vase_broken")), () -> ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("block.bone_block.step")),
+						() -> ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("block.bone_block.place")), () -> ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("block.bone_block.hit")),
+						() -> ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("block.bone_block.fall"))))
 				.strength(0.5f, 0f).noOcclusion().isRedstoneConductor((bs, br, bp) -> false));
 		this.registerDefaultState(this.stateDefinition.any().setValue(WATERLOGGED, false));
 	}

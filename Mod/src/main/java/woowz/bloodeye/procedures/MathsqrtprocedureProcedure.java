@@ -13,8 +13,8 @@ public class MathsqrtprocedureProcedure {
 		if (entity == null)
 			return;
 		if (entity instanceof Player _player && !_player.level.isClientSide())
-			_player.displayClientMessage(Component.literal("\u00A76It works weird."), (false));
+			_player.displayClientMessage(Component.literal("\u00A76It works weird."), false);
 		if (entity instanceof Player _player && !_player.level.isClientSide())
-			_player.displayClientMessage(Component.literal(("Result: " + Math.sqrt(DoubleArgumentType.getDouble(arguments, "i")))), (false));
+			_player.displayClientMessage(Component.literal(("Result: " + Math.sqrt(DoubleArgumentType.getDouble(arguments, "i")))), false);
 	}
 }

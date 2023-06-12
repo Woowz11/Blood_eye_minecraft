@@ -43,6 +43,6 @@ public class InfotemperatureprocedureProcedure {
 						return 0;
 					}
 				}
-			}.getZ())).value().getBaseTemperature() * 100f)), (false));
+			}.getZ())).value().getBaseTemperature() * 100f)), false);
 	}
 }

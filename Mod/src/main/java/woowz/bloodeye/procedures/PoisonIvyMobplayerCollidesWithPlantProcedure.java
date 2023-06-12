@@ -20,7 +20,7 @@ public class PoisonIvyMobplayerCollidesWithPlantProcedure {
 				if ((entity instanceof LivingEntity _entGetArmor ? _entGetArmor.getItemBySlot(EquipmentSlot.LEGS) : ItemStack.EMPTY).getItem() == Blocks.AIR.asItem()
 						|| (entity instanceof LivingEntity _entGetArmor ? _entGetArmor.getItemBySlot(EquipmentSlot.FEET) : ItemStack.EMPTY).getItem() == Blocks.AIR.asItem()) {
 					if (!(world.getDifficulty() == Difficulty.PEACEFUL || world.getDifficulty() == Difficulty.EASY)) {
-						if (entity instanceof LivingEntity _entity)
+						if (entity instanceof LivingEntity _entity && !_entity.level.isClientSide())
 							_entity.addEffect(new MobEffectInstance(MobEffects.POISON, 100, 0));
 					}
 				}

@@ -35,7 +35,7 @@ public class Sword3redItem extends SwordItem {
 			}
 
 			public Ingredient getRepairIngredient() {
-				return Ingredient.EMPTY;
+				return Ingredient.of();
 			}
 		}, 3, 96f, new Item.Properties().tab(null).fireResistant());
 	}

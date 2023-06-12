@@ -28,6 +28,6 @@ public class RandomCommandProcedure {
 			}
 		}
 		if (entity instanceof Player _player && !_player.level.isClientSide())
-			_player.displayClientMessage(Component.literal(result), (false));
+			_player.displayClientMessage(Component.literal(result), false);
 	}
 }

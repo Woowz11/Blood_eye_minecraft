@@ -2,7 +2,6 @@ package woowz.bloodeye.procedures;
 
 import woowz.bloodeye.init.BloodEyeModEnchantments;
 
-import net.minecraftforge.server.ServerLifecycleHooks;
 import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.eventbus.api.Event;
@@ -15,7 +14,6 @@ import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.util.RandomSource;
-import net.minecraft.server.MinecraftServer;
 import net.minecraft.network.chat.Component;
 
 import javax.annotation.Nullable;
@@ -36,12 +34,9 @@ public class FragilityProcedureProcedure {
 			return;
 		if (entity instanceof Player) {
 			if (InSurvivalProcedure.execute(entity) && EnchantmentHelper.getItemEnchantmentLevel(BloodEyeModEnchantments.FRAGILITY.get(), (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY)) != 0) {
-				if (!world.isClientSide()) {
-					MinecraftServer _mcserv = ServerLifecycleHooks.getCurrentServer();
-					if (_mcserv != null)
-						_mcserv.getPlayerList().broadcastSystemMessage(Component.literal(("" + Math.round(Math.random() * (((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY)).getDamageValue()
-								/ (6 / EnchantmentHelper.getItemEnchantmentLevel(BloodEyeModEnchantments.FRAGILITY.get(), (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY))))))), false);
-				}
+				if (!world.isClientSide() && world.getServer() != null)
+					world.getServer().getPlayerList().broadcastSystemMessage(Component.literal(("" + Math.round(Math.random() * (((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY)).getDamageValue()
+							/ (6 / EnchantmentHelper.getItemEnchantmentLevel(BloodEyeModEnchantments.FRAGILITY.get(), (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY))))))), false);
 				{
 					ItemStack _ist = (entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY);
 					if (_ist.hurt((int) Math.round(Math.random() * (((entity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY)).getDamageValue()

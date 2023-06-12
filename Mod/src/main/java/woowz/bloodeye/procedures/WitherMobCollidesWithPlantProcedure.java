@@ -15,7 +15,7 @@ public class WitherMobCollidesWithPlantProcedure {
 		if (!(entity instanceof LivingEntity _livEnt ? _livEnt.hasEffect(MobEffects.WITHER) : false)) {
 			if (InSurvivalProcedure.execute(entity)) {
 				if (!(world.getDifficulty() == Difficulty.PEACEFUL || world.getDifficulty() == Difficulty.EASY)) {
-					if (entity instanceof LivingEntity _entity)
+					if (entity instanceof LivingEntity _entity && !_entity.level.isClientSide())
 						_entity.addEffect(new MobEffectInstance(MobEffects.WITHER, (int) (world.getDifficulty() == Difficulty.NORMAL ? 100 : 200), 0));
 				}
 			}

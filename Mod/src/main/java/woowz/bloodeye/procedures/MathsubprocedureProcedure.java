@@ -16,6 +16,6 @@ public class MathsubprocedureProcedure {
 			_player.displayClientMessage(Component.literal((DoubleArgumentType.getDouble(arguments, "a") + ""
 					+ ((" - " + ((DoubleArgumentType.getDouble(arguments, "b") < 0 ? "(" + (DoubleArgumentType.getDouble(arguments, "b") + ")") : DoubleArgumentType.getDouble(arguments, "b")) + " = ")) + ""
 							+ (DoubleArgumentType.getDouble(arguments, "a") - DoubleArgumentType.getDouble(arguments, "b"))))),
-					(false));
+					false);
 	}
 }

@@ -10112,29 +10112,6 @@
       }
     },
     {
-      "name": "Sword5Crit",
-      "type": "procedure",
-      "sortid": 655,
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "sword_5_crit",
-      "metadata": {
-        "files": [
-          "src/main/java/woowz/bloodeye/procedures/Sword5CritProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          },
-          {
-            "name": "sourceentity",
-            "type": "entity"
-          }
-        ]
-      }
-    },
-    {
       "name": "ChocolateBlock",
       "type": "block",
       "sortid": 82,
@@ -10796,8 +10773,7 @@
           "src/main/resources/assets/blood_eye/models/item/caramel_soft.json",
           "src/main/java/woowz/bloodeye/item/CaramelSoftItem.java"
         ]
-      },
-      "path": "~/legent_1"
+      }
     },
     {
       "name": "Painting27",
@@ -10808,6 +10784,101 @@
       "registry_name": "painting_27",
       "metadata": {
         "files": []
+      }
+    },
+    {
+      "name": "WeaponBase",
+      "type": "item",
+      "sortid": 688,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "weapon_base",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/item/WeaponBaseItem.java",
+          "src/main/resources/assets/blood_eye/models/item/weapon_base.json"
+        ]
+      }
+    },
+    {
+      "name": "Smcraft1",
+      "type": "recipe",
+      "sortid": 689,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "smcraft_1",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/smcraft_1.json"
+        ]
+      }
+    },
+    {
+      "name": "Smcraft2",
+      "type": "recipe",
+      "sortid": 690,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "smcraft_2",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/smcraft_2.json"
+        ]
+      }
+    },
+    {
+      "name": "Craft275",
+      "type": "recipe",
+      "sortid": 691,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_275",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_275.json"
+        ]
+      }
+    },
+    {
+      "name": "MushketRangedItemUsed",
+      "type": "procedure",
+      "sortid": 692,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "mushket_ranged_item_used",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/procedures/MushketRangedItemUsedProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "itemstack",
+            "type": "itemstack"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Sword5LivingEntityIsHitWithTool",
+      "type": "procedure",
+      "sortid": 693,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sword_5_living_entity_is_hit_with_tool",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/procedures/Sword5LivingEntityIsHitWithToolProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
       }
     }
   ],
@@ -10911,6 +10982,7 @@
       "block.blood_eye.mangrove_chair": "Мангровый стул",
       "block.blood_eye.diamond_bricks_slab": "Плита из алмазных кирпичей",
       "block.blood_eye.gold_bricks_wall": "Ограда из золотых кирпичей",
+      "item.blood_eye.weapon_base": "Weapon Base",
       "block.blood_eye.dirt_rock": "Dirt with Bones",
       "item.blood_eye.sword_kardazone_magenta": "§5Кардазон",
       "item.blood_eye.sword_kardazone_red": "§4Кардазон",
@@ -11048,6 +11120,7 @@
       "block.blood_eye.mangrove_chair": "Mangrove Chair",
       "block.blood_eye.diamond_bricks_slab": "Diamod\u0027s Bricks Slab",
       "block.blood_eye.gold_bricks_wall": "Gold Bricks Wall",
+      "item.blood_eye.weapon_base": "Weapon Base",
       "block.blood_eye.dirt_rock": "Dirt with Rock",
       "item.blood_eye.sword_kardazone_magenta": "§5Kardazone",
       "item.blood_eye.dish_chicken_in_fish_sauce": "Chicken in Fish Sauce",

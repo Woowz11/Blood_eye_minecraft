@@ -11,7 +11,7 @@ public class Sword3electricityprocedureProcedure {
 		if (entity == null)
 			return;
 		if (!(entity instanceof LivingEntity _livEnt ? _livEnt.hasEffect(BloodEyeModMobEffects.ELECTRIC_SHOCK.get()) : false)) {
-			if (entity instanceof LivingEntity _entity)
+			if (entity instanceof LivingEntity _entity && !_entity.level.isClientSide())
 				_entity.addEffect(new MobEffectInstance(BloodEyeModMobEffects.ELECTRIC_SHOCK.get(), 300, 2));
 		}
 	}

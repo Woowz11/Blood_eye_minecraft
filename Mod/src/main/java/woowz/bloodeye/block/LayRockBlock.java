@@ -4,6 +4,7 @@ package woowz.bloodeye.block;
 import woowz.bloodeye.procedures.BottomFullProcedure;
 import woowz.bloodeye.init.BloodEyeModItems;
 
+import net.minecraftforge.registries.ForgeRegistries;
 import net.minecraftforge.common.util.ForgeSoundType;
 
 import net.minecraft.world.phys.shapes.VoxelShape;
@@ -30,7 +31,6 @@ import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.item.context.BlockPlaceContext;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.entity.player.Player;
-import net.minecraft.sounds.SoundEvent;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.core.Direction;
 import net.minecraft.core.BlockPos;
@@ -43,8 +43,9 @@ public class LayRockBlock extends Block implements SimpleWaterloggedBlock {
 
 	public LayRockBlock() {
 		super(BlockBehaviour.Properties.of(Material.STONE, MaterialColor.NONE)
-				.sound(new ForgeSoundType(1.0f, 1.0f, () -> new SoundEvent(new ResourceLocation("blood_eye:pickup")), () -> new SoundEvent(new ResourceLocation("blood_eye:null")), () -> new SoundEvent(new ResourceLocation("blood_eye:pickup")),
-						() -> new SoundEvent(new ResourceLocation("blood_eye:null")), () -> new SoundEvent(new ResourceLocation("blood_eye:null"))))
+				.sound(new ForgeSoundType(1.0f, 1.0f, () -> ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("blood_eye:pickup")), () -> ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("blood_eye:null")),
+						() -> ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("blood_eye:pickup")), () -> ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("blood_eye:null")),
+						() -> ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("blood_eye:null"))))
 				.instabreak().noCollission().noOcclusion().isRedstoneConductor((bs, br, bp) -> false).dynamicShape().offsetType(Block.OffsetType.XYZ));
 		this.registerDefaultState(this.stateDefinition.any().setValue(WATERLOGGED, false));
 	}

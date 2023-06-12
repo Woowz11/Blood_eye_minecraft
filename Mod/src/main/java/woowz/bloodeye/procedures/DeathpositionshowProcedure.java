@@ -62,7 +62,7 @@ public class DeathpositionshowProcedure {
 							return null;
 						}
 					}
-				}.getEntity()).getCapability(BloodEyeModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new BloodEyeModVariables.PlayerVariables())).death_position_z).replace(".0", ""))) + " ]")), (false));
+				}.getEntity()).getCapability(BloodEyeModVariables.PLAYER_VARIABLES_CAPABILITY, null).orElse(new BloodEyeModVariables.PlayerVariables())).death_position_z).replace(".0", ""))) + " ]")), false);
 		} else {
 			if (entity instanceof Player _player && !_player.level.isClientSide())
 				_player.displayClientMessage(Component.literal(("\u00A7aPlayer ($) Never Died!".replace("$", (new Object() {
@@ -74,7 +74,7 @@ public class DeathpositionshowProcedure {
 							return null;
 						}
 					}
-				}.getEntity()).getDisplayName().getString()))), (false));
+				}.getEntity()).getDisplayName().getString()))), false);
 		}
 	}
 }

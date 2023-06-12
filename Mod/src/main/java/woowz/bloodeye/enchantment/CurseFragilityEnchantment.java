@@ -20,7 +20,7 @@ public class CurseFragilityEnchantment extends Enchantment {
 
 	@Override
 	protected boolean checkCompatibility(Enchantment ench) {
-		return !List.of(Enchantments.MENDING, Enchantments.UNBREAKING).contains(ench);
+		return this != ench && !List.of(Enchantments.MENDING, Enchantments.UNBREAKING).contains(ench);
 	}
 
 	@Override

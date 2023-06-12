@@ -36,6 +36,7 @@ public class DebugEntityEntity extends Monster {
 
 	public DebugEntityEntity(EntityType<DebugEntityEntity> type, Level world) {
 		super(type, world);
+		maxUpStep = 0.6f;
 		xpReward = 0;
 		setNoAi(true);
 		setPersistenceRequired();
@@ -60,6 +61,11 @@ public class DebugEntityEntity extends Monster {
 	@Override
 	public boolean removeWhenFarAway(double distanceToClosestPlayer) {
 		return false;
+	}
+
+	@Override
+	public double getMyRidingOffset() {
+		return -0.35D;
 	}
 
 	@Override

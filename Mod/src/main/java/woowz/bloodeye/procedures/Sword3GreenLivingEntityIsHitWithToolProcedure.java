@@ -10,7 +10,7 @@ public class Sword3GreenLivingEntityIsHitWithToolProcedure {
 		if (entity == null)
 			return;
 		if (!(entity instanceof LivingEntity _livEnt ? _livEnt.hasEffect(MobEffects.POISON) : false)) {
-			if (entity instanceof LivingEntity _entity)
+			if (entity instanceof LivingEntity _entity && !_entity.level.isClientSide())
 				_entity.addEffect(new MobEffectInstance(MobEffects.POISON, 300, 0));
 		}
 	}

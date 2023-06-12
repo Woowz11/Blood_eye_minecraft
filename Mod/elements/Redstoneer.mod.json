@@ -1,0 +1,16 @@
+{
+  "_fv": 43,
+  "_type": "villagerprofession",
+  "definition": {
+    "displayName": "Redstoneer",
+    "pointOfInterest": {
+      "value": "CUSTOM:RedstoneBricks"
+    },
+    "actionSound": {
+      "value": "CUSTOM:c4_activate"
+    },
+    "hat": "None",
+    "professionTextureFile": "debug.png",
+    "zombifiedProfessionTextureFile": "debug.png"
+  }
+}

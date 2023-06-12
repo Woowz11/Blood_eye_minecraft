@@ -10112,29 +10112,6 @@
       }
     },
     {
-      "name": "Sword5Crit",
-      "type": "procedure",
-      "sortid": 655,
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "sword_5_crit",
-      "metadata": {
-        "files": [
-          "src/main/java/woowz/bloodeye/procedures/Sword5CritProcedure.java"
-        ],
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          },
-          {
-            "name": "sourceentity",
-            "type": "entity"
-          }
-        ]
-      }
-    },
-    {
       "name": "ChocolateBlock",
       "type": "block",
       "sortid": 82,
@@ -10796,8 +10773,7 @@
           "src/main/resources/assets/blood_eye/models/item/caramel_soft.json",
           "src/main/java/woowz/bloodeye/item/CaramelSoftItem.java"
         ]
-      },
-      "path": "~/legent_1"
+      }
     },
     {
       "name": "Painting27",
@@ -10860,6 +10836,48 @@
       "metadata": {
         "files": [
           "src/main/resources/data/blood_eye/recipes/craft_275.json"
+        ]
+      }
+    },
+    {
+      "name": "MushketRangedItemUsed",
+      "type": "procedure",
+      "sortid": 692,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "mushket_ranged_item_used",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/procedures/MushketRangedItemUsedProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "itemstack",
+            "type": "itemstack"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Sword5LivingEntityIsHitWithTool",
+      "type": "procedure",
+      "sortid": 693,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sword_5_living_entity_is_hit_with_tool",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/procedures/Sword5LivingEntityIsHitWithToolProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
         ]
       }
     }
@@ -11046,7 +11064,6 @@
       "block.blood_eye.gold_bricks": "Золотые кирпичи",
       "block.blood_eye.netherite_bricks": "Незеритовые кирпичи",
       "block.blood_eye.clay_bricks": "Глиняные кирпичи",
-      "item.blood_eye.debug_entity_spawn_egg": "Яйцо призыва откладочной сущности",
       "block.blood_eye.weather_detector": "Датчик погоды",
       "item.blood_eye.flint_gunpowder": "Кремень с порохом",
       "block.blood_eye.lapis_bricks_stairs": "Ступеньки из лазуритового блока",
@@ -11184,7 +11201,6 @@
       "block.blood_eye.gold_bricks": "Gold Bricks",
       "block.blood_eye.netherite_bricks": "Netherite Bricks",
       "block.blood_eye.clay_bricks": "Clay Bricks",
-      "item.blood_eye.debug_entity_spawn_egg": "Debug Entity Spawn Egg",
       "block.blood_eye.weather_detector": "Weather Detector",
       "item.blood_eye.flint_gunpowder": "Flint and Gunpowder",
       "block.blood_eye.lapis_bricks_stairs": "Lapis Lazuli Bricks Stairs",
@@ -11259,5 +11275,5 @@
     "modElementsPackage": "woowz.bloodeye",
     "lockBaseModFiles": false
   },
-  "mcreatorVersion": 202300110610
+  "mcreatorVersion": 202300223515
 }

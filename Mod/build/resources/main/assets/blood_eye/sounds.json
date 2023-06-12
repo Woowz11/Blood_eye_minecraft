@@ -1,6 +1,5 @@
 {
   "null": {
-    "category": "neutral",
     "sounds": [
       {
         "name": "blood_eye:null",
@@ -9,7 +8,6 @@
     ]
   },
   "dynomite_drop": {
-    "category": "player",
     "subtitle": "subtitles.dynomite_drop",
     "sounds": [
       {
@@ -19,7 +17,6 @@
     ]
   },
   "pickup": {
-    "category": "block",
     "subtitle": "subtitles.pickup",
     "sounds": [
       {
@@ -53,7 +50,6 @@
     ]
   },
   "c4_activate": {
-    "category": "block",
     "subtitle": "subtitles.c4_activate",
     "sounds": [
       {
@@ -63,7 +59,6 @@
     ]
   },
   "vase_broken": {
-    "category": "block",
     "subtitle": "subtitles.vase_broken",
     "sounds": [
       {
@@ -85,7 +80,6 @@
     ]
   },
   "musket_shot": {
-    "category": "player",
     "subtitle": "subtitles.musket_shot",
     "sounds": [
       {

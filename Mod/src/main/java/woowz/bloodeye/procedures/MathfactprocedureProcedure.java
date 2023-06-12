@@ -18,12 +18,12 @@ public class MathfactprocedureProcedure {
 			result = 1;
 		} else {
 			result = 1;
-			for (int index0 = 0; index0 < (int) (DoubleArgumentType.getDouble(arguments, "i")); index0++) {
+			for (int index0 = 0; index0 < (int) DoubleArgumentType.getDouble(arguments, "i"); index0++) {
 				j = j + 1;
 				result = result * j;
 			}
 		}
 		if (entity instanceof Player _player && !_player.level.isClientSide())
-			_player.displayClientMessage(Component.literal((DoubleArgumentType.getDouble(arguments, "i") + "" + ("! = " + result))), (false));
+			_player.displayClientMessage(Component.literal((DoubleArgumentType.getDouble(arguments, "i") + "" + ("! = " + result))), false);
 	}
 }

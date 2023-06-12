@@ -1,9 +1,11 @@
 {
-  "_fv": 39,
+  "_fv": 43,
   "_type": "painting",
   "definition": {
     "texture": "paint17.png",
     "width": 32,
-    "height": 32
+    "height": 32,
+    "title": "Painting 1 7",
+    "author": "Unknown"
   }
 }

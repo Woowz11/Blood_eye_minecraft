@@ -13,6 +13,7 @@
  */
 package woowz.bloodeye;
 
+import woowz.bloodeye.init.BloodEyeModVillagerProfessions;
 import woowz.bloodeye.init.BloodEyeModSounds;
 import woowz.bloodeye.init.BloodEyeModParticleTypes;
 import woowz.bloodeye.init.BloodEyeModPaintings;
@@ -69,6 +70,7 @@ public class BloodEyeMod {
 		BloodEyeModEnchantments.REGISTRY.register(bus);
 		BloodEyeModParticleTypes.REGISTRY.register(bus);
 
+		BloodEyeModVillagerProfessions.PROFESSIONS.register(bus);
 	}
 
 	private static final String PROTOCOL_VERSION = "1";

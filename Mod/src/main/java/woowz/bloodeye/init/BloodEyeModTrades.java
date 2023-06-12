@@ -383,5 +383,19 @@ public class BloodEyeModTrades {
 
 					new ItemStack(Items.NAUTILUS_SHELL), 2, 50, 0f));
 		}
+		if (event.getType() == BloodEyeModVillagerProfessions.REDSTONEER.get()) {
+			event.getTrades().get(1).add(new BasicItemListing(new ItemStack(Items.REDSTONE, 16),
+
+					new ItemStack(Items.EMERALD, 5), 4, 10, 0.05f));
+			event.getTrades().get(2).add(new BasicItemListing(new ItemStack(Items.EMERALD, 5),
+
+					new ItemStack(Items.REDSTONE, 8), 8, 10, 0.05f));
+			event.getTrades().get(4).add(new BasicItemListing(new ItemStack(Items.EMERALD, 16),
+
+					new ItemStack(Blocks.TNT, 32), 2, 30, 0f));
+			event.getTrades().get(1).add(new BasicItemListing(new ItemStack(Items.EMERALD),
+
+					new ItemStack(BloodEyeModBlocks.C4.get()), 10, 5, 0.05f));
+		}
 	}
 }

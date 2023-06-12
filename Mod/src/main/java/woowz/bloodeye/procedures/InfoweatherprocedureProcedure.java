@@ -10,6 +10,6 @@ public class InfoweatherprocedureProcedure {
 		if (entity == null)
 			return;
 		if (entity instanceof Player _player && !_player.level.isClientSide())
-			_player.displayClientMessage(Component.literal(((("Info: (Raining = " + world.getLevelData().isRaining()) + "" + (" ) (Thundering = " + world.getLevelData().isThundering())) + " )")), (false));
+			_player.displayClientMessage(Component.literal(((("Info: (Raining = " + world.getLevelData().isRaining()) + "" + (" ) (Thundering = " + world.getLevelData().isThundering())) + " )")), false);
 	}
 }
