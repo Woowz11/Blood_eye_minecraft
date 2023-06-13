@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:milk_bucket"
+    },
+    {
+      "item": "blood_eye:caramel"
+    },
+    {
+      "item": "blood_eye:caramel"
+    },
+    {
+      "item": "blood_eye:caramel"
+    },
+    {
+      "item": "blood_eye:caramel"
+    }
+  ],
+  "result": {
+    "item": "blood_eye:caramel_soft",
+    "count": 4
+  }
+}

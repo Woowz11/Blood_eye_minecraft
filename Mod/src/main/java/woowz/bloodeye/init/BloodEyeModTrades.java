@@ -383,7 +383,7 @@ public class BloodEyeModTrades {
 
 					new ItemStack(Items.NAUTILUS_SHELL), 2, 50, 0f));
 		}
-		if (event.getType() == BloodEyeModVillagerProfessions.REDSTONEER.get()) {
+		if (event.getType() == BloodEyeModVillagerProfessions.ENGINEER.get()) {
 			event.getTrades().get(1).add(new BasicItemListing(new ItemStack(Items.REDSTONE, 16),
 
 					new ItemStack(Items.EMERALD, 5), 4, 10, 0.05f));
@@ -483,6 +483,14 @@ public class BloodEyeModTrades {
 			event.getTrades().get(3).add(new BasicItemListing(new ItemStack(Items.QUARTZ, 6),
 
 					new ItemStack(Items.EMERALD, 4), 10, 25, 0.05f));
+		}
+		if (event.getType() == BloodEyeModVillagerProfessions.BANKER.get()) {
+			event.getTrades().get(1).add(new BasicItemListing(new ItemStack(BloodEyeModItems.COIN.get(), 16),
+
+					new ItemStack(Items.EMERALD), 100, 5, 0f));
+			event.getTrades().get(1).add(new BasicItemListing(new ItemStack(Items.EMERALD),
+
+					new ItemStack(BloodEyeModItems.COIN.get(), 12), 100, 5, 0f));
 		}
 	}
 }

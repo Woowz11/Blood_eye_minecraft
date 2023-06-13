@@ -1,4 +1,5 @@
 {
+  "enchantment.blood_eye.big_step": "Большой шаг",
   "item.blood_eye.chocolate": "Шоколад",
   "item.blood_eye.sword_kardazone_yellow": "§eКардазон",
   "block.blood_eye.dripstone_block_wet": "Влажный капельниковый блок",
@@ -10,6 +11,7 @@
   "block.blood_eye.diamond_bricks_slab": "Плита из алмазных кирпичей",
   "block.blood_eye.gold_bricks_wall": "Ограда из золотых кирпичей",
   "item.blood_eye.weapon_base": "Основа оружия",
+  "entity.minecraft.villager.blood_eye.engineer": "Инженер",
   "block.blood_eye.dirt_rock": "Земля с камнями",
   "item.blood_eye.sword_kardazone_magenta": "§5Кардазон",
   "item.blood_eye.sword_kardazone_red": "§4Кардазон",
@@ -23,8 +25,8 @@
   "item.blood_eye.musket": "Мушкет",
   "item.blood_eye.caramel": "Карамель",
   "block.blood_eye.cobblestone_dirty": "Грязный булыжник",
-  "block.blood_eye.cauldron_milk": "Котёл с молоком",
   "subtitles.null": "",
+  "block.blood_eye.cauldron_milk": "Котёл с молоком",
   "block.blood_eye.crimson_table": "Багровый стол",
   "block.blood_eye.sandstone_bricks_slab": "Плита из песчанных кирпичей",
   "block.blood_eye.iron_bricks_wall": "Ограда из железных кирпичей",
@@ -133,7 +135,6 @@
   "block.blood_eye.mangrove_table": "Мангровый стол",
   "block.blood_eye.emerald_bricks_wall": "Ограда из изумрудных кирпичей",
   "block.blood_eye.jungle_table": "Стол из тропического дерева",
-  "entity.minecraft.villager.blood_eye.redstoneer": "Инженер",
   "block.blood_eye.mossy_bricks": "Замшелые кирпичи",
   "block.blood_eye.leaning_stick": "Лежачая палка"
 }

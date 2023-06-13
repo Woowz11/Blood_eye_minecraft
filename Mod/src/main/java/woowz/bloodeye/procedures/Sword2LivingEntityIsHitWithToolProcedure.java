@@ -5,6 +5,7 @@ import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.effect.MobEffectInstance;
+import net.minecraft.server.level.ServerLevel;
 import net.minecraft.core.particles.ParticleTypes;
 
 public class Sword2LivingEntityIsHitWithToolProcedure {
@@ -21,8 +22,7 @@ public class Sword2LivingEntityIsHitWithToolProcedure {
 					_entity.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 300, 2));
 			}
 		}
-		for (int index0 = 0; index0 < 20; index0++) {
-			world.addParticle(ParticleTypes.SQUID_INK, (entity.getX()), (entity.getY() + 1), (entity.getZ()), (GetRandomWithMinusProcedure.execute() / 4), 0, (GetRandomWithMinusProcedure.execute() / 4));
-		}
+		if (world instanceof ServerLevel _level)
+			_level.sendParticles(ParticleTypes.SQUID_INK, (entity.getX()), (entity.getY() + 1), (entity.getZ()), 30, 0.5, 1, 0.5, 0.3);
 	}
 }

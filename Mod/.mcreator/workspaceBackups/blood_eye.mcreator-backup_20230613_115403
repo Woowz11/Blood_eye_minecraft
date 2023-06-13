@@ -10884,11 +10884,14 @@
     {
       "name": "Redstoneer",
       "type": "villagerprofession",
+      "sortid": 696,
       "compiles": true,
       "locked_code": false,
-      "registry_name": "redstoneer",
+      "registry_name": "engineer",
       "metadata": {
-        "files": []
+        "files": [
+          "src/main/resources/assets/blood_eye/textures/entity/villager/profession/engineer.png.mcmeta"
+        ]
       }
     },
     {
@@ -10900,6 +10903,73 @@
       "registry_name": "redstoneer_trade",
       "metadata": {
         "files": []
+      }
+    },
+    {
+      "name": "Banker",
+      "type": "villagerprofession",
+      "sortid": 695,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "banker",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "Craft276",
+      "type": "recipe",
+      "sortid": 697,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "craft_276",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/blood_eye/recipes/craft_276.json"
+        ]
+      }
+    },
+    {
+      "name": "BankerTrade",
+      "type": "villagertrade",
+      "sortid": 698,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "banker_trade",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "BigStep",
+      "type": "enchantment",
+      "sortid": 699,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "big_step",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/enchantment/BigStepEnchantment.java"
+        ]
+      }
+    },
+    {
+      "name": "BigStepProcedure",
+      "type": "procedure",
+      "sortid": 700,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "big_step_procedure",
+      "metadata": {
+        "files": [
+          "src/main/java/woowz/bloodeye/procedures/BigStepProcedureProcedure.java"
+        ],
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
       }
     }
   ],
@@ -10993,6 +11063,7 @@
   ],
   "language_map": {
     "ru_ru": {
+      "enchantment.blood_eye.big_step": "Big Step",
       "item.blood_eye.chocolate": "Шоколад",
       "item.blood_eye.sword_kardazone_yellow": "§eКардазон",
       "block.blood_eye.dripstone_block_wet": "Влажный капельниковый блок",
@@ -11004,10 +11075,11 @@
       "block.blood_eye.diamond_bricks_slab": "Плита из алмазных кирпичей",
       "block.blood_eye.gold_bricks_wall": "Ограда из золотых кирпичей",
       "item.blood_eye.weapon_base": "Основа оружия",
-      "block.blood_eye.dirt_rock": "Земля с камнями",
       "item.blood_eye.sword_kardazone_magenta": "§5Кардазон",
-      "item.blood_eye.sword_kardazone_red": "§4Кардазон",
+      "block.blood_eye.dirt_rock": "Земля с камнями",
+      "entity.minecraft.villager.blood_eye.engineer": "Инженер",
       "item.blood_eye.dish_chicken_in_fish_sauce": "Курица в рыбном соусе",
+      "item.blood_eye.sword_kardazone_red": "§4Кардазон",
       "item.blood_eye.sword_maelstrom": "Меч-Омут",
       "item.blood_eye.caramel_golden_apple": "Карамелизированное золотое яблоко",
       "block.blood_eye.gold_bars": "Золотая решётка",
@@ -11017,8 +11089,8 @@
       "item.blood_eye.musket": "Мушкет",
       "item.blood_eye.caramel": "Карамель",
       "block.blood_eye.cobblestone_dirty": "Грязный булыжник",
-      "block.blood_eye.cauldron_milk": "Котёл с молоком",
       "subtitles.null": "",
+      "block.blood_eye.cauldron_milk": "Котёл с молоком",
       "block.blood_eye.crimson_table": "Багровый стол",
       "block.blood_eye.sandstone_bricks_slab": "Плита из песчанных кирпичей",
       "block.blood_eye.iron_bricks_wall": "Ограда из железных кирпичей",
@@ -11112,6 +11184,7 @@
       "block.blood_eye.ancient_vase": "Древняя ваза",
       "item.blood_eye.sword_temp": "Клинок темпа",
       "item.blood_eye.caramel_soft": "Мягкая карамель",
+      "entity.minecraft.villager.blood_eye.banker": "Банкир",
       "effect.blood_eye.electric_shock": "Удар током",
       "block.blood_eye.oak_chair": "Дубовый стул",
       "block.blood_eye.spruce_table": "Еловый стол",
@@ -11126,11 +11199,11 @@
       "block.blood_eye.mangrove_table": "Мангровый стол",
       "block.blood_eye.emerald_bricks_wall": "Ограда из изумрудных кирпичей",
       "block.blood_eye.jungle_table": "Стол из тропического дерева",
-      "entity.minecraft.villager.blood_eye.redstoneer": "Инженер красного камня",
       "block.blood_eye.mossy_bricks": "Замшелые кирпичи",
       "block.blood_eye.leaning_stick": "Лежачая палка"
     },
     "en_us": {
+      "enchantment.blood_eye.big_step": "Big Step",
       "item.blood_eye.chocolate": "Chocolate",
       "item.blood_eye.sword_kardazone_yellow": "§eKardazone",
       "block.blood_eye.dripstone_block_wet": "Wet Dripstone Block",
@@ -11142,6 +11215,7 @@
       "block.blood_eye.diamond_bricks_slab": "Diamod\u0027s Bricks Slab",
       "block.blood_eye.gold_bricks_wall": "Gold Bricks Wall",
       "item.blood_eye.weapon_base": "Weapon Base",
+      "entity.minecraft.villager.blood_eye.engineer": "Engineer",
       "block.blood_eye.dirt_rock": "Dirt with Rock",
       "item.blood_eye.sword_kardazone_magenta": "§5Kardazone",
       "item.blood_eye.dish_chicken_in_fish_sauce": "Chicken in Fish Sauce",
@@ -11155,8 +11229,8 @@
       "item.blood_eye.musket": "Musket",
       "item.blood_eye.caramel": "Caramel",
       "block.blood_eye.cobblestone_dirty": "Dirty Cobblestone",
-      "block.blood_eye.cauldron_milk": "Cauldron with Milk",
       "subtitles.null": "",
+      "block.blood_eye.cauldron_milk": "Cauldron with Milk",
       "block.blood_eye.crimson_table": "Crimson Table",
       "block.blood_eye.sandstone_bricks_slab": "Sandstone Bricks Slab",
       "block.blood_eye.iron_bricks_wall": "Iron Bricks Wall",
@@ -11250,6 +11324,7 @@
       "block.blood_eye.ancient_vase": "Ancient Vase",
       "item.blood_eye.sword_temp": "Tempo-Blade",
       "item.blood_eye.caramel_soft": "Soft Caramel",
+      "entity.minecraft.villager.blood_eye.banker": "Banker",
       "effect.blood_eye.electric_shock": "Electric Shock",
       "block.blood_eye.oak_chair": "Oak Chair",
       "block.blood_eye.spruce_table": "Spruce Table",
@@ -11264,7 +11339,6 @@
       "block.blood_eye.mangrove_table": "Mangrove Table",
       "block.blood_eye.emerald_bricks_wall": "Emerald\u0027s Bricks Wall",
       "block.blood_eye.jungle_table": "Jungle Table",
-      "entity.minecraft.villager.blood_eye.redstoneer": "Redstoneer",
       "block.blood_eye.mossy_bricks": "Mossy Bricks",
       "block.blood_eye.leaning_stick": "Leaning Stick"
     }

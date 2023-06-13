@@ -35,12 +35,12 @@
     "bulletDamage": 4.0,
     "bulletKnockback": 0,
     "bulletParticles": false,
-    "bulletIgnitesFire": false,
+    "bulletIgnitesFire": true,
     "bulletItemTexture": {
       "value": "CUSTOM:MushketAmmo"
     },
-    "bulletModel": "Default",
-    "customBulletModelTexture": "debug.png",
+    "bulletModel": "Modelmushket_ammo_entity",
+    "customBulletModelTexture": "mushket_ammo_entity.png",
     "onBulletHitsBlock": {
       "name": "MushketProjectileHitsBlock"
     },
