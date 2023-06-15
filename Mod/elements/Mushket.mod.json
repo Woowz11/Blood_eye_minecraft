@@ -35,7 +35,7 @@
     "bulletDamage": 4.0,
     "bulletKnockback": 0,
     "bulletParticles": false,
-    "bulletIgnitesFire": true,
+    "bulletIgnitesFire": false,
     "bulletItemTexture": {
       "value": "CUSTOM:MushketAmmo"
     },

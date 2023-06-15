@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "blood_eye:block/leaning_rock"
+      },
+      {
+        "model": "blood_eye:block/leaning_rock",
+        "y": 90
+      },
+      {
+        "model": "blood_eye:block/leaning_rock",
+        "y": 180
+      },
+      {
+        "model": "blood_eye:block/leaning_rock",
+        "y": 270
+      }
+    ]
+  }
+}

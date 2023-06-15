@@ -25,6 +25,8 @@ import woowz.bloodeye.item.MushketItem;
 import woowz.bloodeye.item.MushketAmmoItem;
 import woowz.bloodeye.item.FlourItem;
 import woowz.bloodeye.item.DynamitebombItem;
+import woowz.bloodeye.item.DataDiskettePlusItem;
+import woowz.bloodeye.item.DataDisketteItem;
 import woowz.bloodeye.item.CopperSwordItem;
 import woowz.bloodeye.item.CopperShovelItem;
 import woowz.bloodeye.item.CopperPickaxeItem;
@@ -146,6 +148,7 @@ public class BloodEyeModItems {
 	public static final RegistryObject<Item> CARAMEL_APPLE = REGISTRY.register("caramel_apple", () -> new CaramelAplleItem());
 	public static final RegistryObject<Item> CARAMEL_GOLDEN_APPLE = REGISTRY.register("caramel_golden_apple", () -> new CaramelGoldAppleItem());
 	public static final RegistryObject<Item> CARAMEL_ENCHANTED_GOLDEN_APPLE = REGISTRY.register("caramel_enchanted_golden_apple", () -> new CaramelEnchantedGoldenAppleItem());
+	public static final RegistryObject<Item> CARAMEL_SOFT = REGISTRY.register("caramel_soft", () -> new CaramelSoftItem());
 	public static final RegistryObject<Item> DISH_CHICKEN_IN_FISH_SAUCE = REGISTRY.register("dish_chicken_in_fish_sauce", () -> new ChickenfishsauceItem());
 	public static final RegistryObject<Item> BAKED_POTATO_SCRAMBLED_EGG = REGISTRY.register("baked_potato_scrambled_egg", () -> new ScrambledeggsinpotatoItem());
 	public static final RegistryObject<Item> CHEESE = REGISTRY.register("cheese", () -> new CheeseItem());
@@ -156,8 +159,9 @@ public class BloodEyeModItems {
 	public static final RegistryObject<Item> ROCK = REGISTRY.register("rock", () -> new StoneRockItem());
 	public static final RegistryObject<Item> COPPER_NUGGET = REGISTRY.register("copper_nugget", () -> new CopperNuggetItem());
 	public static final RegistryObject<Item> COIN = REGISTRY.register("coin", () -> new CoinItem());
-	public static final RegistryObject<Item> PLATE = REGISTRY.register("plate", () -> new QuartzplateItem());
+	public static final RegistryObject<Item> WEAPON_BASE = REGISTRY.register("weapon_base", () -> new WeaponBaseItem());
 	public static final RegistryObject<Item> TRANSISTOR = REGISTRY.register("transistor", () -> new TransistorItem());
+	public static final RegistryObject<Item> PLATE = REGISTRY.register("plate", () -> new QuartzplateItem());
 	public static final RegistryObject<Item> COPPER_SWORD = REGISTRY.register("copper_sword", () -> new CopperSwordItem());
 	public static final RegistryObject<Item> MUSKET = REGISTRY.register("musket", () -> new MushketItem());
 	public static final RegistryObject<Item> FLINT_GUNPOWDER = REGISTRY.register("flint_gunpowder", () -> new MushketAmmoItem());
@@ -181,8 +185,10 @@ public class BloodEyeModItems {
 	public static final RegistryObject<Item> SWORD_KARDAZONE_GREEN = REGISTRY.register("sword_kardazone_green", () -> new Sword3GreenItem());
 	public static final RegistryObject<Item> SWORD_KARDAZONE_YELLOW = REGISTRY.register("sword_kardazone_yellow", () -> new Sword3YellowItem());
 	public static final RegistryObject<Item> SWORD_KARDAZONE_MAGENTA = REGISTRY.register("sword_kardazone_magenta", () -> new Sword3PurpleItem());
-	public static final RegistryObject<Item> CARAMEL_SOFT = REGISTRY.register("caramel_soft", () -> new CaramelSoftItem());
-	public static final RegistryObject<Item> WEAPON_BASE = REGISTRY.register("weapon_base", () -> new WeaponBaseItem());
+	public static final RegistryObject<Item> NOTE_DATA_BLOCK = block(BloodEyeModBlocks.NOTE_DATA_BLOCK, CreativeModeTab.TAB_REDSTONE);
+	public static final RegistryObject<Item> DATA_DISKETTE = REGISTRY.register("data_diskette", () -> new DataDisketteItem());
+	public static final RegistryObject<Item> DATA_DISKETTE_PLUS = REGISTRY.register("data_diskette_plus", () -> new DataDiskettePlusItem());
+	public static final RegistryObject<Item> NOTE_DATA_BLOCK_PLUS = block(BloodEyeModBlocks.NOTE_DATA_BLOCK_PLUS, null);
 
 	private static RegistryObject<Item> block(RegistryObject<Block> block, CreativeModeTab tab) {
 		return REGISTRY.register(block.getId().getPath(), () -> new BlockItem(block.get(), new Item.Properties().tab(tab)));

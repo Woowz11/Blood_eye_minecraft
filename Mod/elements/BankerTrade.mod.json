@@ -43,6 +43,24 @@
             "maxTrades": 100,
             "xp": 5,
             "priceMultiplier": 0.0
+          },
+          {
+            "price1": {
+              "value": "Items.DIAMOND"
+            },
+            "countPrice1": 1,
+            "price2": {
+              "value": ""
+            },
+            "countPrice2": 1,
+            "offer": {
+              "value": "Items.EMERALD"
+            },
+            "countOffer": 32,
+            "level": 3,
+            "maxTrades": 100,
+            "xp": 10,
+            "priceMultiplier": 0.0
           }
         ]
       }

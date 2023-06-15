@@ -1,12 +1,4 @@
 {
-  "null": {
-    "sounds": [
-      {
-        "name": "blood_eye:null",
-        "stream": false
-      }
-    ]
-  },
   "dynomite_drop": {
     "subtitle": "subtitles.dynomite_drop",
     "sounds": [
@@ -96,6 +88,22 @@
       },
       {
         "name": "blood_eye:mushket_shot_4",
+        "stream": false
+      }
+    ]
+  },
+  "null": {
+    "sounds": [
+      {
+        "name": "blood_eye:null",
+        "stream": false
+      }
+    ]
+  },
+  "test": {
+    "sounds": [
+      {
+        "name": "blood_eye:1",
         "stream": false
       }
     ]

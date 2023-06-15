@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "blood_eye:blocks/code_note_block",
+    "up": "blood_eye:blocks/code_note_block_top",
+    "north": "blood_eye:blocks/code_note_block_top_empty",
+    "east": "blood_eye:blocks/code_note_block_top_empty",
+    "south": "blood_eye:blocks/code_note_block_top_empty",
+    "west": "blood_eye:blocks/code_note_block_top_empty",
+    "particle": "blood_eye:blocks/code_note_block"
+  },
+  "render_type": "solid"
+}

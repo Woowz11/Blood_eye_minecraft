@@ -18,6 +18,8 @@
     "blood_eye:warped_table",
     "blood_eye:warped_chair",
     "blood_eye:mangrove_table",
-    "blood_eye:mangrove_chair"
+    "blood_eye:mangrove_chair",
+    "blood_eye:note_data_block",
+    "blood_eye:note_data_block_plus"
   ]
 }

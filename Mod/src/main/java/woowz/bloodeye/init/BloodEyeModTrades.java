@@ -491,6 +491,9 @@ public class BloodEyeModTrades {
 			event.getTrades().get(1).add(new BasicItemListing(new ItemStack(Items.EMERALD),
 
 					new ItemStack(BloodEyeModItems.COIN.get(), 12), 100, 5, 0f));
+			event.getTrades().get(3).add(new BasicItemListing(new ItemStack(Items.DIAMOND),
+
+					new ItemStack(Items.EMERALD, 32), 100, 10, 0f));
 		}
 	}
 }

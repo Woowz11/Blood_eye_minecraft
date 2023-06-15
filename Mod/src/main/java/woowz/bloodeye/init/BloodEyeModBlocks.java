@@ -26,6 +26,8 @@ import woowz.bloodeye.block.ObsidianbricksslabBlock;
 import woowz.bloodeye.block.ObsidianbricksBlock;
 import woowz.bloodeye.block.OaktableBlock;
 import woowz.bloodeye.block.OakChairBlock;
+import woowz.bloodeye.block.NoteDataBlockPlusBlock;
+import woowz.bloodeye.block.NoteDataBlockBlock;
 import woowz.bloodeye.block.NetherriteBricksBlock;
 import woowz.bloodeye.block.NetheriteBricksWallBlock;
 import woowz.bloodeye.block.NetheriteBricksStairsBlock;
@@ -188,6 +190,8 @@ public class BloodEyeModBlocks {
 	public static final RegistryObject<Block> LEANING_ROCK = REGISTRY.register("leaning_rock", () -> new LayRockBlock());
 	public static final RegistryObject<Block> CAULDRON_MILK = REGISTRY.register("cauldron_milk", () -> new CauldronMilkBlock());
 	public static final RegistryObject<Block> CAULDRON_CHEESE = REGISTRY.register("cauldron_cheese", () -> new CauldronCheeseBlock());
+	public static final RegistryObject<Block> NOTE_DATA_BLOCK = REGISTRY.register("note_data_block", () -> new NoteDataBlockBlock());
+	public static final RegistryObject<Block> NOTE_DATA_BLOCK_PLUS = REGISTRY.register("note_data_block_plus", () -> new NoteDataBlockPlusBlock());
 
 	@Mod.EventBusSubscriber(bus = Mod.EventBusSubscriber.Bus.MOD, value = Dist.CLIENT)
 	public static class ClientSideHandler {
