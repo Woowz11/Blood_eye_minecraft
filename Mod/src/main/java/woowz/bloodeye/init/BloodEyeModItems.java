@@ -19,6 +19,7 @@ import woowz.bloodeye.item.Sword1Item;
 import woowz.bloodeye.item.StoneRockItem;
 import woowz.bloodeye.item.ScrambledeggsinpotatoItem;
 import woowz.bloodeye.item.ScrambledeggItem;
+import woowz.bloodeye.item.RubberItem;
 import woowz.bloodeye.item.QuartzplateItem;
 import woowz.bloodeye.item.PirateBombItem;
 import woowz.bloodeye.item.MushketItem;
@@ -189,6 +190,7 @@ public class BloodEyeModItems {
 	public static final RegistryObject<Item> DATA_DISKETTE = REGISTRY.register("data_diskette", () -> new DataDisketteItem());
 	public static final RegistryObject<Item> DATA_DISKETTE_PLUS = REGISTRY.register("data_diskette_plus", () -> new DataDiskettePlusItem());
 	public static final RegistryObject<Item> NOTE_DATA_BLOCK_PLUS = block(BloodEyeModBlocks.NOTE_DATA_BLOCK_PLUS, null);
+	public static final RegistryObject<Item> RUBBER = REGISTRY.register("rubber", () -> new RubberItem());
 
 	private static RegistryObject<Item> block(RegistryObject<Block> block, CreativeModeTab tab) {
 		return REGISTRY.register(block.getId().getPath(), () -> new BlockItem(block.get(), new Item.Properties().tab(tab)));
